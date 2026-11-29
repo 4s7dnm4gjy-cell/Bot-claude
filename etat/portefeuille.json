@@ -6,35 +6,7 @@
   "dernier_mois_apport": "2026-11",
   "reserve_pct_appliquee": null,
   "pause_jusqua": null,
-  "proposition": {
-    "type": "bon_moment",
-    "date": "2026-11-24",
-    "liberation": 400.0,
-    "reserve_pct": 0.1,
-    "score": 86.57977057008868,
-    "ordres": [
-      {
-        "ticker": "EUNL.DE",
-        "side": "buy",
-        "quantity": 2.0,
-        "price": 122.71499633789062,
-        "reason": "sous-pondéré de 76.5%"
-      },
-      {
-        "ticker": "IS3N.DE",
-        "side": "buy",
-        "quantity": 2.0,
-        "price": 40.95500183105469,
-        "reason": "sous-pondéré de 13.5%"
-      }
-    ],
-    "notes": [
-      "Drawdown EUNL.DE: 7.2% -> réserve cible 10% (40)"
-    ],
-    "total": 400.0,
-    "image": "rapports/propositions/2026-11-24.png",
-    "ticket": 139
-  },
+  "proposition": null,
   "dernier_mois_plan": null,
   "palier_alerte": 0,
   "bulletin_ticket": 1,
@@ -13396,6 +13368,36 @@
       "total": 400.0,
       "image": "rapports/propositions/2026-11-18.png",
       "ticket": 138,
+      "decision": "expirée"
+    },
+    {
+      "type": "bon_moment",
+      "date": "2026-11-24",
+      "liberation": 400.0,
+      "reserve_pct": 0.1,
+      "score": 86.57977057008868,
+      "ordres": [
+        {
+          "ticker": "EUNL.DE",
+          "side": "buy",
+          "quantity": 2.0,
+          "price": 122.71499633789062,
+          "reason": "sous-pondéré de 76.5%"
+        },
+        {
+          "ticker": "IS3N.DE",
+          "side": "buy",
+          "quantity": 2.0,
+          "price": 40.95500183105469,
+          "reason": "sous-pondéré de 13.5%"
+        }
+      ],
+      "notes": [
+        "Drawdown EUNL.DE: 7.2% -> réserve cible 10% (40)"
+      ],
+      "total": 400.0,
+      "image": "rapports/propositions/2026-11-24.png",
+      "ticket": 139,
       "decision": "expirée"
     }
   ]
