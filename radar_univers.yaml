@@ -987,9 +987,6 @@ AC.PA:
 AC.TO:
   indice: S&P/TSX Composite
   nom: Air Canada
-ACA:
-  indice: S&P SmallCap 600
-  nom: Arcosa, Inc.
 ACAD:
   indice: S&P SmallCap 600
   nom: Acadia Pharmaceuticals
@@ -1842,6 +1839,9 @@ BGFD.L:
 BGL.AX:
   indice: S&P/ASX 200
   nom: Bellevue Gold
+BGN.MI:
+  indice: FTSE MIB
+  nom: Banca Generali
 BHC.TO:
   indice: S&P/TSX Composite
   nom: Bausch Health Companies Inc.
@@ -1884,9 +1884,6 @@ BKE:
 BKG.L:
   indice: FTSE 250
   nom: Berkeley Group Holdings
-BKH:
-  indice: S&P MidCap 400
-  nom: Black Hills Corporation
 BKNG:
   indice: S&P 500
   nom: Booking Holdings
@@ -2352,6 +2349,9 @@ CHTR:
 CHWY:
   indice: S&P MidCap 400
   nom: Chewy
+CHYM:
+  indice: S&P MidCap 400
+  nom: Chime Financial
 CI:
   indice: S&P 500
   nom: Cigna
@@ -3030,9 +3030,6 @@ DUK:
 DUOL:
   indice: S&P MidCap 400
   nom: Duolingo
-DV:
-  indice: S&P SmallCap 600
-  nom: DoubleVerify Holdings Inc.
 DVA:
   indice: S&P 500
   nom: DaVita
@@ -3626,7 +3623,7 @@ FNV.TO:
   nom: Franco-Nevada Corporation
 FORM:
   indice: S&P MidCap 400
-  nom: FormFactor, Inc.
+  nom: FormFactor
 FORTUM.HE:
   indice: OMX Helsinki 25
   nom: Fortum
@@ -3850,8 +3847,8 @@ GJF.OL:
   indice: OBX
   nom: Gjensidige Forsikring
 GKOS:
-  indice: S&P SmallCap 600
-  nom: Glaukos Corp.
+  indice: S&P MidCap 400
+  nom: Glaukos
 GL:
   indice: S&P 500
   nom: Globe Life
@@ -4308,6 +4305,9 @@ HWX.TO:
 HXL:
   indice: S&P MidCap 400
   nom: Hexcel
+HZN:
+  indice: S&P MidCap 400
+  nom: Bright Horizon Energy Corporation
 HZO:
   indice: S&P SmallCap 600
   nom: MarineMax, Inc.
@@ -4449,9 +4449,6 @@ INDB:
 INDU-C.ST:
   indice: OMX Stockholm 30
   nom: Industrivärden C
-INDV:
-  indice: S&P SmallCap 600
-  nom: Indivior
 INF.L:
   indice: FTSE 100
   nom: Informa
@@ -4563,9 +4560,6 @@ ITV.L:
 ITW:
   indice: S&P 500
   nom: Illinois Tool Works
-IVG.MI:
-  indice: FTSE MIB
-  nom: Iveco
 IVN.TO:
   indice: S&P/TSX Composite
   nom: Ivanhoe Mines Ltd.
@@ -4641,6 +4635,9 @@ JFJ.L:
 JGGI.L:
   indice: FTSE 250
   nom: JPMorgan Global Growth & Income
+JHX:
+  indice: S&P MidCap 400
+  nom: James Hardie Industries
 JHX.AX:
   indice: S&P/ASX 50
   nom: James Hardie
@@ -4674,9 +4671,6 @@ JUN3.DE:
 JUP.L:
   indice: FTSE 250
   nom: Jupiter Fund Management
-JWEL.TO:
-  indice: S&P/TSX Composite
-  nom: Jamieson Wellness Inc.
 JXN:
   indice: S&P SmallCap 600
   nom: Jackson Financial, Inc.
@@ -4854,9 +4848,6 @@ KTN.DE:
 KTOS:
   indice: S&P MidCap 400
   nom: Kratos Defense & Security Solutions
-KVUE:
-  indice: S&P 500
-  nom: Kenvue
 KWR:
   indice: S&P SmallCap 600
   nom: Quaker Chemical Corporation
@@ -4890,9 +4881,6 @@ LAUR:
 LAZ:
   indice: S&P SmallCap 600
   nom: Lazard
-LB.TO:
-  indice: S&P/TSX Composite
-  nom: Laurentian Bank of Canada
 LBRT:
   indice: S&P SmallCap 600
   nom: Liberty Energy, Inc.
@@ -5082,9 +5070,6 @@ LW:
 LWDB.L:
   indice: FTSE 250
   nom: Law Debenture
-LXP:
-  indice: S&P SmallCap 600
-  nom: Lexington Realty Trust
 LXS.DE:
   indice: MDAX
   nom: Lanxess
@@ -5223,9 +5208,6 @@ MFC.TO:
 MFF.AX:
   indice: S&P/ASX 200
   nom: MFF Capital Investments
-MFG.AX:
-  indice: S&P/ASX 200
-  nom: Magellan Financial Group
 MFI.TO:
   indice: S&P/TSX Composite
   nom: Maple Leaf Foods Inc.
@@ -5418,9 +5400,9 @@ MSCI:
 MSEX:
   indice: S&P SmallCap 600
   nom: Middlesex Water Company
-MSGS:
+MSGK:
   indice: S&P SmallCap 600
-  nom: Madison Square Garden Sports Corp.
+  nom: MSG Knickerbockers Corp.
 MSI:
   indice: S&P 500
   nom: Motorola Solutions
@@ -5769,9 +5751,6 @@ NWBI:
 NWC.TO:
   indice: S&P/TSX Composite
   nom: North West Company Inc.
-NWE:
-  indice: S&P MidCap 400
-  nom: NorthWestern Energy
 NWG.L:
   indice: FTSE 100
   nom: NatWest Group
@@ -5887,7 +5866,7 @@ OKE:
   indice: S&P 500
   nom: Oneok
 OKTA:
-  indice: S&P MidCap 400
+  indice: S&P 500
   nom: Okta, Inc.
 OLED:
   indice: S&P MidCap 400
@@ -6066,9 +6045,6 @@ PCG:
 PCGH.L:
   indice: FTSE 250
   nom: Polar Capital Global Healthcare Trust
-PCRX:
-  indice: S&P SmallCap 600
-  nom: Pacira BioSciences, Inc.
 PCT.L:
   indice: FTSE 100
   nom: Polar Capital Technology Trust
@@ -6177,6 +6153,9 @@ PINT.L:
 PIPR:
   indice: S&P SmallCap 600
   nom: Piper Sandler Companies
+PIRC.MI:
+  indice: FTSE MIB
+  nom: Pirelli & C.
 PJT:
   indice: S&P SmallCap 600
   nom: PJT Partners, Inc.
@@ -6483,9 +6462,6 @@ RAA.DE:
 RAL:
   indice: S&P SmallCap 600
   nom: Ralliant Corp
-RAMP:
-  indice: S&P SmallCap 600
-  nom: LiveRamp Holdings, Inc.
 RAND.AS:
   indice: AEX
   nom: Randstad
@@ -6537,9 +6513,6 @@ RDX.AX:
 REA.AX:
   indice: S&P/ASX 50
   nom: REA Group
-REC.MI:
-  indice: FTSE MIB
-  nom: Recordati
 RED.MC:
   indice: IBEX 35
   nom: Redeia Corporación
@@ -6684,9 +6657,6 @@ ROIV:
 ROK:
   indice: S&P 500
   nom: Rockwell Automation
-ROKU:
-  indice: S&P MidCap 400
-  nom: Roku, Inc.
 ROL:
   indice: S&P 500
   nom: Rollins, Inc.
@@ -7364,7 +7334,7 @@ SUNN.SW:
   nom: Sunrise
 SUPN:
   indice: S&P SmallCap 600
-  nom: Supernus Pharmaceuticals, Inc.
+  nom: Supernus, Inc.
 SUPR.L:
   indice: FTSE 250
   nom: Supermarket Income REIT
