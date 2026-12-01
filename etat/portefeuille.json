@@ -43,7 +43,116 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": null,
+  "opportunite": {
+    "type": "opportunite",
+    "date": "2026-12-01",
+    "cree_le": "2026-12-01T07:42+00:00",
+    "liberation": 111.32524283159937,
+    "reserve_pct": null,
+    "score": 85.85658825973482,
+    "ordres": [
+      {
+        "ticker": "BHE",
+        "side": "buy",
+        "quantity": 2.0,
+        "price": 55.162621415799684,
+        "reason": "opportunité radar (score 86)"
+      }
+    ],
+    "notes": [],
+    "total": 0,
+    "radar": {
+      "ticker": "BHE",
+      "nom": "Benchmark Electronics, Inc.",
+      "isin": "BHE",
+      "type": "action",
+      "prix": 60.09000015258789,
+      "score": 85.85658825973482,
+      "baisse": 0.3897583266422878,
+      "perf_5ans": 1.5644189207426873,
+      "tranche": "80-100 (soldé)",
+      "moy_12m": 0.325215905739695,
+      "pos_12m": 0.7794432548179872,
+      "n_12m": 467,
+      "base_moy_12m": 0.12433347773722922,
+      "pire_12m": -0.5301787656127728,
+      "vs_marche_3m": -0.09668461049469601,
+      "devise": "USD",
+      "prix_eur": 55.162621415799684,
+      "fondamental": 80.0,
+      "fondamental_notes": [
+        "chiffre d'affaires +19.1% sur un an",
+        "bénéfices +20.5% sur un an",
+        "⚠️ bénéfice attendu 3.45 contre 1.54 publié (+124%) : bases de calcul différentes (ajusté/comptable ou division d'actions), chiffre ignoré",
+        "analystes : « achat fort » (1.5/5, 3 avis)",
+        "objectif moyen des analystes : +40%",
+        "P/E attendu 17.9 (actuel 40.0) non fiable : à vérifier à la main",
+        "marge nette 2%",
+        "dette / capitaux propres 24 %",
+        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+      ],
+      "score_global": 82.3,
+      "braderie": false,
+      "perf_1an": 0.35268602356465784,
+      "bonus_braderie": 0.0,
+      "n_episodes": 6
+    },
+    "actualites": {
+      "verdict": "vert",
+      "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
+      "vs_marche_3m": -0.09668461049469601,
+      "alertes": [],
+      "recents": [
+        {
+          "titre": "Methode Electronics, Inc. (MEI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NcmltaUxjYjJIZlROQ2lmQVpKV3lEQjc5NDBpSkxNSmRxdmNzb3FOOUY4QkdWcnBrc3JBUnhwanBOaFJKNGRqS3cwOTgyQWJa?oc=5",
+          "date": "2026-11-29",
+          "source": "Yahoo! Finance Canada",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Benchmark Electronics, Inc. (BHE) Stock Forecasts - Yahoo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHYxQ3Bvb0ZUaGhiM1RYT01xMnRRb2MtYW9NOVprOHhMWHZxRy0zSzd4OXE0aGtNaElfbDV1eUhrWDBDU01lZG11SWtSeXdDRTJYUmVuUlN5ekdtc1NuSFhYajkxQWE5V3NtMzhkc2dnbXNhZTcySGdEWXJjeGR6TkdjMEV3aVdpMWZuU3drcw?oc=5",
+          "date": "2026-11-26",
+          "source": "Yahoo Finance",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "TrellisWare Selects Benchmark as European Manufacturing Partner for Tactical Communications - Business Wire",
+          "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFl1WlVRUEFGUXBZVEZjWkM0SFRNeTlvYzlDZndDWXVyazVMck9uZF8yUlRUTExfTG5TX1c5WXBtZ0I2VTRpLWd0UkpPVk9ZLUh5MWkxWTNkOXBicENFbTVfSHhlSndNZ1gzelhETEJ6OFV3bmJiZDNlUm9QdTdhX05kakVkR2dvZTdQLTVwa1g1cU9PdEg2NjRlVUlMOWZKVi1xQkJrMl9KMWQwajYzXzZxZWFBbk9oeWZRb1EyTjE0ejhyRXBSc2YtelViaE9Jb1JnM2RTLTZrYWtYTVpLdklR?oc=5",
+          "date": "2026-11-19",
+          "source": "Business Wire",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "BHE: Benchmark Electronics Inc. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41eTNQeWZTSFZ4UlpkcEtqbzlIYl9aZ3NhYnVrbmhLTHBZZTI3N3BXRjVfUWQyVkxQQjk3YWk4Y29WX0tWWDJDTQ?oc=5",
+          "date": "2026-11-10",
+          "source": "Stocktwits",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Two Congressmen Are Buying the Same $2B Small Cap Stock You’ve Likely Never Heard Of - Benzinga",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOVF0cGxHaDgtZk1tcmt3dlczTHJGSndXZG9rVGFUWk1NajhncGhxc281WHVyUi03ZlVYc09Rb2M3U2xfd3BRWWJVQ0wwT2JiVmxVbDUtVml5a01COVp3MnNKWXd4SVZSM2Rsanp0NW5RNlY4ODhyZkxVRGtRbFF1Zmw0dXRlVlZ6Skstd3U2WTB4UnA2TGRxajlEZzZpcTF4V2lRdGdVWDY5M1lVLV9DV210Y2dVcmlBQ0tBNklqWlNyWjgzZE9tTGJkQjBiTnBuTkE?oc=5",
+          "date": "2026-11-10",
+          "source": "Benzinga",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        }
+      ],
+      "explications": []
+    },
+    "ticket": 141
+  },
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -208,7 +317,8 @@
     "4063.T",
     "PAAS.TO",
     "WEIR.L",
-    "ODFL"
+    "ODFL",
+    "BHE"
   ],
   "achats": [],
   "historique": [
