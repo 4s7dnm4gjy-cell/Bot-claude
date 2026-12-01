@@ -1,12 +1,39 @@
 {
   "positions": {},
   "cash": 0.0,
-  "apport_en_attente": 400.0,
+  "apport_en_attente": 600.0,
   "apport_mensuel": 200,
-  "dernier_mois_apport": "2026-11",
+  "dernier_mois_apport": "2026-12",
   "reserve_pct_appliquee": null,
   "pause_jusqua": null,
-  "proposition": null,
+  "proposition": {
+    "type": "bon_moment",
+    "date": "2026-12-01",
+    "liberation": 600.0,
+    "reserve_pct": 0.1,
+    "score": 66.17993394398906,
+    "ordres": [
+      {
+        "ticker": "EUNL.DE",
+        "side": "buy",
+        "quantity": 3.0,
+        "price": 127.19999694824219,
+        "reason": "sous-pondéré de 76.5%"
+      },
+      {
+        "ticker": "IS3N.DE",
+        "side": "buy",
+        "quantity": 2.0,
+        "price": 43.494998931884766,
+        "reason": "sous-pondéré de 13.5%"
+      }
+    ],
+    "notes": [
+      "Drawdown EUNL.DE: 3.8% -> réserve cible 10% (60)"
+    ],
+    "total": 600.0,
+    "image": "rapports/propositions/2026-12-01.png"
+  },
   "dernier_mois_plan": null,
   "palier_alerte": 0,
   "bulletin_ticket": 1,
