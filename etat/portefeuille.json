@@ -45,113 +45,135 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-01",
-    "cree_le": "2026-12-01T07:42+00:00",
-    "liberation": 111.32524283159937,
+    "date": "2026-12-02",
+    "cree_le": "2026-12-02T14:25+00:00",
+    "liberation": 158.27103821462495,
     "reserve_pct": null,
-    "score": 85.85658825973482,
+    "score": 89.06750281564962,
     "ordres": [
       {
-        "ticker": "BHE",
+        "ticker": "FCFS",
         "side": "buy",
-        "quantity": 2.0,
-        "price": 55.162621415799684,
-        "reason": "opportunité radar (score 86)"
+        "quantity": 1.0,
+        "price": 157.27103821462495,
+        "reason": "opportunité radar (score 89)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "BHE",
-      "nom": "Benchmark Electronics, Inc.",
-      "isin": "BHE",
+      "ticker": "FCFS",
+      "nom": "FirstCash",
+      "isin": "FCFS",
       "type": "action",
-      "prix": 60.09000015258789,
-      "score": 85.85658825973482,
-      "baisse": 0.3897583266422878,
-      "perf_5ans": 1.5644189207426873,
+      "prix": 170.64999389648438,
+      "score": 89.06750281564962,
+      "baisse": 0.2763897303759115,
+      "perf_5ans": 1.7228953209769267,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 0.325215905739695,
-      "pos_12m": 0.7794432548179872,
-      "n_12m": 467,
-      "base_moy_12m": 0.12433347773722922,
-      "pire_12m": -0.5301787656127728,
-      "vs_marche_3m": -0.09668461049469601,
+      "moy_12m": 0.27499227607163185,
+      "pos_12m": 0.7527950310559006,
+      "n_12m": 805,
+      "base_moy_12m": 0.2519423092019433,
+      "pire_12m": -0.6273946052098385,
+      "vs_marche_3m": -0.17624941037091058,
       "devise": "USD",
-      "prix_eur": 55.162621415799684,
-      "fondamental": 80.0,
+      "prix_eur": 157.27103821462495,
+      "fondamental": 76.0,
       "fondamental_notes": [
-        "chiffre d'affaires +19.1% sur un an",
-        "bénéfices +20.5% sur un an",
-        "⚠️ bénéfice attendu 3.45 contre 1.54 publié (+124%) : bases de calcul différentes (ajusté/comptable ou division d'actions), chiffre ignoré",
-        "analystes : « achat fort » (1.5/5, 3 avis)",
-        "objectif moyen des analystes : +40%",
-        "P/E attendu 17.9 (actuel 40.0) non fiable : à vérifier à la main",
-        "marge nette 2%",
-        "dette / capitaux propres 24 %",
-        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        "secteur financier : chiffre d'affaires, marge et dette non comparables (points neutres)",
+        "bénéfices +25.3% sur un an",
+        "bénéfices attendus +38% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+        "analystes : « achat fort » (1.0/5, 4 avis)",
+        "objectif moyen des analystes : +37%",
+        "P/E attendu 14.2 (actuel 19.6), retenu 16.9 : la moitié seulement de la croissance attendue est comptée",
+        "données du 2026-10-30 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 82.3,
+      "score_global": 81.2,
       "braderie": false,
-      "perf_1an": 0.35268602356465784,
+      "perf_1an": 0.08664122426667853,
       "bonus_braderie": 0.0,
-      "n_episodes": 6
+      "n_episodes": 7
     },
     "actualites": {
-      "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
-      "vs_marche_3m": -0.09668461049469601,
-      "alertes": [],
+      "verdict": "orange",
+      "resume": "raisons de la baisse déjà publiées : repli de tout le secteur (pas une braderie sans raison) (3 mois : -18% vs marché)",
+      "vs_marche_3m": -0.17624941037091058,
+      "alertes": [
+        {
+          "titre": "FIRSTCASH HOLDINGS, INC. FCFS INVESTORS: Contact Kirby McInerney LLP About the Firm’s Securities Investigation Following 14.7% Share Drop - Business Wire",
+          "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQi1aZmcwODZGYjVDakJQOHA2My1kTGxjUHhmeldlLXVzOVo1dFM0dEJiRjF4VkhZdTBSWWpKR25SbVJFQzdrWVJzbXFmenYxbnprd0toYXZxbzM4ZnFXWE5zek1lOTFXejNtTXFTb19rMHctQnlUdFRSUmZJeFU5dkJmM0hIdS1PUzNITU9YRk9SVURiWUdUcmZsdG9mRkE0TlE3OWRRcHVFTHlMalFlbEZkd2FXdjhfMGFMUllFNHZDeHlIYVRLNWdXNzNUbHplM0l2b0V2OTB5SzE3aUZrQXhMdnZBcnFQUmR5Zm0zX2p5R085cEs0R3pxazA5OVV4WV9zbjlZMGpSYzJ5SGl5QmtPZVdaUUVCT3c?oc=5",
+          "date": "2026-11-05",
+          "source": "Business Wire",
+          "gravite": 1,
+          "mots": [
+            "investigation"
+          ],
+          "raisons": []
+        }
+      ],
       "recents": [
         {
-          "titre": "Methode Electronics, Inc. (MEI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NcmltaUxjYjJIZlROQ2lmQVpKV3lEQjc5NDBpSkxNSmRxdmNzb3FOOUY4QkdWcnBrc3JBUnhwanBOaFJKNGRqS3cwOTgyQWJa?oc=5",
+          "titre": "Trading Attention on FirstCash (NASDAQ:FCFS) Stock: Third Quarter Results, Ramsdens Acquisition and Credit Facility Amendment - kalkine.com",
+          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3BtY2VHNmZLbDh2TndHeUo0OEpmbDAtWHgxUEhNaG1ZdzBOV3NBUGR1RmNvb01wS2kxaU8yUnFiMXJzcDlMMXlLdzBjRm9HblQxVk5SSVVmM1BWcGpJRFRBeW5UVEMxRVlvdWJHdkhrZVRDUTRETUlyVUdvZHl4ZDhDR3RKM2RPckZ0VWNyazhxdE1CVWM1MldFQmJCbFZXdnNiRl90QWZPVTlybXlSbFdpdW9DYUN3S3lXY0JveDVCRXFNS1RQNTRETEc1Wk94OEktUF9fMnFydk4zbEJ4UG9KbGFvRnFOUU00?oc=5",
+          "date": "2026-12-01",
+          "source": "kalkine.com",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "FirstCash Holdings, Inc. (NASDAQ:FCFS) Stock Has Consensus Price Target of $247.50 - MarketBeat",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXg5aF9STW1GaVBTNy1VUWcwUlpNM2FFTnBiUGxrOEcxTzVEZTg2TGdHSC13M2RyMjNEWi00UmJ1Z1RfLWxFeF9JeXBNdXlIWWpGRzR3VjJZQWg2NEc5bXNXOUppR0VpYUxjeEloUUtVNWtsaE1hYS0xeGloX3JYZTluY3B2RWN6OGpDaVdLNnpCNkVkWE1PMktnRjZ3bmdPdXpUamVoR0JQbGRnZ1hpamdaWDFYQVJGeW1MbzYtMGZiX2NMclF1VnBTeWMxRFZqckZxamxpUQ?oc=5",
           "date": "2026-11-29",
-          "source": "Yahoo! Finance Canada",
+          "source": "MarketBeat",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Benchmark Electronics, Inc. (BHE) Stock Forecasts - Yahoo Finance",
-          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHYxQ3Bvb0ZUaGhiM1RYT01xMnRRb2MtYW9NOVprOHhMWHZxRy0zSzd4OXE0aGtNaElfbDV1eUhrWDBDU01lZG11SWtSeXdDRTJYUmVuUlN5ekdtc1NuSFhYajkxQWE5V3NtMzhkc2dnbXNhZTcySGdEWXJjeGR6TkdjMEV3aVdpMWZuU3drcw?oc=5",
-          "date": "2026-11-26",
-          "source": "Yahoo Finance",
+          "titre": "FirstCash, EZCORP and the Economics of Gold-Backed Loans - Kalkine India",
+          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3p4RWpDekZNSXR0b2JwRTY3Qjh6ZGl1cWdSZnNCQXotWFA1bURMTnhiZ21CV1ZLVkYyc2xJSTNOSm14TFBKTk5VaWF1WEF2NUdiR1hzTENuT1M3eWxjR19vY29JYUZHa3J4UjF0QmxSMjVVQ2NNN1JHQTZlMEtGR3B3Mkt0OW9FZy1wOG1SQkJxd0xVd0l2SlNUbkVYVVc3bXltMU9yZXYzS0lyd2w4RFIzMzk?oc=5",
+          "date": "2026-11-27",
+          "source": "Kalkine India",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "TrellisWare Selects Benchmark as European Manufacturing Partner for Tactical Communications - Business Wire",
-          "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFl1WlVRUEFGUXBZVEZjWkM0SFRNeTlvYzlDZndDWXVyazVMck9uZF8yUlRUTExfTG5TX1c5WXBtZ0I2VTRpLWd0UkpPVk9ZLUh5MWkxWTNkOXBicENFbTVfSHhlSndNZ1gzelhETEJ6OFV3bmJiZDNlUm9QdTdhX05kakVkR2dvZTdQLTVwa1g1cU9PdEg2NjRlVUlMOWZKVi1xQkJrMl9KMWQwajYzXzZxZWFBbk9oeWZRb1EyTjE0ejhyRXBSc2YtelViaE9Jb1JnM2RTLTZrYWtYTVpLdklR?oc=5",
-          "date": "2026-11-19",
-          "source": "Business Wire",
+          "titre": "FirstCash Holdings, Inc. $FCFS Shares Sold by State Street Corp - MarketBeat",
+          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWNab0FVOUdYQmp2OWdGbW9FU2NxaVl4a21SZndEVVZ1MHlnSU9MWjU1Z3Bad195cktZRTdfZHI5WGo3Tnk0NWVNeGhfVDc3Q0RSQzV0M2kxQ2RPZWJ3dmlTVmpoRHpINWlJcVp6N1pES0xXV1pLbl9tNFJUcW9iV3NHaE8ybW5Od0I2REl3UXJINmI1YVRqdHlFYTN1RGZfYjVVd1dEVGt3M2JXOTU0YllYSm14Rm5NbFZsVDdn?oc=5",
+          "date": "2026-11-27",
+          "source": "MarketBeat",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "BHE: Benchmark Electronics Inc. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41eTNQeWZTSFZ4UlpkcEtqbzlIYl9aZ3NhYnVrbmhLTHBZZTI3N3BXRjVfUWQyVkxQQjk3YWk4Y29WX0tWWDJDTQ?oc=5",
-          "date": "2026-11-10",
-          "source": "Stocktwits",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Two Congressmen Are Buying the Same $2B Small Cap Stock You’ve Likely Never Heard Of - Benzinga",
-          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOVF0cGxHaDgtZk1tcmt3dlczTHJGSndXZG9rVGFUWk1NajhncGhxc281WHVyUi03ZlVYc09Rb2M3U2xfd3BRWWJVQ0wwT2JiVmxVbDUtVml5a01COVp3MnNKWXd4SVZSM2Rsanp0NW5RNlY4ODhyZkxVRGtRbFF1Zmw0dXRlVlZ6Skstd3U2WTB4UnA2TGRxajlEZzZpcTF4V2lRdGdVWDY5M1lVLV9DV210Y2dVcmlBQ0tBNklqWlNyWjgzZE9tTGJkQjBiTnBuTkE?oc=5",
-          "date": "2026-11-10",
-          "source": "Benzinga",
+          "titre": "Weekly Recap: Revenue and EPS growth and Ramsdens deal target - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3B3THh2cnEtblF2RkJTaHJtNlNSalM3bmRJUDRaaG1FWlE5UkNubXdyZHlHMnJULTNfQVNJYXBpWk9oZTRuZWVpTTRRRURocFRKMmp2NVFNR2hTdmRSNXVxSVdBWTc5S2JpcnVkVUZ4MENNbWFya0JiS0xhX1piYnQ4UmRaLUFuUGhBdDVxQThVMHRKOVhxb0FYYk5DdGI5bHBxOW9vRjJTVHFFeUd1Q3dhQTNwQW5QQ2k4dWFlMA?oc=5",
+          "date": "2026-11-23",
+          "source": "TradingView",
           "gravite": 0,
           "mots": [],
           "raisons": []
         }
       ],
-      "explications": []
+      "explications": [
+        {
+          "titre": "FirstCash: Core Pawn Strength Outweighs AFF Drag After The Selloff - Seeking Alpha",
+          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1FUGpUS2RMUjFIMGc5LWxiZUNPZ0o3VEdKWFpUbzlvRV95THJKS3pQWjZxX1NHX0RiejVKM2MzZEMzUnNYMjZlM3F0V0lfMGNlWTAtOS0tU3VPbEM3Ukk5LXhIQXhodUR6M01GWUIxTkQ2blpHVzJjcE5Qc1A5bTlqNTllSWNtZ0RzUlVnaFVqa2F0MVJLM3M0WmR6TzF6V3RpbmlDWHU0Zw?oc=5",
+          "date": "2026-11-05",
+          "source": "Seeking Alpha",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "repli de tout le secteur"
+          ]
+        }
+      ]
     },
-    "ticket": 141
+    "ticket": 142
   },
   "radar_proposes": [
     "MCD",
@@ -318,7 +340,8 @@
     "PAAS.TO",
     "WEIR.L",
     "ODFL",
-    "BHE"
+    "BHE",
+    "FCFS"
   ],
   "achats": [],
   "historique": [
@@ -13537,6 +13560,117 @@
       "image": "rapports/propositions/2026-11-24.png",
       "ticket": 139,
       "decision": "expirée"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-01",
+      "cree_le": "2026-12-01T07:42+00:00",
+      "liberation": 111.32524283159937,
+      "reserve_pct": null,
+      "score": 85.85658825973482,
+      "ordres": [
+        {
+          "ticker": "BHE",
+          "side": "buy",
+          "quantity": 2.0,
+          "price": 55.162621415799684,
+          "reason": "opportunité radar (score 86)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "BHE",
+        "nom": "Benchmark Electronics, Inc.",
+        "isin": "BHE",
+        "type": "action",
+        "prix": 60.09000015258789,
+        "score": 85.85658825973482,
+        "baisse": 0.3897583266422878,
+        "perf_5ans": 1.5644189207426873,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.325215905739695,
+        "pos_12m": 0.7794432548179872,
+        "n_12m": 467,
+        "base_moy_12m": 0.12433347773722922,
+        "pire_12m": -0.5301787656127728,
+        "vs_marche_3m": -0.09668461049469601,
+        "devise": "USD",
+        "prix_eur": 55.162621415799684,
+        "fondamental": 80.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +19.1% sur un an",
+          "bénéfices +20.5% sur un an",
+          "⚠️ bénéfice attendu 3.45 contre 1.54 publié (+124%) : bases de calcul différentes (ajusté/comptable ou division d'actions), chiffre ignoré",
+          "analystes : « achat fort » (1.5/5, 3 avis)",
+          "objectif moyen des analystes : +40%",
+          "P/E attendu 17.9 (actuel 40.0) non fiable : à vérifier à la main",
+          "marge nette 2%",
+          "dette / capitaux propres 24 %",
+          "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 82.3,
+        "braderie": false,
+        "perf_1an": 0.35268602356465784,
+        "bonus_braderie": 0.0,
+        "n_episodes": 6
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
+        "vs_marche_3m": -0.09668461049469601,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "Methode Electronics, Inc. (MEI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NcmltaUxjYjJIZlROQ2lmQVpKV3lEQjc5NDBpSkxNSmRxdmNzb3FOOUY4QkdWcnBrc3JBUnhwanBOaFJKNGRqS3cwOTgyQWJa?oc=5",
+            "date": "2026-11-29",
+            "source": "Yahoo! Finance Canada",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Benchmark Electronics, Inc. (BHE) Stock Forecasts - Yahoo Finance",
+            "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHYxQ3Bvb0ZUaGhiM1RYT01xMnRRb2MtYW9NOVprOHhMWHZxRy0zSzd4OXE0aGtNaElfbDV1eUhrWDBDU01lZG11SWtSeXdDRTJYUmVuUlN5ekdtc1NuSFhYajkxQWE5V3NtMzhkc2dnbXNhZTcySGdEWXJjeGR6TkdjMEV3aVdpMWZuU3drcw?oc=5",
+            "date": "2026-11-26",
+            "source": "Yahoo Finance",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "TrellisWare Selects Benchmark as European Manufacturing Partner for Tactical Communications - Business Wire",
+            "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFl1WlVRUEFGUXBZVEZjWkM0SFRNeTlvYzlDZndDWXVyazVMck9uZF8yUlRUTExfTG5TX1c5WXBtZ0I2VTRpLWd0UkpPVk9ZLUh5MWkxWTNkOXBicENFbTVfSHhlSndNZ1gzelhETEJ6OFV3bmJiZDNlUm9QdTdhX05kakVkR2dvZTdQLTVwa1g1cU9PdEg2NjRlVUlMOWZKVi1xQkJrMl9KMWQwajYzXzZxZWFBbk9oeWZRb1EyTjE0ejhyRXBSc2YtelViaE9Jb1JnM2RTLTZrYWtYTVpLdklR?oc=5",
+            "date": "2026-11-19",
+            "source": "Business Wire",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "BHE: Benchmark Electronics Inc. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+            "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41eTNQeWZTSFZ4UlpkcEtqbzlIYl9aZ3NhYnVrbmhLTHBZZTI3N3BXRjVfUWQyVkxQQjk3YWk4Y29WX0tWWDJDTQ?oc=5",
+            "date": "2026-11-10",
+            "source": "Stocktwits",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Two Congressmen Are Buying the Same $2B Small Cap Stock You’ve Likely Never Heard Of - Benzinga",
+            "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOVF0cGxHaDgtZk1tcmt3dlczTHJGSndXZG9rVGFUWk1NajhncGhxc281WHVyUi03ZlVYc09Rb2M3U2xfd3BRWWJVQ0wwT2JiVmxVbDUtVml5a01COVp3MnNKWXd4SVZSM2Rsanp0NW5RNlY4ODhyZkxVRGtRbFF1Zmw0dXRlVlZ6Skstd3U2WTB4UnA2TGRxajlEZzZpcTF4V2lRdGdVWDY5M1lVLV9DV210Y2dVcmlBQ0tBNklqWlNyWjgzZE9tTGJkQjBiTnBuTkE?oc=5",
+            "date": "2026-11-10",
+            "source": "Benzinga",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": []
+      },
+      "ticket": 141,
+      "decision": "sans réponse"
     }
   ]
 }
