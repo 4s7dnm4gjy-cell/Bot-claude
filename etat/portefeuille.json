@@ -45,135 +45,114 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-02",
-    "cree_le": "2026-12-02T14:25+00:00",
-    "liberation": 158.27103821462495,
+    "date": "2026-12-03",
+    "cree_le": "2026-12-03T18:48+00:00",
+    "liberation": 138.98022609208988,
     "reserve_pct": null,
-    "score": 89.06750281564962,
+    "score": 91.75434767922638,
     "ordres": [
       {
-        "ticker": "FCFS",
+        "ticker": "7735.T",
         "side": "buy",
-        "quantity": 1.0,
-        "price": 157.27103821462495,
-        "reason": "opportunité radar (score 89)"
+        "quantity": 3.0,
+        "price": 45.99340869736329,
+        "reason": "opportunité radar (score 92)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "FCFS",
-      "nom": "FirstCash",
-      "isin": "FCFS",
+      "ticker": "7735.T",
+      "nom": "SCREEN Holdings",
+      "isin": "7735.T",
       "type": "action",
-      "prix": 170.64999389648438,
-      "score": 89.06750281564962,
-      "baisse": 0.2763897303759115,
-      "perf_5ans": 1.7228953209769267,
+      "prix": 7996.0,
+      "score": 91.75434767922638,
+      "baisse": 0.5879674206629213,
+      "perf_5ans": 3.0876644057069464,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 0.27499227607163185,
-      "pos_12m": 0.7527950310559006,
-      "n_12m": 805,
-      "base_moy_12m": 0.2519423092019433,
-      "pire_12m": -0.6273946052098385,
-      "vs_marche_3m": -0.17624941037091058,
-      "devise": "USD",
-      "prix_eur": 157.27103821462495,
-      "fondamental": 76.0,
+      "moy_12m": 0.33798555417917164,
+      "pos_12m": 0.6517615176151762,
+      "n_12m": 738,
+      "base_moy_12m": 0.2674109638329412,
+      "pire_12m": -0.7571800277066592,
+      "vs_marche_3m": -0.39748512697641314,
+      "devise": "JPY",
+      "prix_eur": 45.99340869736329,
+      "fondamental": 72.5,
       "fondamental_notes": [
-        "secteur financier : chiffre d'affaires, marge et dette non comparables (points neutres)",
-        "bénéfices +25.3% sur un an",
-        "bénéfices attendus +38% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-        "analystes : « achat fort » (1.0/5, 4 avis)",
-        "objectif moyen des analystes : +37%",
-        "P/E attendu 14.2 (actuel 19.6), retenu 16.9 : la moitié seulement de la croissance attendue est comptée",
-        "données du 2026-10-30 (Yahoo indisponible aujourd'hui)"
+        "chiffre d'affaires +34.8% sur un an",
+        "bénéfices +78.9% sur un an",
+        "bénéfices attendus +69% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+        "analystes : « achat » (2.2/5, 16 avis)",
+        "objectif des analystes +110% : peu crédible, probablement pas encore révisé",
+        "P/E attendu 9.0 (actuel 15.2), retenu 12.1 : la moitié seulement de la croissance attendue est comptée",
+        "marge nette 15%",
+        "dette / capitaux propres 2 %",
+        "⚠️ chute de -40% vs marché en 3 mois : braderie non retenue (bénéfices attendus +69% : attente trop élevée pour s'y fier) (-12 pts)",
+        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 81.2,
+      "score_global": 80.2,
       "braderie": false,
-      "perf_1an": 0.08664122426667853,
+      "perf_1an": 0.2616128525773922,
       "bonus_braderie": 0.0,
-      "n_episodes": 7
+      "n_episodes": 8
     },
     "actualites": {
       "verdict": "orange",
-      "resume": "raisons de la baisse déjà publiées : repli de tout le secteur (pas une braderie sans raison) (3 mois : -18% vs marché)",
-      "vs_marche_3m": -0.17624941037091058,
-      "alertes": [
-        {
-          "titre": "FIRSTCASH HOLDINGS, INC. FCFS INVESTORS: Contact Kirby McInerney LLP About the Firm’s Securities Investigation Following 14.7% Share Drop - Business Wire",
-          "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQi1aZmcwODZGYjVDakJQOHA2My1kTGxjUHhmeldlLXVzOVo1dFM0dEJiRjF4VkhZdTBSWWpKR25SbVJFQzdrWVJzbXFmenYxbnprd0toYXZxbzM4ZnFXWE5zek1lOTFXejNtTXFTb19rMHctQnlUdFRSUmZJeFU5dkJmM0hIdS1PUzNITU9YRk9SVURiWUdUcmZsdG9mRkE0TlE3OWRRcHVFTHlMalFlbEZkd2FXdjhfMGFMUllFNHZDeHlIYVRLNWdXNzNUbHplM0l2b0V2OTB5SzE3aUZrQXhMdnZBcnFQUmR5Zm0zX2p5R085cEs0R3pxazA5OVV4WV9zbjlZMGpSYzJ5SGl5QmtPZVdaUUVCT3c?oc=5",
-          "date": "2026-11-05",
-          "source": "Business Wire",
-          "gravite": 1,
-          "mots": [
-            "investigation"
-          ],
-          "raisons": []
-        }
-      ],
+      "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -40% vs marché)",
+      "vs_marche_3m": -0.39748512697641314,
+      "alertes": [],
       "recents": [
         {
-          "titre": "Trading Attention on FirstCash (NASDAQ:FCFS) Stock: Third Quarter Results, Ramsdens Acquisition and Credit Facility Amendment - kalkine.com",
-          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3BtY2VHNmZLbDh2TndHeUo0OEpmbDAtWHgxUEhNaG1ZdzBOV3NBUGR1RmNvb01wS2kxaU8yUnFiMXJzcDlMMXlLdzBjRm9HblQxVk5SSVVmM1BWcGpJRFRBeW5UVEMxRVlvdWJHdkhrZVRDUTRETUlyVUdvZHl4ZDhDR3RKM2RPckZ0VWNyazhxdE1CVWM1MldFQmJCbFZXdnNiRl90QWZPVTlybXlSbFdpdW9DYUN3S3lXY0JveDVCRXFNS1RQNTRETEc1Wk94OEktUF9fMnFydk4zbEJ4UG9KbGFvRnFOUU00?oc=5",
+          "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
+          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xNEFpc3RNcG1LV1ZXZVNsOVRKMHhtX1lCVC1WcE9td3IxaExhWGhPY0xQak5yRGViZEVEb21ycVZDOGpoVGlhcQ?oc=5",
+          "date": "2026-12-02",
+          "source": "EduBourse",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Nikkei Retreat 3.6% on Tech Stock Selling - وكالة سبأ",
+          "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YaXlLUTRiQXdJaVd5MGhIWnE3WlVTcVZaVUZDYW5idzhhc284QUVrd2djbmFSN1ZSWDBTR2p2UlpTTWtTdnhFanJEbHVyN28?oc=5",
+          "date": "2026-12-02",
+          "source": "وكالة سبأ",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Matrice des capital-options JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
+          "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwazlidzVHaHl6ejdEaG9FMG41bkZseXhYQlJYckFiMHZMVjJfdi1MTlhOeEExcFd4UnlKbkYxR2k3aHpzc18xVmMxd0FZeXNOSjNhNlh0QjBvaldqRHc?oc=5",
           "date": "2026-12-01",
-          "source": "kalkine.com",
+          "source": "Yahoo Finance France",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "FirstCash Holdings, Inc. (NASDAQ:FCFS) Stock Has Consensus Price Target of $247.50 - MarketBeat",
-          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXg5aF9STW1GaVBTNy1VUWcwUlpNM2FFTnBiUGxrOEcxTzVEZTg2TGdHSC13M2RyMjNEWi00UmJ1Z1RfLWxFeF9JeXBNdXlIWWpGRzR3VjJZQWg2NEc5bXNXOUppR0VpYUxjeEloUUtVNWtsaE1hYS0xeGloX3JYZTluY3B2RWN6OGpDaVdLNnpCNkVkWE1PMktnRjZ3bmdPdXpUamVoR0JQbGRnZ1hpamdaWDFYQVJGeW1MbzYtMGZiX2NMclF1VnBTeWMxRFZqckZxamxpUQ?oc=5",
-          "date": "2026-11-29",
-          "source": "MarketBeat",
+          "titre": "Compte de résultat JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
+          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05YXlVTTBndE8waUJPU1dDZVB0OGZISFRkaC1aMUNvN19rcDFvZjVNRWhZTnN6bWpuU2VEVUtZZkM1ZkRXVm1KWVRQM2s4ZlBIY0xEZXFwaXhBRS1ZNXM3NUt3?oc=5",
+          "date": "2026-11-30",
+          "source": "Yahoo Finance France",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "FirstCash, EZCORP and the Economics of Gold-Backed Loans - Kalkine India",
-          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3p4RWpDekZNSXR0b2JwRTY3Qjh6ZGl1cWdSZnNCQXotWFA1bURMTnhiZ21CV1ZLVkYyc2xJSTNOSm14TFBKTk5VaWF1WEF2NUdiR1hzTENuT1M3eWxjR19vY29JYUZHa3J4UjF0QmxSMjVVQ2NNN1JHQTZlMEtGR3B3Mkt0OW9FZy1wOG1SQkJxd0xVd0l2SlNUbkVYVVc3bXltMU9yZXYzS0lyd2w4RFIzMzk?oc=5",
-          "date": "2026-11-27",
-          "source": "Kalkine India",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "FirstCash Holdings, Inc. $FCFS Shares Sold by State Street Corp - MarketBeat",
-          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWNab0FVOUdYQmp2OWdGbW9FU2NxaVl4a21SZndEVVZ1MHlnSU9MWjU1Z3Bad195cktZRTdfZHI5WGo3Tnk0NWVNeGhfVDc3Q0RSQzV0M2kxQ2RPZWJ3dmlTVmpoRHpINWlJcVp6N1pES0xXV1pLbl9tNFJUcW9iV3NHaE8ybW5Od0I2REl3UXJINmI1YVRqdHlFYTN1RGZfYjVVd1dEVGt3M2JXOTU0YllYSm14Rm5NbFZsVDdn?oc=5",
-          "date": "2026-11-27",
-          "source": "MarketBeat",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Weekly Recap: Revenue and EPS growth and Ramsdens deal target - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3B3THh2cnEtblF2RkJTaHJtNlNSalM3bmRJUDRaaG1FWlE5UkNubXdyZHlHMnJULTNfQVNJYXBpWk9oZTRuZWVpTTRRRURocFRKMmp2NVFNR2hTdmRSNXVxSVdBWTc5S2JpcnVkVUZ4MENNbWFya0JiS0xhX1piYnQ4UmRaLUFuUGhBdDVxQThVMHRKOVhxb0FYYk5DdGI5bHBxOW9vRjJTVHFFeUd1Q3dhQTNwQW5QQ2k4dWFlMA?oc=5",
-          "date": "2026-11-23",
-          "source": "TradingView",
+          "titre": "SCREEN Holdings Co., Ltd. (SCRNY) recent insider transactions - Yahoo Finance UK",
+          "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oczZFTEFvN05jSFl6Q25DSURUVUhBcUFEazloUzllcjM4QnlSOGI5TDFUSjlGOVBpN0NZa0lfdVcyREtGQUlxVndOQzRvQ3RVLTdwZm1LT2tXV2xxTFF2MWlOOXVCdzdHU1ZROExpRQ?oc=5",
+          "date": "2026-11-30",
+          "source": "Yahoo Finance UK",
           "gravite": 0,
           "mots": [],
           "raisons": []
         }
       ],
-      "explications": [
-        {
-          "titre": "FirstCash: Core Pawn Strength Outweighs AFF Drag After The Selloff - Seeking Alpha",
-          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1FUGpUS2RMUjFIMGc5LWxiZUNPZ0o3VEdKWFpUbzlvRV95THJKS3pQWjZxX1NHX0RiejVKM2MzZEMzUnNYMjZlM3F0V0lfMGNlWTAtOS0tU3VPbEM3Ukk5LXhIQXhodUR6M01GWUIxTkQ2blpHVzJjcE5Qc1A5bTlqNTllSWNtZ0RzUlVnaFVqa2F0MVJLM3M0WmR6TzF6V3RpbmlDWHU0Zw?oc=5",
-          "date": "2026-11-05",
-          "source": "Seeking Alpha",
-          "gravite": 0,
-          "mots": [],
-          "raisons": [
-            "repli de tout le secteur"
-          ]
-        }
-      ]
+      "explications": []
     },
-    "ticket": 142
+    "ticket": 143
   },
   "radar_proposes": [
     "MCD",
@@ -341,7 +320,8 @@
     "WEIR.L",
     "ODFL",
     "BHE",
-    "FCFS"
+    "FCFS",
+    "7735.T"
   ],
   "achats": [],
   "historique": [
@@ -13670,6 +13650,139 @@
         "explications": []
       },
       "ticket": 141,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-02",
+      "cree_le": "2026-12-02T14:25+00:00",
+      "liberation": 158.27103821462495,
+      "reserve_pct": null,
+      "score": 89.06750281564962,
+      "ordres": [
+        {
+          "ticker": "FCFS",
+          "side": "buy",
+          "quantity": 1.0,
+          "price": 157.27103821462495,
+          "reason": "opportunité radar (score 89)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "FCFS",
+        "nom": "FirstCash",
+        "isin": "FCFS",
+        "type": "action",
+        "prix": 170.64999389648438,
+        "score": 89.06750281564962,
+        "baisse": 0.2763897303759115,
+        "perf_5ans": 1.7228953209769267,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.27499227607163185,
+        "pos_12m": 0.7527950310559006,
+        "n_12m": 805,
+        "base_moy_12m": 0.2519423092019433,
+        "pire_12m": -0.6273946052098385,
+        "vs_marche_3m": -0.17624941037091058,
+        "devise": "USD",
+        "prix_eur": 157.27103821462495,
+        "fondamental": 76.0,
+        "fondamental_notes": [
+          "secteur financier : chiffre d'affaires, marge et dette non comparables (points neutres)",
+          "bénéfices +25.3% sur un an",
+          "bénéfices attendus +38% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+          "analystes : « achat fort » (1.0/5, 4 avis)",
+          "objectif moyen des analystes : +37%",
+          "P/E attendu 14.2 (actuel 19.6), retenu 16.9 : la moitié seulement de la croissance attendue est comptée",
+          "données du 2026-10-30 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 81.2,
+        "braderie": false,
+        "perf_1an": 0.08664122426667853,
+        "bonus_braderie": 0.0,
+        "n_episodes": 7
+      },
+      "actualites": {
+        "verdict": "orange",
+        "resume": "raisons de la baisse déjà publiées : repli de tout le secteur (pas une braderie sans raison) (3 mois : -18% vs marché)",
+        "vs_marche_3m": -0.17624941037091058,
+        "alertes": [
+          {
+            "titre": "FIRSTCASH HOLDINGS, INC. FCFS INVESTORS: Contact Kirby McInerney LLP About the Firm’s Securities Investigation Following 14.7% Share Drop - Business Wire",
+            "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQi1aZmcwODZGYjVDakJQOHA2My1kTGxjUHhmeldlLXVzOVo1dFM0dEJiRjF4VkhZdTBSWWpKR25SbVJFQzdrWVJzbXFmenYxbnprd0toYXZxbzM4ZnFXWE5zek1lOTFXejNtTXFTb19rMHctQnlUdFRSUmZJeFU5dkJmM0hIdS1PUzNITU9YRk9SVURiWUdUcmZsdG9mRkE0TlE3OWRRcHVFTHlMalFlbEZkd2FXdjhfMGFMUllFNHZDeHlIYVRLNWdXNzNUbHplM0l2b0V2OTB5SzE3aUZrQXhMdnZBcnFQUmR5Zm0zX2p5R085cEs0R3pxazA5OVV4WV9zbjlZMGpSYzJ5SGl5QmtPZVdaUUVCT3c?oc=5",
+            "date": "2026-11-05",
+            "source": "Business Wire",
+            "gravite": 1,
+            "mots": [
+              "investigation"
+            ],
+            "raisons": []
+          }
+        ],
+        "recents": [
+          {
+            "titre": "Trading Attention on FirstCash (NASDAQ:FCFS) Stock: Third Quarter Results, Ramsdens Acquisition and Credit Facility Amendment - kalkine.com",
+            "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3BtY2VHNmZLbDh2TndHeUo0OEpmbDAtWHgxUEhNaG1ZdzBOV3NBUGR1RmNvb01wS2kxaU8yUnFiMXJzcDlMMXlLdzBjRm9HblQxVk5SSVVmM1BWcGpJRFRBeW5UVEMxRVlvdWJHdkhrZVRDUTRETUlyVUdvZHl4ZDhDR3RKM2RPckZ0VWNyazhxdE1CVWM1MldFQmJCbFZXdnNiRl90QWZPVTlybXlSbFdpdW9DYUN3S3lXY0JveDVCRXFNS1RQNTRETEc1Wk94OEktUF9fMnFydk4zbEJ4UG9KbGFvRnFOUU00?oc=5",
+            "date": "2026-12-01",
+            "source": "kalkine.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "FirstCash Holdings, Inc. (NASDAQ:FCFS) Stock Has Consensus Price Target of $247.50 - MarketBeat",
+            "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVXg5aF9STW1GaVBTNy1VUWcwUlpNM2FFTnBiUGxrOEcxTzVEZTg2TGdHSC13M2RyMjNEWi00UmJ1Z1RfLWxFeF9JeXBNdXlIWWpGRzR3VjJZQWg2NEc5bXNXOUppR0VpYUxjeEloUUtVNWtsaE1hYS0xeGloX3JYZTluY3B2RWN6OGpDaVdLNnpCNkVkWE1PMktnRjZ3bmdPdXpUamVoR0JQbGRnZ1hpamdaWDFYQVJGeW1MbzYtMGZiX2NMclF1VnBTeWMxRFZqckZxamxpUQ?oc=5",
+            "date": "2026-11-29",
+            "source": "MarketBeat",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "FirstCash, EZCORP and the Economics of Gold-Backed Loans - Kalkine India",
+            "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3p4RWpDekZNSXR0b2JwRTY3Qjh6ZGl1cWdSZnNCQXotWFA1bURMTnhiZ21CV1ZLVkYyc2xJSTNOSm14TFBKTk5VaWF1WEF2NUdiR1hzTENuT1M3eWxjR19vY29JYUZHa3J4UjF0QmxSMjVVQ2NNN1JHQTZlMEtGR3B3Mkt0OW9FZy1wOG1SQkJxd0xVd0l2SlNUbkVYVVc3bXltMU9yZXYzS0lyd2w4RFIzMzk?oc=5",
+            "date": "2026-11-27",
+            "source": "Kalkine India",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "FirstCash Holdings, Inc. $FCFS Shares Sold by State Street Corp - MarketBeat",
+            "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWNab0FVOUdYQmp2OWdGbW9FU2NxaVl4a21SZndEVVZ1MHlnSU9MWjU1Z3Bad195cktZRTdfZHI5WGo3Tnk0NWVNeGhfVDc3Q0RSQzV0M2kxQ2RPZWJ3dmlTVmpoRHpINWlJcVp6N1pES0xXV1pLbl9tNFJUcW9iV3NHaE8ybW5Od0I2REl3UXJINmI1YVRqdHlFYTN1RGZfYjVVd1dEVGt3M2JXOTU0YllYSm14Rm5NbFZsVDdn?oc=5",
+            "date": "2026-11-27",
+            "source": "MarketBeat",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Weekly Recap: Revenue and EPS growth and Ramsdens deal target - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3B3THh2cnEtblF2RkJTaHJtNlNSalM3bmRJUDRaaG1FWlE5UkNubXdyZHlHMnJULTNfQVNJYXBpWk9oZTRuZWVpTTRRRURocFRKMmp2NVFNR2hTdmRSNXVxSVdBWTc5S2JpcnVkVUZ4MENNbWFya0JiS0xhX1piYnQ4UmRaLUFuUGhBdDVxQThVMHRKOVhxb0FYYk5DdGI5bHBxOW9vRjJTVHFFeUd1Q3dhQTNwQW5QQ2k4dWFlMA?oc=5",
+            "date": "2026-11-23",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": [
+          {
+            "titre": "FirstCash: Core Pawn Strength Outweighs AFF Drag After The Selloff - Seeking Alpha",
+            "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk1FUGpUS2RMUjFIMGc5LWxiZUNPZ0o3VEdKWFpUbzlvRV95THJKS3pQWjZxX1NHX0RiejVKM2MzZEMzUnNYMjZlM3F0V0lfMGNlWTAtOS0tU3VPbEM3Ukk5LXhIQXhodUR6M01GWUIxTkQ2blpHVzJjcE5Qc1A5bTlqNTllSWNtZ0RzUlVnaFVqa2F0MVJLM3M0WmR6TzF6V3RpbmlDWHU0Zw?oc=5",
+            "date": "2026-11-05",
+            "source": "Seeking Alpha",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "repli de tout le secteur"
+            ]
+          }
+        ]
+      },
+      "ticket": 142,
       "decision": "sans réponse"
     }
   ]
