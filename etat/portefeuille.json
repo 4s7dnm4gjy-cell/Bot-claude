@@ -43,117 +43,7 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": {
-    "type": "opportunite",
-    "date": "2026-12-03",
-    "cree_le": "2026-12-03T18:48+00:00",
-    "liberation": 138.98022609208988,
-    "reserve_pct": null,
-    "score": 91.75434767922638,
-    "ordres": [
-      {
-        "ticker": "7735.T",
-        "side": "buy",
-        "quantity": 3.0,
-        "price": 45.99340869736329,
-        "reason": "opportunité radar (score 92)"
-      }
-    ],
-    "notes": [],
-    "total": 0,
-    "radar": {
-      "ticker": "7735.T",
-      "nom": "SCREEN Holdings",
-      "isin": "7735.T",
-      "type": "action",
-      "prix": 7996.0,
-      "score": 91.75434767922638,
-      "baisse": 0.5879674206629213,
-      "perf_5ans": 3.0876644057069464,
-      "tranche": "80-100 (soldé)",
-      "moy_12m": 0.33798555417917164,
-      "pos_12m": 0.6517615176151762,
-      "n_12m": 738,
-      "base_moy_12m": 0.2674109638329412,
-      "pire_12m": -0.7571800277066592,
-      "vs_marche_3m": -0.39748512697641314,
-      "devise": "JPY",
-      "prix_eur": 45.99340869736329,
-      "fondamental": 72.5,
-      "fondamental_notes": [
-        "chiffre d'affaires +34.8% sur un an",
-        "bénéfices +78.9% sur un an",
-        "bénéfices attendus +69% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-        "analystes : « achat » (2.2/5, 16 avis)",
-        "objectif des analystes +110% : peu crédible, probablement pas encore révisé",
-        "P/E attendu 9.0 (actuel 15.2), retenu 12.1 : la moitié seulement de la croissance attendue est comptée",
-        "marge nette 15%",
-        "dette / capitaux propres 2 %",
-        "⚠️ chute de -40% vs marché en 3 mois : braderie non retenue (bénéfices attendus +69% : attente trop élevée pour s'y fier) (-12 pts)",
-        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
-      ],
-      "score_global": 80.2,
-      "braderie": false,
-      "perf_1an": 0.2616128525773922,
-      "bonus_braderie": 0.0,
-      "n_episodes": 8
-    },
-    "actualites": {
-      "verdict": "orange",
-      "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -40% vs marché)",
-      "vs_marche_3m": -0.39748512697641314,
-      "alertes": [],
-      "recents": [
-        {
-          "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
-          "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xNEFpc3RNcG1LV1ZXZVNsOVRKMHhtX1lCVC1WcE9td3IxaExhWGhPY0xQak5yRGViZEVEb21ycVZDOGpoVGlhcQ?oc=5",
-          "date": "2026-12-02",
-          "source": "EduBourse",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Nikkei Retreat 3.6% on Tech Stock Selling - وكالة سبأ",
-          "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YaXlLUTRiQXdJaVd5MGhIWnE3WlVTcVZaVUZDYW5idzhhc284QUVrd2djbmFSN1ZSWDBTR2p2UlpTTWtTdnhFanJEbHVyN28?oc=5",
-          "date": "2026-12-02",
-          "source": "وكالة سبأ",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Matrice des capital-options JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
-          "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwazlidzVHaHl6ejdEaG9FMG41bkZseXhYQlJYckFiMHZMVjJfdi1MTlhOeEExcFd4UnlKbkYxR2k3aHpzc18xVmMxd0FZeXNOSjNhNlh0QjBvaldqRHc?oc=5",
-          "date": "2026-12-01",
-          "source": "Yahoo Finance France",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Compte de résultat JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
-          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05YXlVTTBndE8waUJPU1dDZVB0OGZISFRkaC1aMUNvN19rcDFvZjVNRWhZTnN6bWpuU2VEVUtZZkM1ZkRXVm1KWVRQM2s4ZlBIY0xEZXFwaXhBRS1ZNXM3NUt3?oc=5",
-          "date": "2026-11-30",
-          "source": "Yahoo Finance France",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "SCREEN Holdings Co., Ltd. (SCRNY) recent insider transactions - Yahoo Finance UK",
-          "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oczZFTEFvN05jSFl6Q25DSURUVUhBcUFEazloUzllcjM4QnlSOGI5TDFUSjlGOVBpN0NZa0lfdVcyREtGQUlxVndOQzRvQ3RVLTdwZm1LT2tXV2xxTFF2MWlOOXVCdzdHU1ZROExpRQ?oc=5",
-          "date": "2026-11-30",
-          "source": "Yahoo Finance UK",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        }
-      ],
-      "explications": []
-    },
-    "ticket": 143
-  },
+  "opportunite": null,
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -13783,6 +13673,118 @@
         ]
       },
       "ticket": 142,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-03",
+      "cree_le": "2026-12-03T18:48+00:00",
+      "liberation": 138.98022609208988,
+      "reserve_pct": null,
+      "score": 91.75434767922638,
+      "ordres": [
+        {
+          "ticker": "7735.T",
+          "side": "buy",
+          "quantity": 3.0,
+          "price": 45.99340869736329,
+          "reason": "opportunité radar (score 92)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "7735.T",
+        "nom": "SCREEN Holdings",
+        "isin": "7735.T",
+        "type": "action",
+        "prix": 7996.0,
+        "score": 91.75434767922638,
+        "baisse": 0.5879674206629213,
+        "perf_5ans": 3.0876644057069464,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.33798555417917164,
+        "pos_12m": 0.6517615176151762,
+        "n_12m": 738,
+        "base_moy_12m": 0.2674109638329412,
+        "pire_12m": -0.7571800277066592,
+        "vs_marche_3m": -0.39748512697641314,
+        "devise": "JPY",
+        "prix_eur": 45.99340869736329,
+        "fondamental": 72.5,
+        "fondamental_notes": [
+          "chiffre d'affaires +34.8% sur un an",
+          "bénéfices +78.9% sur un an",
+          "bénéfices attendus +69% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+          "analystes : « achat » (2.2/5, 16 avis)",
+          "objectif des analystes +110% : peu crédible, probablement pas encore révisé",
+          "P/E attendu 9.0 (actuel 15.2), retenu 12.1 : la moitié seulement de la croissance attendue est comptée",
+          "marge nette 15%",
+          "dette / capitaux propres 2 %",
+          "⚠️ chute de -40% vs marché en 3 mois : braderie non retenue (bénéfices attendus +69% : attente trop élevée pour s'y fier) (-12 pts)",
+          "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 80.2,
+        "braderie": false,
+        "perf_1an": 0.2616128525773922,
+        "bonus_braderie": 0.0,
+        "n_episodes": 8
+      },
+      "actualites": {
+        "verdict": "orange",
+        "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -40% vs marché)",
+        "vs_marche_3m": -0.39748512697641314,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
+            "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xNEFpc3RNcG1LV1ZXZVNsOVRKMHhtX1lCVC1WcE9td3IxaExhWGhPY0xQak5yRGViZEVEb21ycVZDOGpoVGlhcQ?oc=5",
+            "date": "2026-12-02",
+            "source": "EduBourse",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Nikkei Retreat 3.6% on Tech Stock Selling - وكالة سبأ",
+            "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YaXlLUTRiQXdJaVd5MGhIWnE3WlVTcVZaVUZDYW5idzhhc284QUVrd2djbmFSN1ZSWDBTR2p2UlpTTWtTdnhFanJEbHVyN28?oc=5",
+            "date": "2026-12-02",
+            "source": "وكالة سبأ",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Matrice des capital-options JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
+            "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwazlidzVHaHl6ejdEaG9FMG41bkZseXhYQlJYckFiMHZMVjJfdi1MTlhOeEExcFd4UnlKbkYxR2k3aHpzc18xVmMxd0FZeXNOSjNhNlh0QjBvaldqRHc?oc=5",
+            "date": "2026-12-01",
+            "source": "Yahoo Finance France",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Compte de résultat JX Advanced Metals Corporation (JXADF) - Yahoo Finance France",
+            "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05YXlVTTBndE8waUJPU1dDZVB0OGZISFRkaC1aMUNvN19rcDFvZjVNRWhZTnN6bWpuU2VEVUtZZkM1ZkRXVm1KWVRQM2s4ZlBIY0xEZXFwaXhBRS1ZNXM3NUt3?oc=5",
+            "date": "2026-11-30",
+            "source": "Yahoo Finance France",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "SCREEN Holdings Co., Ltd. (SCRNY) recent insider transactions - Yahoo Finance UK",
+            "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oczZFTEFvN05jSFl6Q25DSURUVUhBcUFEazloUzllcjM4QnlSOGI5TDFUSjlGOVBpN0NZa0lfdVcyREtGQUlxVndOQzRvQ3RVLTdwZm1LT2tXV2xxTFF2MWlOOXVCdzdHU1ZROExpRQ?oc=5",
+            "date": "2026-11-30",
+            "source": "Yahoo Finance UK",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": []
+      },
+      "ticket": 143,
       "decision": "sans réponse"
     }
   ]
