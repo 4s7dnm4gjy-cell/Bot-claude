@@ -32,7 +32,8 @@
       "Drawdown EUNL.DE: 3.4% -> réserve cible 10% (60)"
     ],
     "total": 600.0,
-    "image": "rapports/propositions/2026-12-09.png"
+    "image": "rapports/propositions/2026-12-09.png",
+    "ticket": 144
   },
   "dernier_mois_plan": null,
   "palier_alerte": 0,
