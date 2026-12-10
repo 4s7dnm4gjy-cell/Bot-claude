@@ -43,7 +43,128 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": null,
+  "opportunite": {
+    "type": "opportunite",
+    "date": "2026-12-10",
+    "cree_le": "2026-12-10T06:48+00:00",
+    "liberation": 145.34081753170977,
+    "reserve_pct": null,
+    "score": 87.32271515182298,
+    "ordres": [
+      {
+        "ticker": "MLI",
+        "side": "buy",
+        "quantity": 3.0,
+        "price": 48.11360584390326,
+        "reason": "opportunité radar (score 87)"
+      }
+    ],
+    "notes": [],
+    "total": 0,
+    "radar": {
+      "ticker": "MLI",
+      "nom": "Mueller Industries",
+      "isin": "MLI",
+      "type": "action",
+      "prix": 52.36000061035156,
+      "score": 87.32271515182298,
+      "baisse": 0.25236211534330255,
+      "perf_5ans": 2.8970444083329916,
+      "tranche": "80-100 (soldé)",
+      "moy_12m": 0.2471893666257169,
+      "pos_12m": 0.7935702199661591,
+      "n_12m": 591,
+      "base_moy_12m": 0.20813583637097685,
+      "pire_12m": -0.4280713490223619,
+      "vs_marche_3m": -0.08521071627286592,
+      "devise": "USD",
+      "prix_eur": 48.11360584390326,
+      "fondamental": 85.0,
+      "fondamental_notes": [
+        "chiffre d'affaires +31.6% sur un an",
+        "bénéfices +6.4% sur un an",
+        "bénéfices attendus +19% sur 12 mois",
+        "objectif moyen des analystes : +45%",
+        "P/E attendu 11.6 (actuel 13.8)",
+        "marge nette 17%",
+        "dette / capitaux propres 1 %",
+        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+      ],
+      "score_global": 85.9,
+      "braderie": false,
+      "perf_1an": -0.05524719654858168,
+      "bonus_braderie": 0.0,
+      "n_episodes": 7
+    },
+    "actualites": {
+      "verdict": "vert",
+      "resume": "rien d'alarmant dans l'actualité (1 article(s) mineur(s), courant pour une grande entreprise) (3 mois : -9% vs marché)",
+      "vs_marche_3m": -0.08521071627286592,
+      "alertes": [
+        {
+          "titre": "MLI Investors Have Opportunity to Join Mueller Industries, Inc. Fraud Investigation with SBS Law - Business Wire",
+          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS293SFdJekdfMWh6UWRjZkRwb0ZnaTZxYzRlTU96OVBka3N5MzlaZGV0ZU93QlJDOGZMeUpHX0xnLW5pVEpveE9NeDVtVjBLeGZwU2diQXJyUXJEb2JNdU1qeVhQb0R2a2ppM1RDdlZqbnVpYUlpZWcxNXMtR0x5dWFjZU96WXVuTDVMdUUtcUJzd0t1SzhsS180LU9DdHJfakkyWVRUQUFhamxkQ0hUaXJldGhQaFNhRFQ0U1RTazZmUFhjRHRfbnpXVEtpeVotSTZfeEJWWWMwdTBmVmRvR21qdUh0OUk?oc=5",
+          "date": "2026-11-17",
+          "source": "Business Wire",
+          "gravite": 1,
+          "mots": [
+            "fraud",
+            "investigation"
+          ],
+          "raisons": []
+        }
+      ],
+      "recents": [
+        {
+          "titre": "Graphique des rendements saisonniers Ryerson Holding Corporation (RYZ) - Yahoo Finance France",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SMURKZjBKX2NjWXpMeWRoR0RXR2k1YTMydG1tT1ZDdk1JeWdVOVJlLUVjS09qb1Vna2JXOTFaaDJMajV0ME9LbUJsLUVtcE1PTGk3RVpHM3RqTDdHbVhldQ?oc=5",
+          "date": "2026-12-08",
+          "source": "Yahoo Finance France",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "How Close to Zero Debt Is Mueller Industries (NYSE:MLI) After Sales Rose 31.6%? - kalkine.ca",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEN5QWw1ZTl1a1dCNVA3YjRyenVHQUZSZlFWT0l5RzNtQktyaDhheGNkTVpvR25kcVVzTGduc2pvOU1VODRCa19SbjkwY3UxSjBiakpmb3dBQVV3dm9ELXBJWFIzZDVOdkY4SmlERUpnOFpDdVBlTkNCMHJYaXJZTnpDMkQwSjRlOUJXcTNOLVdPX3o5dUlnU2NFNVpvUGl4aS0tNFNRbUxQWGh2VlE?oc=5",
+          "date": "2026-12-08",
+          "source": "kalkine.ca",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Can Mueller Industries (NYSE:MLI) Stay Almost Debt-Free as Sales Climbed 31.6%? - Kalkine",
+          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJIbGZBeDQ5TW5xU0lOb09TTEVTTFBSblNfWHNFYVk4U2lER3U2cm9jNFN3V25sbVROVENFRjBPYzJQcUZ3bEhHU0g3cEFzVjNSbnpOb01EdDB1aTJqbkprRGlXVUhfT2t0YWdiWTRlZkwzWTBLWlhfMEt4a2NYd01tdzhXUzZqcjJvQ3pGNzBOcGJpNlJKTFNGVDBjdWZhdkpRYXFvalQzeUI3ZzU0cVhmWQ?oc=5",
+          "date": "2026-12-08",
+          "source": "Kalkine",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "The 2,000 shares Mueller Industries (MLI) director Hansen proposes to sell were valued at about $110K. - Stock Titan",
+          "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXAxcWoxM2t5bTRFbTVGTlpVd1Q0TUVKQm9hTGFSLWh5OGRjQUM3di1YbVJGVXA0Z1VpM2hpeGYyM1NZZWFUS3JmV29CRkJadFpBRnpyS2lBLXBoVGczQ3NrU05wNm82bmRVaFc3M283Y0hiLVlxUENiVmZzZTU2SmFKSzdUUmc2dFJFQ3NPQ3pvcFV5aF9NZkVTSkp4NzRFdXc?oc=5",
+          "date": "2026-12-08",
+          "source": "Stock Titan",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Mueller Industries Inc's Dividend Analysis - GuruFocus",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3E3QWhiR0lPZ3A2TUh6T3F4U19NZ3gwQWNMQzFmU1ZHdGZHbVNybXpCcC13WFNzSnl4QVNYZUxCcklseWRvZzduVkozdFp1TkhPMG8wNGlBMEFRMFZnWTNudXBsR2c5eVh4Ny1JNUFuaEwxQWFsMGMxQlhoQ3JleDhKQ19LRDQ?oc=5",
+          "date": "2026-12-04",
+          "source": "GuruFocus",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        }
+      ],
+      "explications": []
+    },
+    "ticket": 145
+  },
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -211,7 +332,8 @@
     "ODFL",
     "BHE",
     "FCFS",
-    "7735.T"
+    "7735.T",
+    "MLI"
   ],
   "achats": [],
   "historique": [
