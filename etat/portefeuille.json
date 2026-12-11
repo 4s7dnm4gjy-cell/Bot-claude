@@ -45,75 +45,63 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-10",
-    "cree_le": "2026-12-10T06:48+00:00",
-    "liberation": 145.34081753170977,
+    "date": "2026-12-11",
+    "cree_le": "2026-12-11T08:31+00:00",
+    "liberation": 104.05180370464966,
     "reserve_pct": null,
-    "score": 87.32271515182298,
+    "score": 90.44357687545069,
     "ordres": [
       {
-        "ticker": "MLI",
+        "ticker": "CMC",
         "side": "buy",
-        "quantity": 3.0,
-        "price": 48.11360584390326,
-        "reason": "opportunité radar (score 87)"
+        "quantity": 2.0,
+        "price": 51.52590185232483,
+        "reason": "opportunité radar (score 90)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "MLI",
-      "nom": "Mueller Industries",
-      "isin": "MLI",
+      "ticker": "CMC",
+      "nom": "Commercial Metals",
+      "isin": "CMC",
       "type": "action",
-      "prix": 52.36000061035156,
-      "score": 87.32271515182298,
-      "baisse": 0.25236211534330255,
-      "perf_5ans": 2.8970444083329916,
+      "prix": 55.77000045776367,
+      "score": 90.44357687545069,
+      "baisse": 0.32327824151790974,
+      "perf_5ans": 0.8741954181870439,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 0.2471893666257169,
-      "pos_12m": 0.7935702199661591,
-      "n_12m": 591,
-      "base_moy_12m": 0.20813583637097685,
-      "pire_12m": -0.4280713490223619,
-      "vs_marche_3m": -0.08521071627286592,
+      "moy_12m": 0.36863938548348524,
+      "pos_12m": 0.7992125984251969,
+      "n_12m": 762,
+      "base_moy_12m": 0.21306975185895388,
+      "pire_12m": -0.6846172587322243,
+      "vs_marche_3m": -0.12554905624780155,
       "devise": "USD",
-      "prix_eur": 48.11360584390326,
-      "fondamental": 85.0,
+      "prix_eur": 51.52590185232483,
+      "fondamental": 91.0,
       "fondamental_notes": [
-        "chiffre d'affaires +31.6% sur un an",
-        "bénéfices +6.4% sur un an",
-        "bénéfices attendus +19% sur 12 mois",
-        "objectif moyen des analystes : +45%",
-        "P/E attendu 11.6 (actuel 13.8)",
-        "marge nette 17%",
-        "dette / capitaux propres 1 %",
+        "chiffre d'affaires +25.7% sur un an",
+        "bénéfices +41.6% sur un an",
+        "bénéfices attendus +15% sur 12 mois",
+        "analystes : « achat » (1.9/5, 11 avis)",
+        "objectif moyen des analystes : +32%",
+        "P/E attendu 8.8 (actuel 10.1)",
+        "marge nette 7%",
+        "dette / capitaux propres 77 %",
         "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 85.9,
+      "score_global": 90.8,
       "braderie": false,
-      "perf_1an": -0.05524719654858168,
+      "perf_1an": -0.14711310180805526,
       "bonus_braderie": 0.0,
-      "n_episodes": 7
+      "n_episodes": 6
     },
     "actualites": {
       "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (1 article(s) mineur(s), courant pour une grande entreprise) (3 mois : -9% vs marché)",
-      "vs_marche_3m": -0.08521071627286592,
-      "alertes": [
-        {
-          "titre": "MLI Investors Have Opportunity to Join Mueller Industries, Inc. Fraud Investigation with SBS Law - Business Wire",
-          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS293SFdJekdfMWh6UWRjZkRwb0ZnaTZxYzRlTU96OVBka3N5MzlaZGV0ZU93QlJDOGZMeUpHX0xnLW5pVEpveE9NeDVtVjBLeGZwU2diQXJyUXJEb2JNdU1qeVhQb0R2a2ppM1RDdlZqbnVpYUlpZWcxNXMtR0x5dWFjZU96WXVuTDVMdUUtcUJzd0t1SzhsS180LU9DdHJfakkyWVRUQUFhamxkQ0hUaXJldGhQaFNhRFQ0U1RTazZmUFhjRHRfbnpXVEtpeVotSTZfeEJWWWMwdTBmVmRvR21qdUh0OUk?oc=5",
-          "date": "2026-11-17",
-          "source": "Business Wire",
-          "gravite": 1,
-          "mots": [
-            "fraud",
-            "investigation"
-          ],
-          "raisons": []
-        }
-      ],
+      "resume": "rien d'alarmant dans l'actualité (3 mois : -13% vs marché)",
+      "vs_marche_3m": -0.12554905624780155,
+      "alertes": [],
       "recents": [
         {
           "titre": "Graphique des rendements saisonniers Ryerson Holding Corporation (RYZ) - Yahoo Finance France",
@@ -125,45 +113,103 @@
           "raisons": []
         },
         {
-          "titre": "How Close to Zero Debt Is Mueller Industries (NYSE:MLI) After Sales Rose 31.6%? - kalkine.ca",
-          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEN5QWw1ZTl1a1dCNVA3YjRyenVHQUZSZlFWT0l5RzNtQktyaDhheGNkTVpvR25kcVVzTGduc2pvOU1VODRCa19SbjkwY3UxSjBiakpmb3dBQVV3dm9ELXBJWFIzZDVOdkY4SmlERUpnOFpDdVBlTkNCMHJYaXJZTnpDMkQwSjRlOUJXcTNOLVdPX3o5dUlnU2NFNVpvUGl4aS0tNFNRbUxQWGh2VlE?oc=5",
-          "date": "2026-12-08",
-          "source": "kalkine.ca",
+          "titre": "Commercial Metals Co (CMC)'s True Worth: A Complete Analysis of Its Market Value - GuruFocus",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFdra3poLVpwc2lZUWtXOWk0UDE0NUVfX0V2Z3pHOXFwOFpTMWFvMXZ1RUppdk15Y0x6YlhpT1pqUDAyNzl1eDZJdXR3eDVRbGhFSDQ2QkhKVC1FRWxzY29HMHR4Sm1zMDRTNEVreXlneFdMRzBuU1l2T21TS2hvRFNDVGxUejhkMm8xMnp6NTJodll0MFk3emxITno5bndWZU9TTmdIZzVZZTFPaFFhbS1wOGgzZw?oc=5",
+          "date": "2026-12-07",
+          "source": "GuruFocus",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Can Mueller Industries (NYSE:MLI) Stay Almost Debt-Free as Sales Climbed 31.6%? - Kalkine",
-          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJIbGZBeDQ5TW5xU0lOb09TTEVTTFBSblNfWHNFYVk4U2lER3U2cm9jNFN3V25sbVROVENFRjBPYzJQcUZ3bEhHU0g3cEFzVjNSbnpOb01EdDB1aTJqbkprRGlXVUhfT2t0YWdiWTRlZkwzWTBLWlhfMEt4a2NYd01tdzhXUzZqcjJvQ3pGNzBOcGJpNlJKTFNGVDBjdWZhdkpRYXFvalQzeUI3ZzU0cVhmWQ?oc=5",
-          "date": "2026-12-08",
-          "source": "Kalkine",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "The 2,000 shares Mueller Industries (MLI) director Hansen proposes to sell were valued at about $110K. - Stock Titan",
-          "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXAxcWoxM2t5bTRFbTVGTlpVd1Q0TUVKQm9hTGFSLWh5OGRjQUM3di1YbVJGVXA0Z1VpM2hpeGYyM1NZZWFUS3JmV29CRkJadFpBRnpyS2lBLXBoVGczQ3NrU05wNm82bmRVaFc3M283Y0hiLVlxUENiVmZzZTU2SmFKSzdUUmc2dFJFQ3NPQ3pvcFV5aF9NZkVTSkp4NzRFdXc?oc=5",
-          "date": "2026-12-08",
-          "source": "Stock Titan",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Mueller Industries Inc's Dividend Analysis - GuruFocus",
-          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3E3QWhiR0lPZ3A2TUh6T3F4U19NZ3gwQWNMQzFmU1ZHdGZHbVNybXpCcC13WFNzSnl4QVNYZUxCcklseWRvZzduVkozdFp1TkhPMG8wNGlBMEFRMFZnWTNudXBsR2c5eVh4Ny1JNUFuaEwxQWFsMGMxQlhoQ3JleDhKQ19LRDQ?oc=5",
+          "titre": "Commercial Metals Co (CMC) Shares Surge 4.7% -- What GF Score of 85 Tells Investors - GuruFocus",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1c0QkMyVU1zSDNoSzNDa1k1aHZsUFpuQzkybzVzbV9vSUNOQzZpeHZSX01mdWFzdloxS3NiMFkzZFE2WkF3enpvZDBvLWZsSl9ZeXJwcGZKbFJNaXNORTJKZDlIZmZOck5semtqLThMVGI2SUlSSGQwRlhoMGg1c0JaX2luLTBBQ3BVaDF1cmR4ZHdKaDg0UkpoR2ppVENoSFZaZnFfVXdpc0RBWkJFNUo4cXhwUQ?oc=5",
           "date": "2026-12-04",
           "source": "GuruFocus",
           "gravite": 0,
           "mots": [],
           "raisons": []
+        },
+        {
+          "titre": "Jefferies identifie ses valeurs phares dans l’acier américain - Investing.com France",
+          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclR3Z0FKbkV3a2hpUld4QjNDdFFFakpHMFAwaVVhUWZkWjE2cmt5eDFmT1Rtdm93TnZrMElZeEthSkY2bWRMblNKbEk0MFhIMnoxV1NGRWpiNlFYWjVzb3ZQY1Uzd0lkTW9faElWUmNFWDRtR212RzRkM3hONXMzcG02QWcwb0ZaODFqbzhSRjA4M05Xa2NBUFI3czRlN3FVZnpLa3pha3dwNUNKNGVfM0xRUW4yNjg?oc=5",
+          "date": "2026-12-03",
+          "source": "Investing.com France",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Jefferies maintains Commercial Metals at Buy, lowers price target to $75 from $85 - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDZBcHByYmI5cEFlNjJBVnJWdDRwbm1BSmFOYmtTeUtlQVNRS25zWWJnNmFESnBhckdiS2EyV1Z1S1JXZzhBTDJIaEU2UERvaC14ZnU3Z1NUV29ZMnpJR3RsM3RPQ2ZmRlFxeUxBZXo1LXZkQWFHOVhjQmc4cE1neUhtUFNhN1lST3Q3OExZVUtMRzU5dDg3cVd1RXFIeUJPdHg3TURXUjBHYjktYzZ6T3djUzhwZkxyaTFzSVlMMzc3LW51Wjl0TTNkVUZXSDBnY0JDYldjYw?oc=5",
+          "date": "2026-12-03",
+          "source": "TradingView",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
         }
       ],
-      "explications": []
+      "explications": [
+        {
+          "titre": "Jefferies maintains Commercial Metals at Buy, lowers price target to $75 from $85 - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDZBcHByYmI5cEFlNjJBVnJWdDRwbm1BSmFOYmtTeUtlQVNRS25zWWJnNmFESnBhckdiS2EyV1Z1S1JXZzhBTDJIaEU2UERvaC14ZnU3Z1NUV29ZMnpJR3RsM3RPQ2ZmRlFxeUxBZXo1LXZkQWFHOVhjQmc4cE1neUhtUFNhN1lST3Q3OExZVUtMRzU5dDg3cVd1RXFIeUJPdHg3TURXUjBHYjktYzZ6T3djUzhwZkxyaTFzSVlMMzc3LW51Wjl0TTNkVUZXSDBnY0JDYldjYw?oc=5",
+          "date": "2026-12-03",
+          "source": "TradingView",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
+        },
+        {
+          "titre": "Citigroup maintains Buy on Commercial Metals, cuts target to $75 - scanx.trade",
+          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkJMUUpjbVpabGtnSkRVZktzZXQzVV9FVUdocWdJanU3RW0yYTEzX1BhdlVKVGZ2Y3hQVGFfX3h0OVdTZy1IZWVQQ2VrNDdtM3V5eGVqZkkxcldDOXo2MV9Kekh4ejQ1ajJGODdVcERrNWdfSVVpeVJMWFV2R1h2c3JjcXZzRzJPOUxPekV3bHJJUFZOeHB0UmNUZ09jdnFObWJ2NkpoeDVnbUVJWVFsOWtTaThKT1lraEkyNXRIdllTbks5?oc=5",
+          "date": "2026-11-30",
+          "source": "scanx.trade",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
+        },
+        {
+          "titre": "Commercial Metals Company Stock 12‑Month Price Target Cut to $77.45, Implies 35% Upside - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPckJXNWZzb3hsZTdGTkRpTGVpcG9WYkR2RmZzeFhKdGQ5YjFOLWU1VzlucUJEdUp3X2pXT3NRano0dTdzY205RnpscXNWamNaVV8zbUdrT2JjU3hndF84b01YZkdYM0tHMGVKV3hlWnhfQTVLUkdrb0VnWVlhXzdSbzRTWnM0dFVKeGhQRUpEdTRVT0pQQWhkOV9JcXBmWnFzaXNZU0Y2TWNkVk5PbU92S2dnTHdYeG51Q2tLa3RlUERnVmxISjF5ZU9pV2lWWTAyUWxVTEpINkhRaVBVWUJF?oc=5",
+          "date": "2026-11-24",
+          "source": "TradingView",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
+        },
+        {
+          "titre": "Wells Fargo Maintains Commercial Metals(CMC.US) With Hold Rating, Cuts Target Price to $63 - Moomoo",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZS16VERVa2hwS0V1OUhJS0plMjlKTjkzVjloeERUSEpjRGxRMURCZjZLdFZYNTJWaDZ4aUJCbHFjMW1qN1ZsV2RVRHZpU2RDOTkxdmNLcDhReEk1a2FqRGY4OWkyQVNCREtyUlhlcnFGQXJnVDlmRExrYTFhWnVOLTJ5bG43MkNKcUdsZ3FtUVlBZnhFRWhZZ1Q3UnY5dV9FZWVQNkRhazMtSE8tR0VxYg?oc=5",
+          "date": "2026-11-18",
+          "source": "Moomoo",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
+        },
+        {
+          "titre": "Wells Fargo maintains Commercial Metals at Equal-Weight, lowers price target to $63 from $70 - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaDVoS0ZIRkFpclowN1hXRmRUTVZkclpMaXV1czhYRW4xNldITW5ydUYwQ3R1TXdiUThPOWg3OVlTNUNFb0J4TDJ5ZXYxSTVmanVsUG5XVjZ3cHRSZmtTR2htbzk1OTROS19KZE9pWmd0RmVTZnVPWnFpb3hnbjVLTWNDVVlKNkViMjNtYzdNcnhfbS14d2NoSHdlOEQ0Y2VidnZhdkZ6RnhlNnRuWmhNTVJjNXVBZExZejFsOGZzeThCdl9MSHE5emd5MC14NjFKb2FZSVdoWHF5TVhvNUk4S1JCcUdDdw?oc=5",
+          "date": "2026-11-18",
+          "source": "TradingView",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "objectifs de cours abaissés"
+          ]
+        }
+      ]
     },
-    "ticket": 145
+    "ticket": 146
   },
   "radar_proposes": [
     "MCD",
@@ -333,7 +379,8 @@
     "BHE",
     "FCFS",
     "7735.T",
-    "MLI"
+    "MLI",
+    "CMC"
   ],
   "achats": [],
   "historique": [
@@ -13938,6 +13985,129 @@
       "image": "rapports/propositions/2026-12-01.png",
       "ticket": 140,
       "decision": "expirée"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-10",
+      "cree_le": "2026-12-10T06:48+00:00",
+      "liberation": 145.34081753170977,
+      "reserve_pct": null,
+      "score": 87.32271515182298,
+      "ordres": [
+        {
+          "ticker": "MLI",
+          "side": "buy",
+          "quantity": 3.0,
+          "price": 48.11360584390326,
+          "reason": "opportunité radar (score 87)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "MLI",
+        "nom": "Mueller Industries",
+        "isin": "MLI",
+        "type": "action",
+        "prix": 52.36000061035156,
+        "score": 87.32271515182298,
+        "baisse": 0.25236211534330255,
+        "perf_5ans": 2.8970444083329916,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.2471893666257169,
+        "pos_12m": 0.7935702199661591,
+        "n_12m": 591,
+        "base_moy_12m": 0.20813583637097685,
+        "pire_12m": -0.4280713490223619,
+        "vs_marche_3m": -0.08521071627286592,
+        "devise": "USD",
+        "prix_eur": 48.11360584390326,
+        "fondamental": 85.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +31.6% sur un an",
+          "bénéfices +6.4% sur un an",
+          "bénéfices attendus +19% sur 12 mois",
+          "objectif moyen des analystes : +45%",
+          "P/E attendu 11.6 (actuel 13.8)",
+          "marge nette 17%",
+          "dette / capitaux propres 1 %",
+          "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 85.9,
+        "braderie": false,
+        "perf_1an": -0.05524719654858168,
+        "bonus_braderie": 0.0,
+        "n_episodes": 7
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (1 article(s) mineur(s), courant pour une grande entreprise) (3 mois : -9% vs marché)",
+        "vs_marche_3m": -0.08521071627286592,
+        "alertes": [
+          {
+            "titre": "MLI Investors Have Opportunity to Join Mueller Industries, Inc. Fraud Investigation with SBS Law - Business Wire",
+            "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS293SFdJekdfMWh6UWRjZkRwb0ZnaTZxYzRlTU96OVBka3N5MzlaZGV0ZU93QlJDOGZMeUpHX0xnLW5pVEpveE9NeDVtVjBLeGZwU2diQXJyUXJEb2JNdU1qeVhQb0R2a2ppM1RDdlZqbnVpYUlpZWcxNXMtR0x5dWFjZU96WXVuTDVMdUUtcUJzd0t1SzhsS180LU9DdHJfakkyWVRUQUFhamxkQ0hUaXJldGhQaFNhRFQ0U1RTazZmUFhjRHRfbnpXVEtpeVotSTZfeEJWWWMwdTBmVmRvR21qdUh0OUk?oc=5",
+            "date": "2026-11-17",
+            "source": "Business Wire",
+            "gravite": 1,
+            "mots": [
+              "fraud",
+              "investigation"
+            ],
+            "raisons": []
+          }
+        ],
+        "recents": [
+          {
+            "titre": "Graphique des rendements saisonniers Ryerson Holding Corporation (RYZ) - Yahoo Finance France",
+            "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SMURKZjBKX2NjWXpMeWRoR0RXR2k1YTMydG1tT1ZDdk1JeWdVOVJlLUVjS09qb1Vna2JXOTFaaDJMajV0ME9LbUJsLUVtcE1PTGk3RVpHM3RqTDdHbVhldQ?oc=5",
+            "date": "2026-12-08",
+            "source": "Yahoo Finance France",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "How Close to Zero Debt Is Mueller Industries (NYSE:MLI) After Sales Rose 31.6%? - kalkine.ca",
+            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEN5QWw1ZTl1a1dCNVA3YjRyenVHQUZSZlFWT0l5RzNtQktyaDhheGNkTVpvR25kcVVzTGduc2pvOU1VODRCa19SbjkwY3UxSjBiakpmb3dBQVV3dm9ELXBJWFIzZDVOdkY4SmlERUpnOFpDdVBlTkNCMHJYaXJZTnpDMkQwSjRlOUJXcTNOLVdPX3o5dUlnU2NFNVpvUGl4aS0tNFNRbUxQWGh2VlE?oc=5",
+            "date": "2026-12-08",
+            "source": "kalkine.ca",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Can Mueller Industries (NYSE:MLI) Stay Almost Debt-Free as Sales Climbed 31.6%? - Kalkine",
+            "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJIbGZBeDQ5TW5xU0lOb09TTEVTTFBSblNfWHNFYVk4U2lER3U2cm9jNFN3V25sbVROVENFRjBPYzJQcUZ3bEhHU0g3cEFzVjNSbnpOb01EdDB1aTJqbkprRGlXVUhfT2t0YWdiWTRlZkwzWTBLWlhfMEt4a2NYd01tdzhXUzZqcjJvQ3pGNzBOcGJpNlJKTFNGVDBjdWZhdkpRYXFvalQzeUI3ZzU0cVhmWQ?oc=5",
+            "date": "2026-12-08",
+            "source": "Kalkine",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "The 2,000 shares Mueller Industries (MLI) director Hansen proposes to sell were valued at about $110K. - Stock Titan",
+            "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXAxcWoxM2t5bTRFbTVGTlpVd1Q0TUVKQm9hTGFSLWh5OGRjQUM3di1YbVJGVXA0Z1VpM2hpeGYyM1NZZWFUS3JmV29CRkJadFpBRnpyS2lBLXBoVGczQ3NrU05wNm82bmRVaFc3M283Y0hiLVlxUENiVmZzZTU2SmFKSzdUUmc2dFJFQ3NPQ3pvcFV5aF9NZkVTSkp4NzRFdXc?oc=5",
+            "date": "2026-12-08",
+            "source": "Stock Titan",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Mueller Industries Inc's Dividend Analysis - GuruFocus",
+            "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3E3QWhiR0lPZ3A2TUh6T3F4U19NZ3gwQWNMQzFmU1ZHdGZHbVNybXpCcC13WFNzSnl4QVNYZUxCcklseWRvZzduVkozdFp1TkhPMG8wNGlBMEFRMFZnWTNudXBsR2c5eVh4Ny1JNUFuaEwxQWFsMGMxQlhoQ3JleDhKQ19LRDQ?oc=5",
+            "date": "2026-12-04",
+            "source": "GuruFocus",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": []
+      },
+      "ticket": 145,
+      "decision": "sans réponse"
     }
   ]
 }
