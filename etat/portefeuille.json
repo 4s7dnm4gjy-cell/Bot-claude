@@ -43,116 +43,7 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": {
-    "type": "opportunite",
-    "date": "2026-12-15",
-    "cree_le": "2026-12-15T13:17+00:00",
-    "liberation": 107.89894945112883,
-    "reserve_pct": null,
-    "score": 94.87673743541039,
-    "ordres": [
-      {
-        "ticker": "KNX",
-        "side": "buy",
-        "quantity": 2.0,
-        "price": 53.449474725564414,
-        "reason": "opportunité radar (score 95)"
-      }
-    ],
-    "notes": [],
-    "total": 0,
-    "radar": {
-      "ticker": "KNX",
-      "nom": "Knight-Swift",
-      "isin": "KNX",
-      "type": "action",
-      "prix": 57.380001068115234,
-      "score": 94.87673743541039,
-      "baisse": 0.3020565584905016,
-      "perf_5ans": 0.003151875993443465,
-      "tranche": "80-100 (soldé)",
-      "moy_12m": 0.18325821098228984,
-      "pos_12m": 0.7693032015065914,
-      "n_12m": 1062,
-      "base_moy_12m": 0.12052718321713851,
-      "pire_12m": -0.2911367270098918,
-      "vs_marche_3m": -0.08978643082690285,
-      "devise": "USD",
-      "prix_eur": 53.449474725564414,
-      "fondamental": 76.0,
-      "fondamental_notes": [
-        "chiffre d'affaires +14.2% sur un an",
-        "bénéfices +1386.6% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
-        "⚠️ bénéfice attendu 4.07 contre 0.94 publié (+333%) : bases de calcul différentes (ajusté/comptable ou division d'actions), chiffre ignoré",
-        "analystes : « achat fort » (1.4/5, 20 avis)",
-        "objectif moyen des analystes : +47%",
-        "P/E attendu 14.3 (actuel 62.1) non fiable : à vérifier à la main",
-        "marge nette 2%",
-        "dette / capitaux propres 37 %",
-        "données du 2026-11-08 (Yahoo indisponible aujourd'hui)"
-      ],
-      "score_global": 83.6,
-      "braderie": false,
-      "perf_1an": 0.10272492532216715,
-      "bonus_braderie": 0.0,
-      "n_episodes": 4
-    },
-    "actualites": {
-      "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (3 mois : -9% vs marché)",
-      "vs_marche_3m": -0.08978643082690285,
-      "alertes": [],
-      "recents": [
-        {
-          "titre": "Knight-Swift Transportation Holdings Inc (KNX) Shares Fall 3.3% -- What GF Score of 85 Tells Investors - GuruFocus",
-          "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3V0ODZIdHBXT2pydjlFTGxna3g1MWNrX3V3WTg0RkFWeXRBNFNDTmFEczBfcXJWVjNfX29ZUnhwRVM4eExvX3F5Tk1hU25DSTMyOXp0aHVXdHMxbjBuSGttbWl2WnJReC1mREoxd2NvaDhIODBMbjB3SU5jRERaUm03OERNR0l6ZkN5VzlYbkNURkpsSl9MTTlGTUdHNDNrQmlNS2prS2RhUHVOc3JfdmNwQm5LbHNKMFQ0REVaRmluUmNxOFlOU2tKelJCdw?oc=5",
-          "date": "2026-12-15",
-          "source": "GuruFocus",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Knight-Swift Transportation Holdings (NYSE:KNX) - Stock Analysis - Simply Wall St",
-          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzh5TzZXaVotZVVzOFVxSS1sVWE1aTl0S0VYeW1TZVplMjB4T0d4R1gydnllbU9ZWE5mV2V0Wk9sV3dTWXE2dG9LYTlsY2ZFRmRfTEpMTUxtZzdPTkdLX2x5Q0VVZW5RVnJPdG00QXJxUHBJOWJ5TTNLVDk1SWN1Y1lRTGFicXgwQV83d2FhWUMydUZRbERj?oc=5",
-          "date": "2026-12-12",
-          "source": "Simply Wall St",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Knight-Swift Transportation Holdings Inc. (KNX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0dHNzWUlUYlYwUVhaaHlwazhtVVhoU09hYTRWUWpvSWJLVndSeDkycmtjaEY2UTYwc2Q0TGRIZTF1SlVYRnBYWjRGVEJMZFBs?oc=5",
-          "date": "2026-12-11",
-          "source": "Yahoo! Finance Canada",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "TL recovery to hold through 2027 despite muted demand, blue wave - Yahoo Finance",
-          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQzJ2RmpYSDlLNEQ0U18yVUc5bkEwbEhITy1RTlNfMWRrWUo4WWxVYnJrd3BlSnRaMFlCWGExbWRtOC11bHRkV2JIQVg0Q01BeHdZTkZNNHhxZzE1VDF5OVozV3liLWhpcDhja1p5bV9kazRaN1pqR3hYczhBUldXQzJqMFNObi03V3NHZ2xXb1k?oc=5",
-          "date": "2026-12-11",
-          "source": "Yahoo Finance",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "JP Morgan maintains Knight-Swift at Neutral, raises price target to $75 from $74 - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjNpWTNULWhUTHZrbUd1bEVwOXlyUW14aFVwejJBSGlMbGZ6WVdibEhDbG1QejZzMnZ5RXNlS0xrdm94dzF0RVZoemVzOGdIM3FLRUwyeWxDRzIzU0JTUUp3OUN3cmxKZGJ4Z0ZydTJtVFpqcVNfZkp0N3lQLXZYSkVmVXZHSmNVV3VQN3loaHkxS0lRVlNMV1czbUtEeWw0UjlIUnp3czY0LTk2bTBRZloxYVozbm9DaFZUQVFrYnhleXZpSUxtVkJaWGFNNnJINHpHaVNn?oc=5",
-          "date": "2026-12-10",
-          "source": "TradingView",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        }
-      ],
-      "explications": []
-    },
-    "ticket": 150
-  },
+  "opportunite": null,
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -14498,6 +14389,117 @@
         ]
       },
       "ticket": 149,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-15",
+      "cree_le": "2026-12-15T13:17+00:00",
+      "liberation": 107.89894945112883,
+      "reserve_pct": null,
+      "score": 94.87673743541039,
+      "ordres": [
+        {
+          "ticker": "KNX",
+          "side": "buy",
+          "quantity": 2.0,
+          "price": 53.449474725564414,
+          "reason": "opportunité radar (score 95)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "KNX",
+        "nom": "Knight-Swift",
+        "isin": "KNX",
+        "type": "action",
+        "prix": 57.380001068115234,
+        "score": 94.87673743541039,
+        "baisse": 0.3020565584905016,
+        "perf_5ans": 0.003151875993443465,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.18325821098228984,
+        "pos_12m": 0.7693032015065914,
+        "n_12m": 1062,
+        "base_moy_12m": 0.12052718321713851,
+        "pire_12m": -0.2911367270098918,
+        "vs_marche_3m": -0.08978643082690285,
+        "devise": "USD",
+        "prix_eur": 53.449474725564414,
+        "fondamental": 76.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +14.2% sur un an",
+          "bénéfices +1386.6% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
+          "⚠️ bénéfice attendu 4.07 contre 0.94 publié (+333%) : bases de calcul différentes (ajusté/comptable ou division d'actions), chiffre ignoré",
+          "analystes : « achat fort » (1.4/5, 20 avis)",
+          "objectif moyen des analystes : +47%",
+          "P/E attendu 14.3 (actuel 62.1) non fiable : à vérifier à la main",
+          "marge nette 2%",
+          "dette / capitaux propres 37 %",
+          "données du 2026-11-08 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 83.6,
+        "braderie": false,
+        "perf_1an": 0.10272492532216715,
+        "bonus_braderie": 0.0,
+        "n_episodes": 4
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (3 mois : -9% vs marché)",
+        "vs_marche_3m": -0.08978643082690285,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "Knight-Swift Transportation Holdings Inc (KNX) Shares Fall 3.3% -- What GF Score of 85 Tells Investors - GuruFocus",
+            "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc3V0ODZIdHBXT2pydjlFTGxna3g1MWNrX3V3WTg0RkFWeXRBNFNDTmFEczBfcXJWVjNfX29ZUnhwRVM4eExvX3F5Tk1hU25DSTMyOXp0aHVXdHMxbjBuSGttbWl2WnJReC1mREoxd2NvaDhIODBMbjB3SU5jRERaUm03OERNR0l6ZkN5VzlYbkNURkpsSl9MTTlGTUdHNDNrQmlNS2prS2RhUHVOc3JfdmNwQm5LbHNKMFQ0REVaRmluUmNxOFlOU2tKelJCdw?oc=5",
+            "date": "2026-12-15",
+            "source": "GuruFocus",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Knight-Swift Transportation Holdings (NYSE:KNX) - Stock Analysis - Simply Wall St",
+            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzh5TzZXaVotZVVzOFVxSS1sVWE1aTl0S0VYeW1TZVplMjB4T0d4R1gydnllbU9ZWE5mV2V0Wk9sV3dTWXE2dG9LYTlsY2ZFRmRfTEpMTUxtZzdPTkdLX2x5Q0VVZW5RVnJPdG00QXJxUHBJOWJ5TTNLVDk1SWN1Y1lRTGFicXgwQV83d2FhWUMydUZRbERj?oc=5",
+            "date": "2026-12-12",
+            "source": "Simply Wall St",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Knight-Swift Transportation Holdings Inc. (KNX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0dHNzWUlUYlYwUVhaaHlwazhtVVhoU09hYTRWUWpvSWJLVndSeDkycmtjaEY2UTYwc2Q0TGRIZTF1SlVYRnBYWjRGVEJMZFBs?oc=5",
+            "date": "2026-12-11",
+            "source": "Yahoo! Finance Canada",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "TL recovery to hold through 2027 despite muted demand, blue wave - Yahoo Finance",
+            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQzJ2RmpYSDlLNEQ0U18yVUc5bkEwbEhITy1RTlNfMWRrWUo4WWxVYnJrd3BlSnRaMFlCWGExbWRtOC11bHRkV2JIQVg0Q01BeHdZTkZNNHhxZzE1VDF5OVozV3liLWhpcDhja1p5bV9kazRaN1pqR3hYczhBUldXQzJqMFNObi03V3NHZ2xXb1k?oc=5",
+            "date": "2026-12-11",
+            "source": "Yahoo Finance",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "JP Morgan maintains Knight-Swift at Neutral, raises price target to $75 from $74 - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjNpWTNULWhUTHZrbUd1bEVwOXlyUW14aFVwejJBSGlMbGZ6WVdibEhDbG1QejZzMnZ5RXNlS0xrdm94dzF0RVZoemVzOGdIM3FLRUwyeWxDRzIzU0JTUUp3OUN3cmxKZGJ4Z0ZydTJtVFpqcVNfZkp0N3lQLXZYSkVmVXZHSmNVV3VQN3loaHkxS0lRVlNMV1czbUtEeWw0UjlIUnp3czY0LTk2bTBRZloxYVozbm9DaFZUQVFrYnhleXZpSUxtVkJaWGFNNnJINHpHaVNn?oc=5",
+            "date": "2026-12-10",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": []
+      },
+      "ticket": 150,
       "decision": "sans réponse"
     }
   ]
