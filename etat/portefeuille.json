@@ -43,7 +43,143 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": null,
+  "opportunite": {
+    "type": "opportunite",
+    "date": "2026-12-17",
+    "cree_le": "2026-12-17T21:10+00:00",
+    "liberation": 138.05771689414541,
+    "reserve_pct": null,
+    "score": 92.48965100175404,
+    "ordres": [
+      {
+        "ticker": "MGY",
+        "side": "buy",
+        "quantity": 7.0,
+        "price": 19.579673842020775,
+        "reason": "opportunité radar (score 92)"
+      }
+    ],
+    "notes": [],
+    "total": 0,
+    "radar": {
+      "ticker": "MGY",
+      "nom": "Magnolia Oil & Gas, Corp.",
+      "isin": "MGY",
+      "type": "action",
+      "prix": 21.014999389648438,
+      "score": 92.48965100175404,
+      "baisse": 0.33677824547852275,
+      "perf_5ans": 0.15276171185121323,
+      "tranche": "80-100 (soldé)",
+      "moy_12m": 1.2977452402570235,
+      "pos_12m": 0.9635036496350365,
+      "n_12m": 137,
+      "base_moy_12m": 0.4033232766128363,
+      "pire_12m": -0.029806529100945167,
+      "vs_marche_3m": -0.09372732666579908,
+      "devise": "USD",
+      "prix_eur": 19.579673842020775,
+      "fondamental": 77.0,
+      "fondamental_notes": [
+        "chiffre d'affaires +58.2% sur un an",
+        "bénéfices -13.6% sur un an",
+        "bénéfices attendus +43% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+        "analystes : « achat » (1.6/5, 18 avis)",
+        "objectif moyen des analystes : +47%",
+        "P/E attendu 7.3 (actuel 10.5), retenu 8.9 : la moitié seulement de la croissance attendue est comptée",
+        "marge nette 26%",
+        "dette / capitaux propres 46 %",
+        "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
+      ],
+      "score_global": 83.2,
+      "braderie": false,
+      "perf_1an": -0.0017335255949395556,
+      "bonus_braderie": 0.0,
+      "n_episodes": 3
+    },
+    "actualites": {
+      "verdict": "vert",
+      "resume": "rien d'alarmant dans l'actualité (3 mois : -9% vs marché)",
+      "vs_marche_3m": -0.09372732666579908,
+      "alertes": [],
+      "recents": [
+        {
+          "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
+          "date": "2026-12-16",
+          "source": "The Business Journals",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "réaction à une acquisition"
+          ]
+        },
+        {
+          "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+          "date": "2026-12-16",
+          "source": "EnergyNow.com",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "réaction à une acquisition"
+          ]
+        },
+        {
+          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VdEZBWU4yVktDbThFRUF0TXgxVGptX3pWcldzQmFoZ2lFMHY5M3N5S1ZYTHlpeU5ZUzF1RmYwRy14dG5ObG5EQ2dZUUIyeGdr?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo! Finance Canada",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo Finance",
+          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0FzTERubFNiU0V4QW0wVDk2OEwtNXB2dGd4UFVzcEhVaUplQ3BNQmZpNzVfRXpkTTNxaDN0bGN4NE5jdFdHVE9CaC02OVBtdFVsTmxjaUhxOHJoZXNJYllvdHJDWEIzZi1sUmNOdnRHY0N1dng0dXpyb3Rnc1pUTnRKS0VNVElGRVRQMlA1WQ?oc=5",
+          "date": "2026-12-15",
+          "source": "Yahoo Finance",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo! Finance Canada",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTRtQlNVbEs4WER0bkJPUGhIckhSdE1FakhWT1RXOFU5R2VYUkR2bmI1cW5Hc1lnbU9scXdJWFlFSTVxaFBnb0d4bVNfaktvV0pVWGJIZGxRVlFZN3d0MVpYTWdZdk1QNXBiWW9QV2w2aE55MkxwZnQ3ZWE1SC01a2lURV8yc0Z1TzlOakFsWVI0LUE?oc=5",
+          "date": "2026-12-15",
+          "source": "Yahoo! Finance Canada",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        }
+      ],
+      "explications": [
+        {
+          "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
+          "date": "2026-12-16",
+          "source": "The Business Journals",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "réaction à une acquisition"
+          ]
+        },
+        {
+          "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+          "date": "2026-12-16",
+          "source": "EnergyNow.com",
+          "gravite": 0,
+          "mots": [],
+          "raisons": [
+            "réaction à une acquisition"
+          ]
+        }
+      ]
+    },
+    "ticket": 151
+  },
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -217,7 +353,8 @@
     "TSM",
     "TIH.TO",
     "MRL.MC",
-    "KNX"
+    "KNX",
+    "MGY"
   ],
   "achats": [],
   "historique": [
