@@ -45,109 +45,104 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-17",
-    "cree_le": "2026-12-17T21:10+00:00",
-    "liberation": 138.05771689414541,
+    "date": "2026-12-18",
+    "cree_le": "2026-12-18T21:07+00:00",
+    "liberation": 126.36954275041036,
     "reserve_pct": null,
-    "score": 92.48965100175404,
+    "score": 95.20542170955625,
     "ordres": [
       {
-        "ticker": "MGY",
+        "ticker": "NFG",
         "side": "buy",
-        "quantity": 7.0,
-        "price": 19.579673842020775,
-        "reason": "opportunité radar (score 92)"
+        "quantity": 2.0,
+        "price": 62.68477137520518,
+        "reason": "opportunité radar (score 95)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "MGY",
-      "nom": "Magnolia Oil & Gas, Corp.",
-      "isin": "MGY",
+      "ticker": "NFG",
+      "nom": "National Fuel Gas",
+      "isin": "NFG",
       "type": "action",
-      "prix": 21.014999389648438,
-      "score": 92.48965100175404,
-      "baisse": 0.33677824547852275,
-      "perf_5ans": 0.15276171185121323,
+      "prix": 67.27999877929688,
+      "score": 95.20542170955625,
+      "baisse": 0.28891851238787103,
+      "perf_5ans": 0.2652731984056611,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 1.2977452402570235,
-      "pos_12m": 0.9635036496350365,
-      "n_12m": 137,
-      "base_moy_12m": 0.4033232766128363,
-      "pire_12m": -0.029806529100945167,
-      "vs_marche_3m": -0.09372732666579908,
+      "moy_12m": 0.168004310843331,
+      "pos_12m": 0.6490384615384616,
+      "n_12m": 832,
+      "base_moy_12m": 0.12168301253345203,
+      "pire_12m": -0.41209663958303044,
+      "vs_marche_3m": -0.09779769407707017,
       "devise": "USD",
-      "prix_eur": 19.579673842020775,
-      "fondamental": 77.0,
+      "prix_eur": 62.68477137520518,
+      "fondamental": 70.0,
       "fondamental_notes": [
-        "chiffre d'affaires +58.2% sur un an",
-        "bénéfices -13.6% sur un an",
-        "bénéfices attendus +43% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-        "analystes : « achat » (1.6/5, 18 avis)",
-        "objectif moyen des analystes : +47%",
-        "P/E attendu 7.3 (actuel 10.5), retenu 8.9 : la moitié seulement de la croissance attendue est comptée",
+        "chiffre d'affaires +0.3% sur un an",
+        "bénéfices -12.8% sur un an",
+        "bénéfices attendus +9% sur 12 mois",
+        "objectif moyen des analystes : +27%",
+        "P/E attendu 9.6 (actuel 10.5)",
         "marge nette 26%",
-        "dette / capitaux propres 46 %",
-        "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
+        "dette / capitaux propres 99 %",
+        "données du 2026-11-08 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 83.2,
+      "score_global": 80.1,
       "braderie": false,
-      "perf_1an": -0.0017335255949395556,
+      "perf_1an": -0.14954118168175423,
       "bonus_braderie": 0.0,
-      "n_episodes": 3
+      "n_episodes": 7
     },
     "actualites": {
       "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (3 mois : -9% vs marché)",
-      "vs_marche_3m": -0.09372732666579908,
+      "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
+      "vs_marche_3m": -0.09779769407707017,
       "alertes": [],
       "recents": [
         {
-          "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
-          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
+          "titre": "National Fuel Gas Company Stock Price Forecast. Should You Buy NFG? - StockInvest.us",
+          "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBISXVRZGwwZUhzSV9rSlB0dDlfWkEwTlRKcEVZT1BhRWpNNjJtVDFfNFlObThtdjA2d0JrNXJQOVA5RFRZdk1B?oc=5",
           "date": "2026-12-16",
-          "source": "The Business Journals",
-          "gravite": 0,
-          "mots": [],
-          "raisons": [
-            "réaction à une acquisition"
-          ]
-        },
-        {
-          "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
-          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
-          "date": "2026-12-16",
-          "source": "EnergyNow.com",
-          "gravite": 0,
-          "mots": [],
-          "raisons": [
-            "réaction à une acquisition"
-          ]
-        },
-        {
-          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VdEZBWU4yVktDbThFRUF0TXgxVGptX3pWcldzQmFoZ2lFMHY5M3N5S1ZYTHlpeU5ZUzF1RmYwRy14dG5ObG5EQ2dZUUIyeGdr?oc=5",
-          "date": "2026-12-16",
-          "source": "Yahoo! Finance Canada",
+          "source": "StockInvest.us",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo Finance",
-          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0FzTERubFNiU0V4QW0wVDk2OEwtNXB2dGd4UFVzcEhVaUplQ3BNQmZpNzVfRXpkTTNxaDN0bGN4NE5jdFdHVE9CaC02OVBtdFVsTmxjaUhxOHJoZXNJYllvdHJDWEIzZi1sUmNOdnRHY0N1dng0dXpyb3Rnc1pUTnRKS0VNVElGRVRQMlA1WQ?oc=5",
-          "date": "2026-12-15",
-          "source": "Yahoo Finance",
+          "titre": "NFG Stock Price Prediction 2026-2027 | National Fuel Gas Forecast - 24/7 Wall St.",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVFXTmhWeTNEd29HNkFjTWVqdlMzYTA2eGZNTmxRZHViRXg5a3I5NFF2ei1iN0RoeUZhb21YSk1BSmRTN0FxODI5VTlzV3d0UHFreWVGeS14YUhKSEdhQVUzM3R1Z3hybXUwWmhoMXB6ZTViUEpybDFFRy1SNl9GcDRYbVJJdnBJSnFzbndkdFY?oc=5",
+          "date": "2026-12-16",
+          "source": "24/7 Wall St.",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo! Finance Canada",
-          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTRtQlNVbEs4WER0bkJPUGhIckhSdE1FakhWT1RXOFU5R2VYUkR2bmI1cW5Hc1lnbU9scXdJWFlFSTVxaFBnb0d4bVNfaktvV0pVWGJIZGxRVlFZN3d0MVpYTWdZdk1QNXBiWW9QV2w2aE55MkxwZnQ3ZWE1SC01a2lURV8yc0Z1TzlOakFsWVI0LUE?oc=5",
+          "titre": "National Fuel Gas (NYSE:NFG) Hits New 52-Week Low - Here's What Happened - MarketBeat",
+          "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzZjd0xBT1JVd3pfWGVuTThWbnlVbU9iU3c3U1FwcDB6NV9DUnM5dXZHZDBXY3lwR1BzMzN6QVRQNk1iSndTQ1NBaVFReThkN1BhMjJDOXMwMWE2MmhkODZwbm85eEc5RlFqWnJSYlRRTDUtNnA2dW01M0ZkT3FVcE95ajFSTXpCX2xtRmtKWnphUW9wX0ZHMlVxSGhFZVpTTGFCRG9XMk9zd1dMWXhEUi1EVzc4anQxVnNCMDJRX2ZVRGxXZ3c?oc=5",
+          "date": "2026-12-16",
+          "source": "MarketBeat",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Most undervalued utilities stocks to watch before year-end - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXNvdHAzRFV0UGdRRzV3a19oOTNrNmZjWHZIOC1tRlhjQi1hdnUyN01VU1VKVG1HSkh6RmFVUk9oZlhiQzM5N2dEYjlKY0pvSUJHQ01QOUE0YTh2T215dzFjU1cwVTVyX2pQYjJILW5GV0dCb3VoZ3RJSnpldWhJM3p5QXU5N3hYQzBOZ1RxX1FEYVMxLUlIQ0FEOFpZOVhZSHhmTlJCaV93dGhCenlodXprd2ptNFFzWEw3MWlhQnFpWDY3QWdveWRzUF91R0gyMkhyLVdn?oc=5",
           "date": "2026-12-15",
-          "source": "Yahoo! Finance Canada",
+          "source": "TradingView",
+          "gravite": 0,
+          "mots": [],
+          "raisons": []
+        },
+        {
+          "titre": "Brookfield Infrastructure Partners Inc.: Objectif de Cours et Consensus des Analystes | BIP | CA11275T1012 - Zonebourse",
+          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGxCSGphdVJTVWtnaVBrMUExWDd2MmlXVWkzZ0ZYZWxSRHg1VkNzTy1Sd2lMa1o2U3pBY3VJeGFmLWN5RzJpNWQ0M0hkMU91SEozWUJic1FYeENEQVNUb0VEZmhFR29XaV91dnN3TE02aW9CNVJUVFdtR0pFUEVEX3NKUVNJYURHLUt4aVNXUQ?oc=5",
+          "date": "2026-12-15",
+          "source": "Zonebourse",
           "gravite": 0,
           "mots": [],
           "raisons": []
@@ -155,30 +150,19 @@
       ],
       "explications": [
         {
-          "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
-          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
-          "date": "2026-12-16",
-          "source": "The Business Journals",
+          "titre": "National Fuel Gas: Buy The Dip On This Dividend Aristocrat (NYSE:NFG) - Seeking Alpha",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2VUU2FOUUZIdmFKNjBMRmx4X3dzX0trdHZ2SXdlTjZRZUxUZlJfWXZSb0hLb1RwSnNDVTVMTDhiQnF2N2ZZMjRoOWY1YXZjQXpaVVpIdzQ4dUJhQVdRblNsOHBZSFVUWDdzUjMxSnpYUmJBWDd1anZvVVVUcGlxZ3Q3OWxIVEhzLS1DcXBuSi1Db3NuTjlBQzNoSkF2QQ?oc=5",
+          "date": "2026-11-23",
+          "source": "Seeking Alpha",
           "gravite": 0,
           "mots": [],
           "raisons": [
-            "réaction à une acquisition"
-          ]
-        },
-        {
-          "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
-          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
-          "date": "2026-12-16",
-          "source": "EnergyNow.com",
-          "gravite": 0,
-          "mots": [],
-          "raisons": [
-            "réaction à une acquisition"
+            "réaction excessive du marché"
           ]
         }
       ]
     },
-    "ticket": 151
+    "ticket": 152
   },
   "radar_proposes": [
     "MCD",
@@ -354,7 +338,8 @@
     "TIH.TO",
     "MRL.MC",
     "KNX",
-    "MGY"
+    "MGY",
+    "NFG"
   ],
   "achats": [],
   "historique": [
@@ -14637,6 +14622,144 @@
         "explications": []
       },
       "ticket": 150,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-17",
+      "cree_le": "2026-12-17T21:10+00:00",
+      "liberation": 138.05771689414541,
+      "reserve_pct": null,
+      "score": 92.48965100175404,
+      "ordres": [
+        {
+          "ticker": "MGY",
+          "side": "buy",
+          "quantity": 7.0,
+          "price": 19.579673842020775,
+          "reason": "opportunité radar (score 92)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "MGY",
+        "nom": "Magnolia Oil & Gas, Corp.",
+        "isin": "MGY",
+        "type": "action",
+        "prix": 21.014999389648438,
+        "score": 92.48965100175404,
+        "baisse": 0.33677824547852275,
+        "perf_5ans": 0.15276171185121323,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 1.2977452402570235,
+        "pos_12m": 0.9635036496350365,
+        "n_12m": 137,
+        "base_moy_12m": 0.4033232766128363,
+        "pire_12m": -0.029806529100945167,
+        "vs_marche_3m": -0.09372732666579908,
+        "devise": "USD",
+        "prix_eur": 19.579673842020775,
+        "fondamental": 77.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +58.2% sur un an",
+          "bénéfices -13.6% sur un an",
+          "bénéfices attendus +43% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+          "analystes : « achat » (1.6/5, 18 avis)",
+          "objectif moyen des analystes : +47%",
+          "P/E attendu 7.3 (actuel 10.5), retenu 8.9 : la moitié seulement de la croissance attendue est comptée",
+          "marge nette 26%",
+          "dette / capitaux propres 46 %",
+          "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 83.2,
+        "braderie": false,
+        "perf_1an": -0.0017335255949395556,
+        "bonus_braderie": 0.0,
+        "n_episodes": 3
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (3 mois : -9% vs marché)",
+        "vs_marche_3m": -0.09372732666579908,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
+            "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
+            "date": "2026-12-16",
+            "source": "The Business Journals",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "réaction à une acquisition"
+            ]
+          },
+          {
+            "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
+            "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+            "date": "2026-12-16",
+            "source": "EnergyNow.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "réaction à une acquisition"
+            ]
+          },
+          {
+            "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VdEZBWU4yVktDbThFRUF0TXgxVGptX3pWcldzQmFoZ2lFMHY5M3N5S1ZYTHlpeU5ZUzF1RmYwRy14dG5ObG5EQ2dZUUIyeGdr?oc=5",
+            "date": "2026-12-16",
+            "source": "Yahoo! Finance Canada",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo Finance",
+            "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0FzTERubFNiU0V4QW0wVDk2OEwtNXB2dGd4UFVzcEhVaUplQ3BNQmZpNzVfRXpkTTNxaDN0bGN4NE5jdFdHVE9CaC02OVBtdFVsTmxjaUhxOHJoZXNJYllvdHJDWEIzZi1sUmNOdnRHY0N1dng0dXpyb3Rnc1pUTnRKS0VNVElGRVRQMlA1WQ?oc=5",
+            "date": "2026-12-15",
+            "source": "Yahoo Finance",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Magnolia Oil & Gas Corporation (MGY) Stock Forecasts - Yahoo! Finance Canada",
+            "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTRtQlNVbEs4WER0bkJPUGhIckhSdE1FakhWT1RXOFU5R2VYUkR2bmI1cW5Hc1lnbU9scXdJWFlFSTVxaFBnb0d4bVNfaktvV0pVWGJIZGxRVlFZN3d0MVpYTWdZdk1QNXBiWW9QV2w2aE55MkxwZnQ3ZWE1SC01a2lURV8yc0Z1TzlOakFsWVI0LUE?oc=5",
+            "date": "2026-12-15",
+            "source": "Yahoo! Finance Canada",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": [
+          {
+            "titre": "Year in Review: Magnolia Oil & Gas' $4B acquisition of WildFire Energy was a Deal of the Week - The Business Journals",
+            "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEhXZ2FkenRzdnU1OHo5MmdwRWFaT2owT1N6QzBVQ3lWQ0JmX1k0REN1ZmxpU2lQc2xhR182d3M2RjhqemZyVVZLR2tJVmd5bjlBMEtIY1hDT24xUXNFY0JBYmVOOWpzYnB5aXJ1dmU4OUd1akpDa0IyQzhpOHJ1ZUFZTWstMjR4WGswbGNUSzgwalFJbTNSSmg2VnpUZw?oc=5",
+            "date": "2026-12-16",
+            "source": "The Business Journals",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "réaction à une acquisition"
+            ]
+          },
+          {
+            "titre": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion - EnergyNow.com",
+            "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+            "date": "2026-12-16",
+            "source": "EnergyNow.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "réaction à une acquisition"
+            ]
+          }
+        ]
+      },
+      "ticket": 151,
       "decision": "sans réponse"
     }
   ]
