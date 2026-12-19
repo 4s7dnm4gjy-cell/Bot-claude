@@ -17,104 +17,105 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-18",
-    "cree_le": "2026-12-18T21:07+00:00",
-    "liberation": 126.36954275041036,
+    "date": "2026-12-19",
+    "cree_le": "2026-12-19T20:14+00:00",
+    "liberation": 116.30664047005517,
     "reserve_pct": null,
-    "score": 95.20542170955625,
+    "score": 95.46687668503867,
     "ordres": [
       {
-        "ticker": "NFG",
+        "ticker": "ADM",
         "side": "buy",
         "quantity": 2.0,
-        "price": 62.68477137520518,
+        "price": 57.653320235027586,
         "reason": "opportunité radar (score 95)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "NFG",
-      "nom": "National Fuel Gas",
-      "isin": "NFG",
+      "ticker": "ADM",
+      "nom": "Archer Daniels Midland",
+      "isin": "ADM",
       "type": "action",
-      "prix": 67.27999877929688,
-      "score": 95.20542170955625,
-      "baisse": 0.28891851238787103,
-      "perf_5ans": 0.2652731984056611,
+      "prix": 61.5099983215332,
+      "score": 95.46687668503867,
+      "baisse": 0.2964707384290661,
+      "perf_5ans": 0.09823168406844252,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 0.168004310843331,
-      "pos_12m": 0.6490384615384616,
-      "n_12m": 832,
-      "base_moy_12m": 0.12168301253345203,
-      "pire_12m": -0.41209663958303044,
-      "vs_marche_3m": -0.09779769407707017,
+      "moy_12m": 0.18857382969500747,
+      "pos_12m": 0.7277777777777777,
+      "n_12m": 900,
+      "base_moy_12m": 0.14031551797948538,
+      "pire_12m": -0.34168437038859867,
+      "vs_marche_3m": -0.19807671315469844,
       "devise": "USD",
-      "prix_eur": 62.68477137520518,
-      "fondamental": 70.0,
+      "prix_eur": 57.653320235027586,
+      "fondamental": 71.0,
       "fondamental_notes": [
-        "chiffre d'affaires +0.3% sur un an",
-        "bénéfices -12.8% sur un an",
-        "bénéfices attendus +9% sur 12 mois",
-        "objectif moyen des analystes : +27%",
-        "P/E attendu 9.6 (actuel 10.5)",
-        "marge nette 26%",
-        "dette / capitaux propres 99 %",
-        "données du 2026-11-08 (Yahoo indisponible aujourd'hui)"
+        "chiffre d'affaires +9.6% sur un an",
+        "bénéfices +671.0% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
+        "bénéfices attendus +10% sur 12 mois",
+        "analystes : « vendre » (2.8/5, 10 avis)",
+        "objectif moyen des analystes : +12%",
+        "P/E attendu 12.4 (actuel 13.6)",
+        "marge nette 3%",
+        "dette / capitaux propres 42 %",
+        "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 80.1,
+      "score_global": 80.8,
       "braderie": false,
-      "perf_1an": -0.14954118168175423,
+      "perf_1an": 0.08011620752702964,
       "bonus_braderie": 0.0,
       "n_episodes": 7
     },
     "actualites": {
-      "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
-      "vs_marche_3m": -0.09779769407707017,
+      "verdict": "orange",
+      "resume": "raisons de la baisse déjà publiées : réaction à une acquisition (pas une braderie sans raison) (3 mois : -20% vs marché)",
+      "vs_marche_3m": -0.19807671315469844,
       "alertes": [],
       "recents": [
         {
-          "titre": "National Fuel Gas Company Stock Price Forecast. Should You Buy NFG? - StockInvest.us",
-          "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBISXVRZGwwZUhzSV9rSlB0dDlfWkEwTlRKcEVZT1BhRWpNNjJtVDFfNFlObThtdjA2d0JrNXJQOVA5RFRZdk1B?oc=5",
-          "date": "2026-12-16",
-          "source": "StockInvest.us",
+          "titre": "Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for the Next 20 Years - TIKR.com",
+          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhzMzBvcXBTZUt0b0lEcXpISHFQYWhaMzF6czFkR3JYbDNNVHg2eU81bWhEeUdaS1lobzZSZGV3RWdsaXprMWl6OTZTc1pkWnNlTm9obnBLY1JROVY4dmY3RE9QSUNCVUVSMmlCeDNzY0xlcy1uNUxfZHhDRWNnQURnUkdUN1Z1RUJYTzlWTURvSFd6NUhKcElxdTd6eExSU2JzaUhma2FLdWxHRWdCS2ZzUk5wU2VDQVE?oc=5",
+          "date": "2026-12-19",
+          "source": "TIKR.com",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "NFG Stock Price Prediction 2026-2027 | National Fuel Gas Forecast - 24/7 Wall St.",
-          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVFXTmhWeTNEd29HNkFjTWVqdlMzYTA2eGZNTmxRZHViRXg5a3I5NFF2ei1iN0RoeUZhb21YSk1BSmRTN0FxODI5VTlzV3d0UHFreWVGeS14YUhKSEdhQVUzM3R1Z3hybXUwWmhoMXB6ZTViUEpybDFFRy1SNl9GcDRYbVJJdnBJSnFzbndkdFY?oc=5",
-          "date": "2026-12-16",
-          "source": "24/7 Wall St.",
+          "titre": "Nous aidons ADM à économiser 2,3 millards de gallons d'eau - Ecolab",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFdRWXQ3cE16TElTSGxOWXl2OURzMGpxNG9mc2pPemVqRFdZLTg4Vk5GQzVfU3BEYk13WjU0Y2lWa3hIaFZSTzYzRWR6WkgxU0xLbXJSR3FfQlBYNFJUenUxVzBNVDdHVGFUdWxscFMtbWI3WXZfak41SjVDZ3ZZbkJTZUhkeHlkODN6a2ZQdlo2UXdCYkFLNm1qemIwckljUWprcnh6YTRmU0Zoamd2bmJnMmZKQQ?oc=5",
+          "date": "2026-12-18",
+          "source": "Ecolab",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "National Fuel Gas (NYSE:NFG) Hits New 52-Week Low - Here's What Happened - MarketBeat",
-          "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzZjd0xBT1JVd3pfWGVuTThWbnlVbU9iU3c3U1FwcDB6NV9DUnM5dXZHZDBXY3lwR1BzMzN6QVRQNk1iSndTQ1NBaVFReThkN1BhMjJDOXMwMWE2MmhkODZwbm85eEc5RlFqWnJSYlRRTDUtNnA2dW01M0ZkT3FVcE95ajFSTXpCX2xtRmtKWnphUW9wX0ZHMlVxSGhFZVpTTGFCRG9XMk9zd1dMWXhEUi1EVzc4anQxVnNCMDJRX2ZVRGxXZ3c?oc=5",
-          "date": "2026-12-16",
-          "source": "MarketBeat",
+          "titre": "Archer-Daniels-Midland or Rollins: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
+          "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVhVZzRlSlFReExLVjRxYVZiM1Q0TUtxRWQ5UFZPY3hqd2FSWnZPbEpEaDA0VFFGNjNuVlpBem5acHloa0x0RVZ0eGdlbUNTNU1pV1FPMkRDU0NkVURFYnRHNnEtUmpqSmI1ODBaQk1wOVQyN29hb3l3Ri1ldERWdTVlRG4wMWM2T2tEQ0hwUXRhUnd3SGlKelNLZ1o3eHNvZ1Y0UEdsYUI1MG9TV0Z4X2tKNXBBcUJJUlMwVHJ4c0RaMlFzN1E?oc=5",
+          "date": "2026-12-18",
+          "source": "TIKR.com",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Most undervalued utilities stocks to watch before year-end - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXNvdHAzRFV0UGdRRzV3a19oOTNrNmZjWHZIOC1tRlhjQi1hdnUyN01VU1VKVG1HSkh6RmFVUk9oZlhiQzM5N2dEYjlKY0pvSUJHQ01QOUE0YTh2T215dzFjU1cwVTVyX2pQYjJILW5GV0dCb3VoZ3RJSnpldWhJM3p5QXU5N3hYQzBOZ1RxX1FEYVMxLUlIQ0FEOFpZOVhZSHhmTlJCaV93dGhCenlodXprd2ptNFFzWEw3MWlhQnFpWDY3QWdveWRzUF91R0gyMkhyLVdn?oc=5",
-          "date": "2026-12-15",
-          "source": "TradingView",
+          "titre": "Bunge (NYSE:BG) and Archer-Daniels-Midland (NYSE:ADM) Face a Crush Split as Soybean Meal Stalls and Oil Climbs - kalkine.com",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLUE1UFRSQ2RqWnlldDRBanBfTE03dTdfbUZlN0c5bk9TNGZWam9PcURhV2FCNzQ5OEdWaHZPZDlNckpXeXBxbjBRU0w3MmhfdGQwUGtIaDNmdWZVRmNfTkhGd2lNdFZVTThhTDE5ZVZIdHNHbjJYWVZKOW5RQkV5UlFJaHZIQS1HLUt5dDU1dE5jSC1KOHBxN3h0REFCT19TYzhyM0htWjRGN3ljYWp0VDNoVU5qUDBHeGdTMDFMM0ZLYWI1OF9UM2hKYXFVZENXR096Nw?oc=5",
+          "date": "2026-12-18",
+          "source": "kalkine.com",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "Brookfield Infrastructure Partners Inc.: Objectif de Cours et Consensus des Analystes | BIP | CA11275T1012 - Zonebourse",
-          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGxCSGphdVJTVWtnaVBrMUExWDd2MmlXVWkzZ0ZYZWxSRHg1VkNzTy1Sd2lMa1o2U3pBY3VJeGFmLWN5RzJpNWQ0M0hkMU91SEozWUJic1FYeENEQVNUb0VEZmhFR29XaV91dnN3TE02aW9CNVJUVFdtR0pFUEVEX3NKUVNJYURHLUt4aVNXUQ?oc=5",
-          "date": "2026-12-15",
-          "source": "Zonebourse",
+          "titre": "US-China Truce Hopes Push Soybeans Back to $12.60, a Lift With Strings Attached for Archer-Daniels-Midland (NYSE: ADM) - Kalkine",
+          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNW56cjJBYWZVRjJ6RlgwZzlTcFBWLXFaR2htaUdYZ0x6YlBoQXdTRENIaTVZc25HOGlzRTlTS0lvTC14RXVhamFWUmZDOU5qeWgtVGxIc0JPMW1LZVVMYjQyR0tjT1hZdmRVYXlYbEpzejF1SWFaTnItUGV4ZW1DX2lhR0RmZEZGZnpxZFlSUW5wMTJzWi1KakJBcVRmSWNKVUJIVEU0SlVjUl9TRDI0WmJxV1FrcHVVYnNLS3BxOXI5SmFyRzlPRDFLYUtla0dmNm8xVEk0U0hhNnVWb3RocVRoemJNYVU?oc=5",
+          "date": "2026-12-18",
+          "source": "Kalkine",
           "gravite": 0,
           "mots": [],
           "raisons": []
@@ -122,19 +123,19 @@
       ],
       "explications": [
         {
-          "titre": "National Fuel Gas: Buy The Dip On This Dividend Aristocrat (NYSE:NFG) - Seeking Alpha",
-          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2VUU2FOUUZIdmFKNjBMRmx4X3dzX0trdHZ2SXdlTjZRZUxUZlJfWXZSb0hLb1RwSnNDVTVMTDhiQnF2N2ZZMjRoOWY1YXZjQXpaVVpIdzQ4dUJhQVdRblNsOHBZSFVUWDdzUjMxSnpYUmJBWDd1anZvVVVUcGlxZ3Q3OWxIVEhzLS1DcXBuSi1Db3NuTjlBQzNoSkF2QQ?oc=5",
-          "date": "2026-11-23",
-          "source": "Seeking Alpha",
+          "titre": "ADM négocie le rachat de Neovia pour environ 1,5 milliard d’euros - The Fish Site",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGwwVnE2Z0M4ZDZWNnBtYjFocGNndkIyWUtmeUxheThpcThkVjZvdTRCaVg1UzJyc3VvaXJ6TndLOUFienBoQTd5MV84VXQ4cGRjNzVoal9jT0RzVGg4bWZRT01ZdV8wdGxrcW9ITkhGUHZBUmNFU0Vrb2tjcEpWOEl4V21NR21ENUNyekowd1VnWU5USFo2cExWTUwxbEVnYzdv?oc=5",
+          "date": "2026-12-17",
+          "source": "The Fish Site",
           "gravite": 0,
           "mots": [],
           "raisons": [
-            "réaction excessive du marché"
+            "réaction à une acquisition"
           ]
         }
       ]
     },
-    "ticket": 152
+    "ticket": 153
   },
   "radar_proposes": [
     "MCD",
@@ -311,7 +312,8 @@
     "MRL.MC",
     "KNX",
     "MGY",
-    "NFG"
+    "NFG",
+    "ADM"
   ],
   "achats": [],
   "historique": [
@@ -14763,6 +14765,128 @@
       "image": "rapports/propositions/2026-12-14.png",
       "ticket": 148,
       "decision": "expirée"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-18",
+      "cree_le": "2026-12-18T21:07+00:00",
+      "liberation": 126.36954275041036,
+      "reserve_pct": null,
+      "score": 95.20542170955625,
+      "ordres": [
+        {
+          "ticker": "NFG",
+          "side": "buy",
+          "quantity": 2.0,
+          "price": 62.68477137520518,
+          "reason": "opportunité radar (score 95)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "NFG",
+        "nom": "National Fuel Gas",
+        "isin": "NFG",
+        "type": "action",
+        "prix": 67.27999877929688,
+        "score": 95.20542170955625,
+        "baisse": 0.28891851238787103,
+        "perf_5ans": 0.2652731984056611,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.168004310843331,
+        "pos_12m": 0.6490384615384616,
+        "n_12m": 832,
+        "base_moy_12m": 0.12168301253345203,
+        "pire_12m": -0.41209663958303044,
+        "vs_marche_3m": -0.09779769407707017,
+        "devise": "USD",
+        "prix_eur": 62.68477137520518,
+        "fondamental": 70.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +0.3% sur un an",
+          "bénéfices -12.8% sur un an",
+          "bénéfices attendus +9% sur 12 mois",
+          "objectif moyen des analystes : +27%",
+          "P/E attendu 9.6 (actuel 10.5)",
+          "marge nette 26%",
+          "dette / capitaux propres 99 %",
+          "données du 2026-11-08 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 80.1,
+        "braderie": false,
+        "perf_1an": -0.14954118168175423,
+        "bonus_braderie": 0.0,
+        "n_episodes": 7
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (3 mois : -10% vs marché)",
+        "vs_marche_3m": -0.09779769407707017,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "National Fuel Gas Company Stock Price Forecast. Should You Buy NFG? - StockInvest.us",
+            "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBISXVRZGwwZUhzSV9rSlB0dDlfWkEwTlRKcEVZT1BhRWpNNjJtVDFfNFlObThtdjA2d0JrNXJQOVA5RFRZdk1B?oc=5",
+            "date": "2026-12-16",
+            "source": "StockInvest.us",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "NFG Stock Price Prediction 2026-2027 | National Fuel Gas Forecast - 24/7 Wall St.",
+            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVFXTmhWeTNEd29HNkFjTWVqdlMzYTA2eGZNTmxRZHViRXg5a3I5NFF2ei1iN0RoeUZhb21YSk1BSmRTN0FxODI5VTlzV3d0UHFreWVGeS14YUhKSEdhQVUzM3R1Z3hybXUwWmhoMXB6ZTViUEpybDFFRy1SNl9GcDRYbVJJdnBJSnFzbndkdFY?oc=5",
+            "date": "2026-12-16",
+            "source": "24/7 Wall St.",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "National Fuel Gas (NYSE:NFG) Hits New 52-Week Low - Here's What Happened - MarketBeat",
+            "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzZjd0xBT1JVd3pfWGVuTThWbnlVbU9iU3c3U1FwcDB6NV9DUnM5dXZHZDBXY3lwR1BzMzN6QVRQNk1iSndTQ1NBaVFReThkN1BhMjJDOXMwMWE2MmhkODZwbm85eEc5RlFqWnJSYlRRTDUtNnA2dW01M0ZkT3FVcE95ajFSTXpCX2xtRmtKWnphUW9wX0ZHMlVxSGhFZVpTTGFCRG9XMk9zd1dMWXhEUi1EVzc4anQxVnNCMDJRX2ZVRGxXZ3c?oc=5",
+            "date": "2026-12-16",
+            "source": "MarketBeat",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Most undervalued utilities stocks to watch before year-end - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXNvdHAzRFV0UGdRRzV3a19oOTNrNmZjWHZIOC1tRlhjQi1hdnUyN01VU1VKVG1HSkh6RmFVUk9oZlhiQzM5N2dEYjlKY0pvSUJHQ01QOUE0YTh2T215dzFjU1cwVTVyX2pQYjJILW5GV0dCb3VoZ3RJSnpldWhJM3p5QXU5N3hYQzBOZ1RxX1FEYVMxLUlIQ0FEOFpZOVhZSHhmTlJCaV93dGhCenlodXprd2ptNFFzWEw3MWlhQnFpWDY3QWdveWRzUF91R0gyMkhyLVdn?oc=5",
+            "date": "2026-12-15",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Brookfield Infrastructure Partners Inc.: Objectif de Cours et Consensus des Analystes | BIP | CA11275T1012 - Zonebourse",
+            "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGxCSGphdVJTVWtnaVBrMUExWDd2MmlXVWkzZ0ZYZWxSRHg1VkNzTy1Sd2lMa1o2U3pBY3VJeGFmLWN5RzJpNWQ0M0hkMU91SEozWUJic1FYeENEQVNUb0VEZmhFR29XaV91dnN3TE02aW9CNVJUVFdtR0pFUEVEX3NKUVNJYURHLUt4aVNXUQ?oc=5",
+            "date": "2026-12-15",
+            "source": "Zonebourse",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": [
+          {
+            "titre": "National Fuel Gas: Buy The Dip On This Dividend Aristocrat (NYSE:NFG) - Seeking Alpha",
+            "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2VUU2FOUUZIdmFKNjBMRmx4X3dzX0trdHZ2SXdlTjZRZUxUZlJfWXZSb0hLb1RwSnNDVTVMTDhiQnF2N2ZZMjRoOWY1YXZjQXpaVVpIdzQ4dUJhQVdRblNsOHBZSFVUWDdzUjMxSnpYUmJBWDd1anZvVVVUcGlxZ3Q3OWxIVEhzLS1DcXBuSi1Db3NuTjlBQzNoSkF2QQ?oc=5",
+            "date": "2026-11-23",
+            "source": "Seeking Alpha",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "réaction excessive du marché"
+            ]
+          }
+        ]
+      },
+      "ticket": 152,
+      "decision": "sans réponse"
     }
   ]
 }
