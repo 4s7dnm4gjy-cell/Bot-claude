@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-19T20:01+00:00",
+ "calcule_le": "2026-12-20T20:23+00:00",
  "valeur_coeur": 0,
  "candidats": [
   {
@@ -19,7 +19,7 @@
    "pire_12m": -0.3515700232281256,
    "vs_marche_3m": -0.16285693748393493,
    "devise": "HKD",
-   "prix_eur": 2.0521717001694633,
+   "prix_eur": 2.05295793389511,
    "fondamental": 93.0,
    "fondamental_notes": [
     "chiffre d'affaires +8.0% sur un an",
@@ -127,7 +127,7 @@
    "pire_12m": -0.5096582580970711,
    "vs_marche_3m": -0.24952591419068282,
    "devise": "CAD",
-   "prix_eur": 31.781949261601994,
+   "prix_eur": 31.760883676213016,
    "fondamental": 79.5,
    "fondamental_notes": [
     "chiffre d'affaires +17.7% sur un an",
@@ -343,7 +343,7 @@
    "pire_12m": -0.5571749085985238,
    "vs_marche_3m": -0.3666246547652414,
    "devise": "CAD",
-   "prix_eur": 10.650333282667434,
+   "prix_eur": 10.64327407105834,
    "fondamental": 72.5,
    "fondamental_notes": [
     "chiffre d'affaires +38.3% sur un an",
@@ -380,7 +380,7 @@
    "pire_12m": -0.6048592452625204,
    "vs_marche_3m": -0.2135099218318659,
    "devise": "CAD",
-   "prix_eur": 85.91789411333292,
+   "prix_eur": 85.86094635597581,
    "fondamental": 73.0,
    "fondamental_notes": [
     "chiffre d'affaires +13.4% sur un an",
@@ -488,7 +488,7 @@
    "pire_12m": -0.6786665743197139,
    "vs_marche_3m": -0.07156746043370477,
    "devise": "JPY",
-   "prix_eur": 26.534344298443703,
+   "prix_eur": 26.53988863065234,
    "fondamental": 71.0,
    "fondamental_notes": [
     "chiffre d'affaires +14.9% sur un an",
@@ -1097,7 +1097,7 @@
    "pire_12m": -0.6317209781558988,
    "vs_marche_3m": -0.20529978651292913,
    "devise": "HKD",
-   "prix_eur": 14.215627385754797,
+   "prix_eur": 14.221073716430237,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1209,7 +1209,7 @@
    "pire_12m": -0.4161623437506482,
    "vs_marche_3m": -0.06501647302010549,
    "devise": "AUD",
-   "prix_eur": 19.87240439216681,
+   "prix_eur": 19.861333060764217,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1237,7 +1237,7 @@
    "pire_12m": -0.5005706118986828,
    "vs_marche_3m": -0.10852017786719903,
    "devise": "AUD",
-   "prix_eur": 20.932669895069562,
+   "prix_eur": 20.92100786761803,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1321,7 +1321,7 @@
    "pire_12m": -0.3383037932112143,
    "vs_marche_3m": -0.3027059724836211,
    "devise": "JPY",
-   "prix_eur": 6.325991969663962,
+   "prix_eur": 6.327313781148523,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1386,7 +1386,7 @@
    "pire_12m": -0.6252012775096356,
    "vs_marche_3m": -0.19988408377371236,
    "devise": "AUD",
-   "prix_eur": 0.4695461368405338,
+   "prix_eur": 0.46928454288405125,
    "fondamental": 58.5,
    "fondamental_notes": [
     "chiffre d'affaires +0.5% sur un an",
@@ -1450,7 +1450,7 @@
    "pire_12m": -0.5128727021380333,
    "vs_marche_3m": -0.10825865437521476,
    "devise": "CAD",
-   "prix_eur": 137.14742591003488,
+   "prix_eur": 137.0565223978681,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1702,7 +1702,7 @@
    "pire_12m": -0.38778247069015903,
    "vs_marche_3m": 0.024456942224313827,
    "devise": "JPY",
-   "prix_eur": 4.2268072241143875,
+   "prix_eur": 4.227690412452066,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1870,7 +1870,7 @@
    "pire_12m": -0.462347438981462,
    "vs_marche_3m": -0.06379720442049364,
    "devise": "CAD",
-   "prix_eur": 167.77201616151783,
+   "prix_eur": 167.66081418006473,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1898,7 +1898,7 @@
    "pire_12m": -0.6680237124831179,
    "vs_marche_3m": -0.12116677027845224,
    "devise": "CAD",
-   "prix_eur": 69.33120066324014,
+   "prix_eur": 69.28524683216231,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2043,7 +2043,7 @@
    "pire_12m": -0.523017353435804,
    "vs_marche_3m": -0.02559518202455835,
    "devise": "AUD",
-   "prix_eur": 44.43421034290267,
+   "prix_eur": 44.40945511657924,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2295,7 +2295,7 @@
    "pire_12m": -0.4001218466025094,
    "vs_marche_3m": -0.011914221150660986,
    "devise": "CAD",
-   "prix_eur": 28.628460650849345,
+   "prix_eur": 28.609485248257407,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2554,7 +2554,7 @@
    "pire_12m": -0.5987462904610417,
    "vs_marche_3m": -0.05948576210260659,
    "devise": "AUD",
-   "prix_eur": 2.3447013570833697,
+   "prix_eur": 2.343395075002344,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2638,7 +2638,7 @@
    "pire_12m": -0.4718135338778603,
    "vs_marche_3m": -0.10518676295183793,
    "devise": "CAD",
-   "prix_eur": 73.8956322247836,
+   "prix_eur": 73.84665301530558,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2812,7 +2812,7 @@
    "pire_12m": -0.5239957359653475,
    "vs_marche_3m": 0.001130689865295631,
    "devise": "AUD",
-   "prix_eur": 94.86649964909554,
+   "prix_eur": 94.8136475414244,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -3400,7 +3400,7 @@
    "pire_12m": -0.8691824002057402,
    "vs_marche_3m": -0.1775944379375215,
    "devise": "SEK",
-   "prix_eur": 39.25639619985364,
+   "prix_eur": 39.25297292106747,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -3512,7 +3512,7 @@
    "pire_12m": -0.43686076712907607,
    "vs_marche_3m": 0.06032138879047999,
    "devise": "HKD",
-   "prix_eur": 12.36089490411334,
+   "prix_eur": 12.365630644525305,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -3568,7 +3568,7 @@
    "pire_12m": -0.45236198379017534,
    "vs_marche_3m": -0.06377845629575152,
    "devise": "CAD",
-   "prix_eur": 100.7815472156711,
+   "prix_eur": 100.71474759079503,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -3960,7 +3960,7 @@
    "pire_12m": -0.6527835276835198,
    "vs_marche_3m": -0.10405162349853392,
    "devise": "CAD",
-   "prix_eur": 63.16077054850397,
+   "prix_eur": 63.1189065774092,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -4016,7 +4016,7 @@
    "pire_12m": -0.4014603663863029,
    "vs_marche_3m": -0.1545004392174193,
    "devise": "JPY",
-   "prix_eur": 18.873509986557067,
+   "prix_eur": 18.87745359293119,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -4044,7 +4044,7 @@
    "pire_12m": -0.35947434607745365,
    "vs_marche_3m": -0.005235826028926582,
    "devise": "HKD",
-   "prix_eur": 3.1614214391272344,
+   "prix_eur": 3.1626326516959575,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -4185,7 +4185,7 @@
    "pire_12m": -0.680795694774843,
    "vs_marche_3m": -0.22265469340059518,
    "devise": "NOK",
-   "prix_eur": 6.1450477554256135,
+   "prix_eur": 6.142683605874013,
    "fondamental": 56.5,
    "fondamental_notes": [
     "chiffre d'affaires +3.1% sur un an",
@@ -4436,7 +4436,7 @@
    "pire_12m": -0.7239755367256473,
    "vs_marche_3m": -0.323642714523825,
    "devise": "JPY",
-   "prix_eur": 35.73895279742264,
+   "prix_eur": 35.74642042597487,
    "fondamental": 23.0,
    "fondamental_notes": [
     "chiffre d'affaires +27.8% sur un an",
