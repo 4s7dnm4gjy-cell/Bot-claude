@@ -15,6 +15,8 @@ local Remotes = RS:WaitForChild("Remotes")
 local StateEvent = Remotes:WaitForChild("State") :: RemoteEvent
 local ShotEvent = Remotes:WaitForChild("Shot") :: RemoteEvent
 local ActionEvent = Remotes:WaitForChild("Action") :: RemoteEvent
+local NoteEvent = Remotes:WaitForChild("Note") :: RemoteEvent
+local BossState = RS:WaitForChild("Boss")
 
 local player = Players.LocalPlayer
 local World = workspace:WaitForChild("Carte")
@@ -25,7 +27,8 @@ local GREEN, DEEP, RED, GOLD = Color3.fromRGB(15, 107, 70), Color3.fromRGB(8, 61
 local INK, PAPER, WHITE, GREY = Color3.fromRGB(20, 35, 28), Color3.fromRGB(255, 253, 246), Color3.new(1, 1, 1), Color3.fromRGB(125, 139, 132)
 local FONT = Enum.Font.FredokaOne
 
-local state: any = { gun = 1, own = { 1 }, pets = {}, team = {}, album = {}, shots = 0, canSave = true }
+local state: any = { gun = 1, own = { 1 }, pets = {}, team = {}, album = {}, shots = 0, canSave = true, teamMax = C.TEAM, passes = {}, rebirths = 0, boostUntil = 0, luckUntil = 0,
+	spinAt = 0, daily = { day = 0, last = 0 }, gems = {}, quests = { day = 0, count = {}, done = {} }, gifts = {}, joined = workspace:GetServerTimeNow(), settings = { sound = true, pets = true, fx = true }, luck = 1, weekend = false }
 
 local function make(class: string, props: { [string]: any }, parent: Instance?): any
 	local x = Instance.new(class) :: any
@@ -40,11 +43,19 @@ end
 local ping = make("Sound", { Name = "Ping", SoundId = "rbxasset://sounds/electronicpingshort.wav", Volume = 0.35 }, SoundService)
 local shotSound = make("Sound", { Name = "Tir", SoundId = "rbxasset://sounds/snap.mp3", Volume = 0.7, PlaybackSpeed = 0.7 }, SoundService)
 local function beep(speed: number)
+	if not state.settings.sound then
+		return
+	end
 	local s = ping:Clone()
 	s.PlaybackSpeed = speed
 	s.Parent = SoundService
 	s:Play()
 	Debris:AddItem(s, 2)
+end
+local function shotFx()
+	if state.settings.sound then
+		shotSound:Play()
+	end
 end
 local function tune(n: number)
 	task.spawn(function()
@@ -138,22 +149,33 @@ make("UIStroke", { Thickness = 2, Color = WHITE }, bar)
 local fill = make("Frame", { Size = UDim2.fromScale(0, 1), BackgroundColor3 = RED, BorderSizePixel = 0 }, bar)
 round(fill, 6)
 
--- Message en haut
-local hint = text({ Text = "", TextSize = 19, BackgroundTransparency = 0.1, BackgroundColor3 = DEEP, AnchorPoint = Vector2.new(0.5, 0), Position = UDim2.new(0.5, 0, 0, 108), AutomaticSize = Enum.AutomaticSize.XY, Visible = false }, gui)
-round(hint, 12)
-make("UIPadding", { PaddingLeft = UDim.new(0, 14), PaddingRight = UDim.new(0, 14), PaddingTop = UDim.new(0, 8), PaddingBottom = UDim.new(0, 8) }, hint)
-local hintId = 0
+-- Messages en haut (2 au maximum, le plus ancien s'en va)
+local bubbles = make("Frame", { BackgroundTransparency = 1, AnchorPoint = Vector2.new(0.5, 0), Position = UDim2.new(0.5, 0, 0, 108), Size = UDim2.new(1, -20, 0, 90), ZIndex = 20 }, gui)
+make("UIListLayout", { Padding = UDim.new(0, 6), HorizontalAlignment = Enum.HorizontalAlignment.Center, SortOrder = Enum.SortOrder.LayoutOrder }, bubbles)
+local shown: { TextLabel } = {}
+local sayId = 0
 local function say(t: string, seconds: number)
-	hintId += 1
-	local id = hintId
-	hint.Text = t
-	hint.Visible = true
+	sayId += 1
+	local b = text({ Text = t, TextSize = 18, TextWrapped = true, BackgroundTransparency = 0.1, BackgroundColor3 = DEEP, AutomaticSize = Enum.AutomaticSize.XY, LayoutOrder = sayId, ZIndex = 20 }, bubbles)
+	round(b, 12)
+	make("UISizeConstraint", { MaxSize = Vector2.new(420, 80) }, b)
+	make("UIPadding", { PaddingLeft = UDim.new(0, 14), PaddingRight = UDim.new(0, 14), PaddingTop = UDim.new(0, 7), PaddingBottom = UDim.new(0, 7) }, b)
+	table.insert(shown, b)
+	if #shown > 2 then
+		(table.remove(shown, 1) :: TextLabel):Destroy()
+	end
 	task.delay(seconds, function()
-		if id == hintId then
-			hint.Visible = false
+		local at = table.find(shown, b)
+		if at then
+			table.remove(shown, at)
+			b:Destroy()
 		end
 	end)
 end
+NoteEvent.OnClientEvent:Connect(function(t)
+	tune(3)
+	say(t, 4)
+end)
 
 -- Lunette de tir : un rond transparent, tout le reste en noir
 local BLACK = Color3.fromRGB(4, 19, 12)
@@ -185,8 +207,12 @@ end
 -- Résultat du tir, au milieu de l'écran
 local mid = make("Frame", { BackgroundTransparency = 1, Size = UDim2.fromScale(1, 1) }, gui)
 local quitB: TextButton
-local nav = make("Frame", { BackgroundTransparency = 1, AnchorPoint = Vector2.new(1, 0.5), Position = UDim2.new(1, -12, 0.42, 0), Size = UDim2.fromOffset(120, 152) }, gui)
-make("UIListLayout", { Padding = UDim.new(0, 10), SortOrder = Enum.SortOrder.LayoutOrder }, nav)
+local nav = make("Frame", { BackgroundTransparency = 1, AnchorPoint = Vector2.new(1, 0.5), Position = UDim2.new(1, -10, 0.44, 0), Size = UDim2.fromOffset(112, 232) }, gui)
+make("UIListLayout", { Padding = UDim.new(0, 8), SortOrder = Enum.SortOrder.LayoutOrder }, nav)
+
+-- Boutons « Aller » à gauche
+local goBar = make("Frame", { BackgroundTransparency = 1, Position = UDim2.fromOffset(12, 190), Size = UDim2.fromOffset(112, 88) }, gui)
+make("UIListLayout", { Padding = UDim.new(0, 8), SortOrder = Enum.SortOrder.LayoutOrder }, goBar)
 
 -- ---------- Panneaux ----------
 local shade = make("TextButton", { Text = "", AutoButtonColor = false, BackgroundColor3 = BLACK, BackgroundTransparency = 0.35, Size = UDim2.fromScale(1, 1), Visible = false, ZIndex = 10 }, gui)
@@ -235,7 +261,7 @@ local function teamPets(): { any }
 	end
 	return h
 end
-local function act(name: string, arg: number?)
+local function act(name: string, arg: any?)
 	ActionEvent:FireServer(name, arg)
 end
 
@@ -279,20 +305,21 @@ function views.team()
 	local top = row(96, { BackgroundTransparency = 0, BackgroundColor3 = GREEN })
 	round(top, 14)
 	make("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, HorizontalAlignment = Enum.HorizontalAlignment.Center, VerticalAlignment = Enum.VerticalAlignment.Center, Padding = UDim.new(0.02, 0) }, top)
-	for i = 1, C.TEAM do
+	local w = 0.88 / state.teamMax
+	for i = 1, state.teamMax do
 		local p = h[i]
 		if p then
-			petUI(p, UDim2.fromScale(0.17, 0.84), top, "TextButton").Activated:Connect(function()
+			petUI(p, UDim2.fromScale(w, 0.84), top, "TextButton").Activated:Connect(function()
 				beep(1.2)
 				act("toggle", p.id)
 			end)
 		else
-			local e = make("Frame", { BackgroundColor3 = DEEP, Size = UDim2.fromScale(0.17, 0.84) }, top)
+			local e = make("Frame", { BackgroundColor3 = DEEP, Size = UDim2.fromScale(w, 0.84) }, top)
 			make("UIAspectRatioConstraint", {}, e)
 			round(e, 8)
 		end
 	end
-	line(`Ton équipe rapporte {C.fmt(C.income(h))} $ par seconde`, 20, 28)
+	line(`Tu gagnes {C.fmt(attr("Income"))} $ par seconde`, 20, 28)
 	local rest, value = {}, 0
 	for _, p in state.pets do
 		if not table.find(state.team, p.id) then
@@ -358,6 +385,158 @@ function views.album()
 	end
 end
 
+local function now(): number
+	return workspace:GetServerTimeNow()
+end
+local function clock(sec: number): string
+	sec = math.max(0, math.ceil(sec))
+	return string.format("%d:%02d", sec // 60, sec % 60)
+end
+local function today(): number
+	return math.floor(now()) // 86400
+end
+local function questCount(q: any): number
+	return if state.quests.day == today() then state.quests.count[q.key] or 0 else 0
+end
+local function questDone(q: any): boolean
+	return state.quests.day == today() and state.quests.done[q.key] == true
+end
+
+-- une ligne avec un titre, un détail et un bouton à droite ; refresh() rend le texte du bouton et s'il est actif
+local function offer(head: string, sub: string, refresh: () -> (string, boolean), click: () -> ())
+	local r = row(62, { BackgroundTransparency = 0, BackgroundColor3 = Color3.fromRGB(236, 241, 234) })
+	round(r, 12)
+	text({ Text = head, TextColor3 = INK, TextSize = 17, TextTruncate = Enum.TextTruncate.AtEnd, TextXAlignment = Enum.TextXAlignment.Left, Position = UDim2.fromOffset(12, 8), Size = UDim2.new(1, -122, 0, 22) }, r)
+	local d = text({ Text = sub, TextColor3 = INK, TextScaled = true, TextWrapped = true, TextXAlignment = Enum.TextXAlignment.Left, Position = UDim2.fromOffset(12, 30), Size = UDim2.new(1, -122, 0, 26) }, r)
+	make("UITextSizeConstraint", { MaxTextSize = 14 }, d)
+	local b = button("", GREEN, { AnchorPoint = Vector2.new(1, 0.5), Position = UDim2.new(1, -8, 0.5, 0), Size = UDim2.fromOffset(96, 46), TextSize = 16 }, r, function()
+		local _, on = refresh()
+		if on then
+			tune(3)
+			click()
+		else
+			beep(0.6)
+		end
+	end)
+	table.insert(refreshers, function()
+		local t, on = refresh()
+		b.Text = t
+		b.BackgroundColor3 = if on then RED else GREY
+	end)
+end
+
+local show: (string) -> ()
+local function spinLeft(): number
+	return state.spinAt + C.SPIN_EVERY - now()
+end
+local function giftReady(i: number): boolean
+	return not state.gifts[tostring(i)] and now() - state.joined >= C.GIFTS[i].at
+end
+
+function views.gifts()
+	title.Text = "Cadeaux"
+	local daily = state.daily
+	local got = daily.last == today()
+	local day = if got then daily.day elseif daily.last == today() - 1 then daily.day % 7 + 1 else 1
+	offer(`📅 Récompense du jour {day} / 7`, if got then `Reviens demain : {C.rewardText(C.DAILY[day % 7 + 1])}` else C.rewardText(C.DAILY[day]), function()
+		return if got then "Pris" else "Prendre", not got
+	end, function()
+		act("daily")
+	end)
+	offer("🎡 Roue de la chance", "Un tour gratuit toutes les 15 minutes", function()
+		local left = spinLeft()
+		return if left > 0 then clock(left) else "Tourner", left <= 0
+	end, function()
+		show("")
+		act("spin")
+	end)
+	line("Reste dans le jeu pour ouvrir ces cadeaux", 17, 24)
+	for i, g in C.GIFTS do
+		offer(`🎁 Cadeau {i}`, C.rewardText(g), function()
+			if state.gifts[tostring(i)] then
+				return "Pris", false
+			end
+			local left = g.at - (now() - state.joined)
+			return if left > 0 then clock(left) else "Ouvrir", left <= 0
+		end, function()
+			act("gift", i)
+		end)
+	end
+	line("Défis du jour", 17, 24)
+	for i, q in C.QUESTS do
+		offer(q.name, C.rewardText(q), function()
+			local n = questCount(q)
+			if questDone(q) then
+				return "Pris", false
+			end
+			return if n >= q.goal then "Prendre" else `{n} / {q.goal}`, n >= q.goal
+		end, function()
+			act("quest", i)
+		end)
+	end
+	line("Code secret", 17, 24)
+	local r = row(46)
+	local input = make("TextBox", { PlaceholderText = "Écris ton code", Text = "", ClearTextOnFocus = false, Font = FONT, TextSize = 18, TextColor3 = INK, BackgroundColor3 = WHITE, Size = UDim2.new(1, -112, 1, 0) }, r)
+	round(input, 12)
+	make("UIStroke", { Thickness = 2, Color = GREEN, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, input)
+	button("Valider", RED, { AnchorPoint = Vector2.new(1, 0), Position = UDim2.fromScale(1, 0), Size = UDim2.new(0, 102, 1, 0) }, r, function()
+		act("code", string.sub(input.Text, 1, 24))
+	end)
+	local n = 0
+	for _ in pairs(state.gems :: { [string]: boolean }) do
+		n += 1
+	end
+	line(`💎 Gemmes cachées sur la place : {n} / {#C.GEMS}. Trouve-les toutes pour un animal en or.`, 15, 38)
+	line("Chances de la roue", 17, 24)
+	for _, w in C.WHEEL do
+		line(`{w.label} : {w.w} %`, 15, 18)
+	end
+end
+
+function views.shop()
+	title.Text = "Boutique"
+	for i, item in C.SHOP :: { any } do
+		offer(`{item.icon} {item.name}`, item.desc, function()
+			if state.passes[item.key] then
+				return "Activé", false
+			end
+			return if item.id == 0 then "Bientôt" else `{item.price} R$`, item.id ~= 0
+		end, function()
+			act("buy", i)
+		end)
+	end
+end
+
+function views.rebirth()
+	title.Text = "Renaissance"
+	local n = state.rebirths
+	line("Tu recommences à zéro (argent, portée, armes), mais tu gardes tes animaux et ton album, et tu progresses bien plus vite.", 16, 62)
+	line(`Argent ×{C.rebirthCash(n)}  →  ×{C.rebirthCash(n + 1)}\nEntraînement ×{C.rebirthTrain(n)}  →  ×{C.rebirthTrain(n + 1)}\nChance ×{C.rebirthLuck(n)}  →  ×{C.rebirthLuck(n + 1)}`, 19, 76)
+	offer(`♻️ Renaissance {n + 1}`, `Prix : {C.fmt(C.rebirthCost(n))} $`, function()
+		return "Renaître", cash() >= C.rebirthCost(n)
+	end, function()
+		show("")
+		act("rebirth")
+	end)
+end
+
+function views.more()
+	title.Text = "Plus"
+	for _, x in { { "Album", "album" }, { "♻️ Renaissance", "rebirth" } } do
+		button(x[1], GREEN, { Size = UDim2.fromScale(1, 1) }, row(48), function()
+			show(x[2])
+		end)
+	end
+	line("Réglages", 20, 28)
+	for _, x in { { "Sons", "sound", "Les bruits de tir et de dés" }, { "Animaux", "pets", "Voir les animaux qui suivent les joueurs" }, { "Effets", "fx", "À couper si ton téléphone rame" } } do
+		offer(x[1], x[3], function()
+			return if state.settings[x[2]] then "Oui" else "Non", true
+		end, function()
+			act("set", x[2])
+		end)
+	end
+end
+
 local function draw()
 	for _, x in list:GetChildren() do
 		if x:IsA("GuiObject") then
@@ -373,9 +552,11 @@ local function draw()
 		end
 	end
 end
-local function show(name: string)
+show = function(name: string)
 	open = name
 	shade.Visible = name ~= ""
+	player:SetAttribute("Panel", name ~= "")
+	bubbles.Position = UDim2.new(0.5, 0, if name ~= "" then 1 else 0, if name ~= "" then -96 else 108) -- jamais sur le titre du panneau
 	list.CanvasPosition = Vector2.zero
 	draw()
 end
@@ -385,14 +566,45 @@ end)
 shade.Activated:Connect(function()
 	show("")
 end)
-button("Armes", RED, { LayoutOrder = 1, Size = UDim2.new(1, 0, 0, 44) }, nav, function()
+button("Armes", RED, { LayoutOrder = 1, Size = UDim2.new(1, 0, 0, 40) }, nav, function()
 	show("guns")
 end)
-local teamB = button("Équipe", GREEN, { LayoutOrder = 2, Size = UDim2.new(1, 0, 0, 44) }, nav, function()
+local teamB = button("Équipe", GREEN, { LayoutOrder = 2, Size = UDim2.new(1, 0, 0, 40) }, nav, function()
 	show("team")
 end)
-button("Album", GREEN, { LayoutOrder = 3, Size = UDim2.new(1, 0, 0, 44) }, nav, function()
-	show("album")
+local ORANGE = Color3.fromRGB(179, 107, 0)
+local giftB = button("Cadeaux", GREEN, { LayoutOrder = 3, Size = UDim2.new(1, 0, 0, 40) }, nav, function()
+	show("gifts")
+end)
+button("Boutique", GREEN, { LayoutOrder = 4, Size = UDim2.new(1, 0, 0, 40) }, nav, function()
+	show("shop")
+end)
+button("Plus", GREEN, { LayoutOrder = 5, Size = UDim2.new(1, 0, 0, 40) }, nav, function()
+	show("more")
+end)
+button("S'entraîner", Color3.fromRGB(47, 111, 208), { LayoutOrder = 1, Size = UDim2.new(1, 0, 0, 40), TextSize = 16 }, goBar, function()
+	act("go", "train")
+end)
+button("Tirer", ORANGE, { LayoutOrder = 2, Size = UDim2.new(1, 0, 0, 40), TextSize = 16 }, goBar, function()
+	act("go", "shoot")
+end)
+-- chaque seconde : minuteries du panneau ouvert et pastille « cadeau prêt »
+task.spawn(function()
+	while true do
+		task.wait(1)
+		local ready = state.daily.last ~= today() or spinLeft() <= 0
+		for i in C.GIFTS do
+			ready = ready or giftReady(i)
+		end
+		for _, q in C.QUESTS do
+			ready = ready or (questCount(q) >= q.goal and not questDone(q))
+		end
+		giftB.Text = if ready then "Cadeaux !" else "Cadeaux"
+		giftB.BackgroundColor3 = if ready then ORANGE else GREEN
+		for _, f in refreshers do
+			f()
+		end
+	end
 end)
 
 -- ---------- Argent, portée, drapeau ----------
@@ -404,7 +616,11 @@ local rnd = Random.new()
 local function hud()
 	local r = range()
 	cashL.Text = C.fmt(cash()) .. " $"
-	rateL.Text = `+{C.fmt(attr("Income"))} $ par seconde`
+	local tags = ""
+	if state.weekend then tags ..= ", week-end ×2" end
+	if state.boostUntil > now() then tags ..= " 🚀" end
+	if state.luckUntil > now() then tags ..= " 🍀" end
+	rateL.Text = `+{C.fmt(attr("Income"))} $ par seconde{tags}`
 	local z = C.zoneAt(r)
 	local a, n = C.ZONES[z], C.ZONES[z + 1]
 	progL.Text = if n then `{C.dist(r)} / {C.dist(n.at)} : {n.name}` else C.dist(r) .. " : portée maximale atteinte"
@@ -422,8 +638,12 @@ local function onRange()
 	if not old or r <= old then
 		return
 	end
+	local pos = player.Character and player.Character:FindFirstChild("HumanoidRootPart") :: BasePart?
+	if not pos or not C.onPad(pos.Position, C.PADS.train) then
+		return -- entraînement automatique en marchant : pas de bruit
+	end
 	-- un tir d'entraînement vient d'être compté
-	shotSound:Play()
+	shotFx()
 	Target:PivotTo(targetHome * CFrame.Angles(math.rad(-22), 0, 0))
 	task.delay(0.1, function()
 		Target:PivotTo(targetHome)
@@ -448,7 +668,9 @@ end)
 local first = true
 StateEvent.OnClientEvent:Connect(function(s)
 	state = s
-	local better = #s.pets > #s.team and C.income(C.bestTeam(s.pets)) > C.income(teamPets()) * 1.001
+	player:SetAttribute("ShowPets", s.settings.pets)
+	player:SetAttribute("ShowFx", s.settings.fx)
+	local better = #s.pets > #s.team and C.income(C.bestTeam(s.pets, s.teamMax)) > C.income(teamPets()) * 1.001
 	teamB.Text = if better then "Équipe +" else "Équipe"
 	teamB.BackgroundColor3 = if better then Color3.fromRGB(179, 107, 0) else GREEN
 	hud()
@@ -461,9 +683,9 @@ StateEvent.OnClientEvent:Connect(function(s)
 		if away >= 1 then
 			say(`Pendant ton absence : +{C.fmt(away)} $`, 6)
 		elseif not s.canSave then
-			say("Sauvegarde inactive (normal dans Studio). Va sur le carré orange pour tirer", 8)
+			say("Sauvegarde inactive (normal dans Studio). Suis la ligne jaune", 8)
 		else
-			say("Va sur le carré orange pour tirer", 6)
+			say(if s.shots == 0 then "Bienvenue au safari ! Suis la ligne jaune" else "Content de te revoir !", 6)
 		end
 	end
 end)
@@ -498,6 +720,9 @@ local function stopShot()
 	spin = nil
 	mid:ClearAllChildren()
 	nav.Visible = true
+	goBar.Visible = true
+	bubbles.Visible = true
+	player:SetAttribute("Shooting", false)
 	quitB.Visible = false
 	for _, p in Herd:GetDescendants() do
 		if p:IsA("BasePart") then
@@ -519,6 +744,9 @@ local function hideAnimal(pack: Model, hidden: boolean)
 end
 
 local function burst(at: Vector3)
+	if not state.settings.fx then
+		return
+	end
 	local colors = { PAPER, RED, GOLD, INK }
 	for i = 1, 28 do
 		local p = make("Part", { Size = Vector3.new(1.1, 1.6, 0.12), Color = colors[i % 4 + 1], CanCollide = false, Position = at, Material = Enum.Material.SmoothPlastic }, workspace)
@@ -541,12 +769,15 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 	end
 	show("")
 	shooting = true
+	local sp = shot.speed or 1
 	local id = shotId
 	local function alive(): boolean
 		return id == shotId
 	end
-	hint.Visible = false
 	nav.Visible = false
+	goBar.Visible = false
+	bubbles.Visible = false
+	player:SetAttribute("Shooting", true)
 	quitB.Visible = true
 
 	local pack = Herd:WaitForChild(shot.pet.z .. "_" .. shot.pet.a) :: Model
@@ -564,13 +795,13 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 			cam.FieldOfView = math.clamp(math.deg(2 * math.atan(zoom / (goal - eye).Magnitude)), 4, 70)
 			cam.CFrame = CFrame.lookAt(eye, goal + Vector3.new(math.sin(t * 1.6) * 0.8, math.cos(t * 1.2) * 0.5, 0))
 		else
-			local u = if phase == 1 then math.min(1, (t - start) / C.FLY) else 1
+			local u = if phase == 1 then math.min(1, (t - start) * sp / C.FLY) else 1
 			local at = eye:Lerp(goal, u * u)
 			bullet.CFrame = CFrame.lookAt(at, goal + Vector3.new(0, 0, -1))
 			cam.FieldOfView = 65
 			cam.CFrame = CFrame.lookAt(at + Vector3.new(2, 4, if phase == 1 then 12 else 18), at)
 			if egg then
-				local grow = math.min(1, (t - start) / C.EGG)
+				local grow = math.min(1, (t - start) * sp / C.EGG)
 				egg:PivotTo(CFrame.new(goal) * CFrame.Angles(0, 0, math.sin(t * 38) * 0.28 * grow))
 			end
 			if spin then
@@ -599,7 +830,7 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 			task.wait(0.06)
 		end
 	end)
-	task.wait(0.5)
+	task.wait(0.5 / sp)
 	local product = shot.base
 	for i, face in shot.dice do
 		if not alive() then return end
@@ -610,13 +841,13 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 		product *= face
 		lucky.Text = `×{C.fmt(product)}`
 		beep(0.8 + i * 0.12)
-		task.wait(0.22)
+		task.wait(0.22 / sp)
 	end
 	if not alive() then return end
 	lucky.Text = `×{C.fmt(shot.luck)} chance`
 	pop(lucky)
 	tune(math.floor(math.log10(math.max(1, shot.luck))) + 2)
-	task.wait(math.max(0, start + C.aimTime(n) - os.clock()))
+	task.wait(math.max(0, start + C.aimTime(n) / sp - os.clock()))
 
 	-- 2. la balle part
 	if not alive() then return end
@@ -624,8 +855,8 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 	full.Enabled = false
 	phase, start = 1, os.clock()
 	bullet.Parent = workspace
-	shotSound:Play()
-	task.wait(C.FLY)
+	shotFx()
+	task.wait(C.FLY / sp)
 
 	-- 3. l'animal laisse un œuf qui tremble
 	if not alive() then return end
@@ -648,7 +879,7 @@ ShotEvent.OnClientEvent:Connect(function(shot)
 	egg = e
 	local odds = text({ Text = `[1 dans {C.fmt(fin.odds)}]`, TextSize = 36, AnchorPoint = Vector2.new(0.5, 1), Position = UDim2.fromScale(0.5, 0.2), Size = UDim2.new(1, -20, 0, 40) }, mid, true)
 	pop(odds)
-	task.wait(C.EGG)
+	task.wait(C.EGG / sp)
 
 	-- 4. l'œuf éclot
 	if not alive() then return end
@@ -680,6 +911,8 @@ UIS.InputBegan:Connect(function(input, processed)
 		local pos = position()
 		if pos and C.onPad(pos, C.PADS.train) then
 			act("tap")
+		elseif pos and not shooting and BossState:GetAttribute("Alive") then
+			act("throw")
 		end
 	end
 end)
@@ -708,3 +941,12 @@ end)
 
 hud()
 act("ready")
+
+-- demande « ajouter aux favoris », une seule fois, après 15 tirs
+player:GetAttributeChangedSignal("AskFavorite"):Connect(function()
+	if game.PlaceId ~= 0 then
+		pcall(function()
+			game:GetService("AvatarEditorService"):PromptSetFavorite(game.PlaceId, Enum.AvatarItemType.Asset, true)
+		end)
+	end
+end)

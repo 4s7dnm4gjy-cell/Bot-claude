@@ -66,6 +66,104 @@ C.FIN = {
 	{ name = "Légende noire", odds = 2.5e7, mul = 8000, c1 = rgb(60, 60, 60), c2 = rgb(5, 5, 5), dark = true },
 }
 
+---------------------------------------------------------------------
+-- 💰 BOUTIQUE ROBUX : crée chaque objet sur create.roblox.com (Monetization),
+-- puis colle son ID à la place du 0. Tant que c'est 0, le bouton dit « Bientôt ».
+---------------------------------------------------------------------
+C.SHOP = {
+	{ kind = "pass", key = "DOUBLE_CASH", id = 0, price = 99, icon = "💎", name = "Argent x2", desc = "Tout ton argent doublé pour toujours" },
+	{ kind = "pass", key = "LUCKY", id = 0, price = 149, icon = "🍀", name = "Chance x2", desc = "Ta chance aux dés est doublée" },
+	{ kind = "pass", key = "FAST", id = 0, price = 99, icon = "⚡", name = "Tir rapide", desc = "Tu tires 2 fois plus vite" },
+	{ kind = "pass", key = "TEAM_SLOTS", id = 0, price = 129, icon = "🐾", name = "+2 animaux", desc = "7 animaux dans ton équipe au lieu de 5" },
+	{ kind = "pass", key = "AUTO_TRAIN", id = 0, price = 149, icon = "🤖", name = "Entraînement partout", desc = "Ta portée monte même quand tu marches" },
+	{ kind = "pass", key = "VIP", id = 0, price = 199, icon = "👑", name = "VIP", desc = "+50 % d'argent et des étincelles dorées" },
+	{ kind = "product", key = "CASH_S", id = 0, price = 25, icon = "💵", name = "Sac d'argent", desc = "30 minutes de gains d'un coup", minutes = 30 },
+	{ kind = "product", key = "CASH_M", id = 0, price = 99, icon = "💰", name = "Coffre d'argent", desc = "3 heures de gains d'un coup", minutes = 180 },
+	{ kind = "product", key = "BOOST", id = 0, price = 49, icon = "🚀", name = "Boost x3", desc = "Argent x3 pendant 15 minutes" },
+}
+
+-- ♻️ Renaissance : on repart de zéro (argent, portée, armes) mais on garde ses animaux
+function C.rebirthCost(n: number): number
+	return 2e6 * 12 ^ n
+end
+function C.rebirthCash(n: number): number
+	return 1 + n * 0.5
+end
+function C.rebirthTrain(n: number): number
+	return 1 + n
+end
+function C.rebirthLuck(n: number): number
+	return 1 + n * 0.25
+end
+
+-- 🎡 Roue de la chance (gratuite). minutes = minutes de gains
+C.SPIN_EVERY = 900
+C.WHEEL = {
+	{ label = "2 min de gains", w = 28, minutes = 2 },
+	{ label = "5 min de gains", w = 20, minutes = 5 },
+	{ label = "Chance x2 (3 min)", w = 14, luck = 180 },
+	{ label = "10 min de gains", w = 12, minutes = 10 },
+	{ label = "Argent x3 (3 min)", w = 10, boost = 180 },
+	{ label = "3 min de gains", w = 8, minutes = 3 },
+	{ label = "30 min de gains", w = 6, minutes = 30 },
+	{ label = "Animal en or", w = 2, gold = true },
+} :: { { [string]: any } }
+
+-- 🎁 Cadeaux de temps de jeu (at = secondes en jeu)
+C.GIFTS = {
+	{ at = 120, minutes = 3 }, { at = 300, minutes = 5 }, { at = 600, luck = 300 }, { at = 1200, minutes = 15 },
+	{ at = 1800, boost = 300 }, { at = 2700, minutes = 40 }, { at = 3600, gold = true },
+} :: { { [string]: any } }
+
+-- 📅 Récompense des 7 jours
+C.DAILY = {
+	{ minutes = 5 }, { minutes = 10 }, { luck = 600 }, { minutes = 20 }, { boost = 600 }, { minutes = 45 }, { gold = true },
+} :: { { [string]: any } }
+
+-- 🎟️ Codes à donner dans tes vidéos
+C.CODES = {
+	SAFARI = { minutes = 10 }, DES = { luck = 600 }, ROBLOX = { boost = 300 },
+} :: { [string]: { [string]: any } }
+
+-- 📋 Défis du jour
+C.QUESTS = {
+	{ key = "shots", name = "Tire 25 fois", goal = 25, minutes = 10 },
+	{ key = "trains", name = "Entraîne-toi 200 fois", goal = 200, minutes = 10 },
+	{ key = "rares", name = "Gagne 3 animaux argent ou mieux", goal = 3, luck = 300 },
+	{ key = "boss", name = "Bats le Golem de Dés", goal = 1, boost = 300 },
+} :: { { [string]: any } }
+
+-- Texte d'une récompense
+function C.rewardText(w: { [string]: any }): string
+	if w.minutes then
+		return if w.minutes >= 60 then `{w.minutes // 60} h de gains` else `{w.minutes} min de gains`
+	elseif w.luck then
+		return `🍀 Chance x2 ({w.luck // 60} min)`
+	elseif w.boost then
+		return `🚀 Argent x3 ({w.boost // 60} min)`
+	end
+	return "🌟 Animal en or"
+end
+
+-- 🎲 Le Golem de Dés : tout le monde lui lance des dés
+C.BOSS = { first = 150, every = 420, stay = 80, hp = 220, hpPlayer = 160, throw = 0.3, minutes = 8, pos = Vector3.new(0, 0, -44) }
+
+-- 💎 Gemmes cachées sur la place (posées par build.luau, même ordre)
+C.GEMS = {
+	Vector3.new(-36, 2, 88), Vector3.new(36, 2, 88), Vector3.new(-33, 2, -11), Vector3.new(33, 2, -11), Vector3.new(20, 2, 1),
+	Vector3.new(-38, 2, 34), Vector3.new(38, 2, 34), Vector3.new(0, 5, 84), Vector3.new(-26, 2, 72), Vector3.new(26, 2, 72),
+}
+C.GEM_MINUTES = 3
+
+-- 🕺 Personnages de la place : say = bulle, anim = dance ou wave
+C.NPCS = {
+	{ pos = Vector3.new(-6, 4, 82), look = 0, anim = "dance1", shirt = Color3.fromRGB(216, 37, 63), pants = Color3.fromRGB(35, 45, 75), skin = Color3.fromRGB(234, 184, 146), say = "On danse !" },
+	{ pos = Vector3.new(0, 4, 84), look = 0, anim = "dance2", shirt = Color3.fromRGB(255, 201, 51), pants = Color3.fromRGB(60, 40, 40), skin = Color3.fromRGB(141, 85, 54), say = "" },
+	{ pos = Vector3.new(6, 4, 82), look = 0, anim = "dance3", shirt = Color3.fromRGB(47, 111, 208), pants = Color3.fromRGB(240, 240, 240), skin = Color3.fromRGB(255, 219, 172), say = "Trop fort !" },
+	{ pos = Vector3.new(9, 3, 10), look = 90, anim = "wave", shirt = Color3.fromRGB(28, 127, 90), pants = Color3.fromRGB(90, 60, 40), skin = Color3.fromRGB(198, 134, 66), say = "Une meilleure arme = plus de dés !" },
+	{ pos = Vector3.new(-10, 3, 16), look = -90, anim = "wave", shirt = Color3.fromRGB(47, 111, 208), pants = Color3.fromRGB(35, 45, 75), skin = Color3.fromRGB(234, 184, 146), say = "Entraîne-toi pour tirer plus loin !" },
+}
+
 C.TEAM = 5 -- animaux qui rapportent de l'argent en même temps
 C.CAP = 24 -- animaux gardés au maximum
 C.SELL = 30 -- un animal se vend 30 secondes de son revenu
@@ -81,6 +179,9 @@ C.PADS = {
 	shop = Vector3.new(20, 0, 14),
 }
 C.PAD_HALF = 5
+C.GO = { -- où les boutons « Aller » te déposent
+	train = CFrame.new(-20, 4, 16), shoot = CFrame.new(0, 4, -4), boss = CFrame.new(0, 4, 6), wheel = CFrame.lookAt(Vector3.new(-20, 4, 34), Vector3.new(-34, 4, 34)), spawn = CFrame.new(0, 4, 50),
+} :: { [string]: CFrame }
 C.LANE_START = -24
 C.ZONE_LEN = 90
 
@@ -140,12 +241,12 @@ function C.income(team: { Pet }): number
 	return sum
 end
 
-function C.bestTeam(pets: { Pet }): { Pet }
+function C.bestTeam(pets: { Pet }, size: number): { Pet }
 	local a = table.clone(pets)
 	table.sort(a, function(x, y)
 		return C.worth(x) > C.worth(y)
 	end)
-	while #a > C.TEAM do
+	while #a > size do
 		table.remove(a)
 	end
 	return a

@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
 const three=require('child_process').execSync('curl -s https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',{maxBuffer:1e7}).toString();
-const p=await(await b.newContext({viewport:{width:390*5,height:1520},ignoreHTTPSErrors:true})).newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+const p=await(await b.newContext({viewport:{width:390*5,height:2280},ignoreHTTPSErrors:true})).newPage();p.on('pageerror',e=>console.log('ERR',e.message));
 await p.setContent('<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=block"><style>body{margin:0;display:grid;grid-template-columns:repeat(5,390px)}.s{position:relative;width:390px;height:760px;overflow:hidden;background:#8cc8f5}.s *{position:absolute;box-sizing:border-box}</style>');
 await p.addScriptTag({content:three});
 await p.evaluate(()=>{
