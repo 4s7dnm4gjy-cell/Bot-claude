@@ -45,136 +45,114 @@
   },
   "opportunite": {
     "type": "opportunite",
-    "date": "2026-12-22",
-    "cree_le": "2026-12-22T21:55+00:00",
-    "liberation": 178.3348072254871,
+    "date": "2026-12-23",
+    "cree_le": "2026-12-23T21:54+00:00",
+    "liberation": 123.96614402365053,
     "reserve_pct": null,
-    "score": 85.02956427577111,
+    "score": 86.09010978593648,
     "ordres": [
       {
-        "ticker": "OSIS",
+        "ticker": "6981.T",
         "side": "buy",
-        "quantity": 1.0,
-        "price": 177.3348072254871,
-        "reason": "opportunité radar (score 85)"
+        "quantity": 4.0,
+        "price": 30.741536005912632,
+        "reason": "opportunité radar (score 86)"
       }
     ],
     "notes": [],
     "total": 0,
     "radar": {
-      "ticker": "OSIS",
-      "nom": "OSI Systems, Inc.",
-      "isin": "OSIS",
+      "ticker": "6981.T",
+      "nom": "Murata Manufacturing Co., Ltd.",
+      "isin": "6981.T",
       "type": "action",
-      "prix": 189.80499267578125,
-      "score": 85.02956427577111,
-      "baisse": 0.38709313754570784,
-      "perf_5ans": 1.025450800663076,
+      "prix": 5311.0,
+      "score": 86.09010978593648,
+      "baisse": 0.5645448003774798,
+      "perf_5ans": 1.0556866656927117,
       "tranche": "80-100 (soldé)",
-      "moy_12m": 0.3782306028332415,
-      "pos_12m": 0.9720496894409938,
-      "n_12m": 322,
-      "base_moy_12m": 0.16352292177204467,
-      "pire_12m": -0.09481401003011591,
-      "vs_marche_3m": -0.006976454998359527,
-      "devise": "USD",
-      "prix_eur": 177.3348072254871,
+      "moy_12m": 0.39851676837905387,
+      "pos_12m": 0.7709750566893424,
+      "n_12m": 441,
+      "base_moy_12m": 0.19587293977270917,
+      "pire_12m": -0.5248444580609894,
+      "vs_marche_3m": -0.2728550714433675,
+      "devise": "JPY",
+      "prix_eur": 30.741536005912632,
       "fondamental": 73.0,
       "fondamental_notes": [
-        "chiffre d'affaires +4.9% sur un an",
-        "bénéfices +28.0% sur un an",
-        "bénéfices attendus +38% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-        "objectif moyen des analystes : +45%",
-        "P/E attendu 14.7 (actuel 20.2), retenu 17.5 : la moitié seulement de la croissance attendue est comptée",
-        "marge nette 9%",
-        "dette / capitaux propres 135 %",
+        "chiffre d'affaires +20.9% sur un an",
+        "bénéfices +28.3% sur un an",
+        "bénéfices attendus +50% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+        "analystes : « achat fort » (1.4/5, 18 avis)",
+        "objectif des analystes +114% : peu crédible, probablement pas encore révisé",
+        "P/E attendu 20.9 (actuel 31.4), retenu 26.2 : la moitié seulement de la croissance attendue est comptée",
+        "marge nette 14%",
+        "dette / capitaux propres 2 %",
+        "⚠️ chute de -27% vs marché en 3 mois : braderie non retenue (bénéfices attendus +50% : attente trop élevée pour s'y fier) (-6 pts)",
         "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
       ],
-      "score_global": 77.8,
+      "score_global": 78.2,
       "braderie": false,
-      "perf_1an": -0.28248216250838276,
+      "perf_1an": 0.5832549124240409,
       "bonus_braderie": 0.0,
-      "n_episodes": 8
+      "n_episodes": 6
     },
     "actualites": {
-      "verdict": "vert",
-      "resume": "rien d'alarmant dans l'actualité (1 article(s) mineur(s), courant pour une grande entreprise) (3 mois : -1% vs marché)",
-      "vs_marche_3m": -0.006976454998359527,
-      "alertes": [
-        {
-          "titre": "OSI SYSTEMS, INC. OSIS INVESTORS: Contact Kirby McInerney LLP About the Firm’s Securities Investigation Following 5.21% Share Drop - Business Wire",
-          "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY0ZhQ2xHWmxFdG5SVnJrcFVXamZwV04ya0RZeGhmZFBIcmpKci1mWW1udHF2M3l4c0hRdGxjeERiWS1vSFdRR09nby1haHJRQUhsTDNjSV9FY3BtWkc2bjdmSU5haVpJdGEzOURtRGdhUV83NXQ3aV9hbDZkNVJFUGxHbDBYMFVmVm14Q1ZRZUpsSnM3ZU1CWGtsOXpzaURyd3dPS09aRkMtYll1b2RneDFVM0w1MFZteEVLQ1I2LUtnamY4aU94emRLVXR0N2pqSFM4TmRldDhGUDVFOTNsMy1qcVctV2t2Vkg2NU5zTF9xTzVqV254aFZNR2VpczhRYU1YemJDZzluVzR2c3dSTQ?oc=5",
-          "date": "2026-11-25",
-          "source": "Business Wire",
-          "gravite": 1,
-          "mots": [
-            "investigation"
-          ],
-          "raisons": []
-        }
-      ],
+      "verdict": "orange",
+      "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -27% vs marché)",
+      "vs_marche_3m": -0.2728550714433675,
+      "alertes": [],
       "recents": [
         {
-          "titre": "OSI Systems, Inc. Market Cap – FWB:OS2 - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PLW54OHI1VW5JbTl3cXVJT3RwZ0pNcWdYSGFObU5VQUhyYmh1TFdvRW50djhDTUdIMmhIUGZ5N3hJUzhPcjJRWHRuUHRoQTlTNXFUTWktM3pWNDNCYWxkandXcjZER0RVS1o0Y0tsUXJjTmt3?oc=5",
-          "date": "2026-12-22",
+          "titre": "Murata Manufacturing Co., Ltd. Market Cap – HAN:MUR1 - TradingView",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NHA1ZkFEdFZXQ0h0aWtDT0l0QWt6NU1tVmp1czJrcmQzRU1Qb2poN3BxMHFYQUcteWxuVlB1cmlBT3FSNkZ2SlBFeUV0MmNiSEFfd0p6RWFvMDFnYVpHNzBrZTZoODBHbUhRTWgxS2FGcVdOMFE?oc=5",
+          "date": "2026-12-23",
           "source": "TradingView",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "OSI Systems Receives $17 Million Award for International Airport Screening Systems - www.marketscreener.com",
-          "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQaDlVX08wN2Nta0VsX3RHaWFQNkc0MXpNcHp5ekY5Y0JJUDVsdDhpZVBTT084MXVJcVVNWE9adW14SEJsMjNQdmJ6SlBIa18xZEE4OElZcF9wX19rc3hWaUNDSHpyZjJ5TlUtTFZKRUxQTDdxbF9ldG1NNUdlWXJ0QUl2SXpXRG5YQUNKVmVlVW9YSHJwSTBGOHZzLUdGNUF3RWpnNTFEVUJjb29jR2tYRGFvdFQtZVh5SmVPNTFDc0RsdGFuNVU1MGFGVnVJU3dXNXBRaTdoMXgxdlREVzZ5ZlA0MEFETDJNU0tLaWRGTi1oODVPUXVZN01RY3dPVDhTZk4xSXhJWm1oWUdxT2V6ZWRjWl83WlAwREFhRGYybHMzWnZWckhVLXpEa2JUbUxaU0ktNEE1aUlDWTc4VkxPOQ?oc=5",
-          "date": "2026-12-22",
+          "titre": "Confirmation of Enhanced Work Accuracy Under Changing Conditions Using Physical AI with Force Feedback: Murata and ABEJA Jointly Build an MVP for Verifying Application to In-house Research and Experimental Work - www.marketscreener.com",
+          "lien": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUVh6ZzJBaWUxQlBTMDQ2OW9YMUs5LVVIN0xHMXlURHgwVEZnMHFkZHZDb1FGOGVrQ2U3SGU1VjQtcUJuWlE0S0tqSC1fRDFwZG1YNGx4M3hqTmN6djJaZ2dELUJ5YzVGQ0FYUURRMUgyN2NkWThEd0Mxd0tlSWFZMEJkdlNjZmFUNFF1WWREUmFneklXSE9vaElna2tXbDVHdFdBVzVZWG90eGUtSmFsU0ZYM0g4WENBWEpDODBtMENFTXgzV1h2VUhyaDV3czkzSlRLVGdGNWUzdDFGbjBZSUpJWmVob3M2QzJPQjc1UHhlV25iWjYtdnh4SVdrYmR5NVNCQXJYVnRxcmRPREU4ZVl6SWRpRjJnc1E4cGh2SWZ0d3RPQ2lWY3JVc0F0eGluVk50R2dpRXJjVnZwNmlEWDdhNy14ME9CdXBaekhqblJPTGVlY09CWENWX1ZTNVk2Z1FmcGg4eGxHZw?oc=5",
+          "date": "2026-12-23",
           "source": "www.marketscreener.com",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "OSI Systems wins $17M airport security screening contract - StreetInsider",
-          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkowZFB6M19OdmpTa1Y1d2thQUpOTWxCdC1Kakh6czUzVFY2SDItNGtzWXd3R1FzcldIVGVVVlhzclZ1RnZ5Vm5DTjk5WThkRk53eFVWU1VWWnRkLU5FdHRLbEo5LXo4WTFQbFFlYWt0QWgyM1E4UkJPNHNULU5Cek0ydGpaeThRVlllckN1TDh3SnAwWDg2T2I1T3BFb25yQk1PTjBPMnktOWlubEl5cGFHQmRJZHA1enc?oc=5",
-          "date": "2026-12-22",
-          "source": "StreetInsider",
+          "titre": "Tokai Tokyo Intelligence Laboratory Adjusts Murata Manufacturing's Price Target to 6,100 Yen - www.marketscreener.com",
+          "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY2kyd0x3bjcwYkN1UUVNV3VTNTJZZkVnaXcxTk5pZHMtVjVvUWFFUTdId1ZkS1J6WVpGTkZaUDVoT2lQNGRZWHdUZnV6TThNMkdvVjlYWS1meTFndllqOVhtV0tXTHA3cjNScUp3Mlh0bjJsVTdsY2gxTW1EWWlWY2Q3azZJdUN3eG8yTTB5SFd5YTdoRDdTS3E4OTlVaUV1al96VUR5clRqX3ZSM3F2UHV2bnJRRXcwektvRkVuNklocEZIempnNEJqOHhKeDA0a0hMTjNhR2Z1QUk3d1E?oc=5",
+          "date": "2026-12-23",
+          "source": "www.marketscreener.com",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "OSI Systems (OSIS) Receives Approximately $17M Airport Order - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDQ2UGdjdmZ6Y0s1VlZZWUEtams0ejNsbHo3eEJTcGNNb3pmanVmQ2VzTDZtMUJXSktKa0RWNmo5VGYtRWFyU292anNYWnN1YjBFLTZJYkI4T1BYZzJjV2NXLVMzY3otYmktMmNuc3Jtb2dVN0t3anpZLXBJdjd5bTBWX1lMS0FrZjdVQzlxS3lNbG9IU0V6MkRpMzdxdWl4ajNGZEJPWDM2S2pGaFNBdlJtOFlONGlDUHgw?oc=5",
+          "titre": "Le premier fabricant mondial de condensateurs, Murata, se démène pour répondre à la demande des centres de données dédiés à l’IA, selon son PDG - Zonebourse Suisse",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMm05cnptTnhoS0VNYTNyWlc1UzV2eTZWUVBLck8xWWk0ZmRhLUdzTnpnSGVOVnVLbFVWNzBLbS02WjlUM25YSG1Zcm5NdjZ6R3U3NklEV2dFZmw5ZGdoSVhSM0g1bXNxc1M4dHFWUFI3dkVQTkFWOEtRQm82U094UHM1dDNzX2xJSUNab3I4REpHTTNzVlB0aVMzNHVzZXc1SHFhQWV3NjRQc1NiM1NKd1VJTl9Va2ZicE5TY1RoLW11NjFSYlpMcDl1RU44S3ZIZjdObFNkSnRIenFBak02TC1kY0hpa0tHcGpoR1JRbw?oc=5",
           "date": "2026-12-22",
-          "source": "TradingView",
+          "source": "Zonebourse Suisse",
           "gravite": 0,
           "mots": [],
           "raisons": []
         },
         {
-          "titre": "OSI Systems wins $17M airport security screening order By Investing.com - Investing.com India",
-          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV9JRW1hc1RzV0R1VVgxREJOOGtCSmdoaVMzazJRQzFkalFPdWhCV1E3eGFrZkllZVFveTdhdUNSZGJrWVNOekxYak80OHNRaEhGb195Vzc3X1RwVnFWNGJuNXZybUxkdHY1Ni1oei12TGZFNGpnaUVtaWEwb1llM2ppcy1SN1RfN3MzZUVXLThmdXNQMkxKR1dpeFRjZFJjZXVHUWg1eWlZMWxneGIyVTRlUlM?oc=5",
+          "titre": "Murata Manufacturing Co., Ltd. (MURATA80.BK) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mV0U2a1FPQlR5cGNCTUJfdWg3by1kXzFTenhROC1zWXFSc0Q5Y2hDRFhPNGkwRHN0czRTLTJ2LVVEZmpRMjZaNDNqMHdSQ2RjQXAtQ0pnSUlKZUYzdzlnc1NB?oc=5",
           "date": "2026-12-22",
-          "source": "Investing.com India",
+          "source": "Yahoo! Finance Canada",
           "gravite": 0,
           "mots": [],
           "raisons": []
         }
       ],
-      "explications": [
-        {
-          "titre": "Kirby McInerney probes OSI Systems after fiscal 2026 revenue miss - scanx.trade",
-          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlNtWWNUekZoQUFPbTRIYUhGWWpiaVZRWE1WSkpSX3lCNGozekZKM2dsazBFTjItbEp2YmgwWjl6N1ZGTjRNM2lIUHh5b2prUG5uU3pibVB6dV9KbmM5bDFsbERUcV9mQjVfVlZRdXBSazM4aXJtRWxVTHplTUNNdTRxYzIzZTA2TFJvMmVTb1g3TnRQMGFfbkZVcjd4Sk1iaWFMOFlTUXRPTXdLRlJF?oc=5",
-          "date": "2026-12-18",
-          "source": "scanx.trade",
-          "gravite": 0,
-          "mots": [],
-          "raisons": [
-            "résultats sous les attentes"
-          ]
-        }
-      ]
+      "explications": []
     },
-    "ticket": 156
+    "ticket": 157
   },
   "radar_proposes": [
     "MCD",
@@ -355,7 +333,8 @@
     "ADM",
     "VMI",
     "TPL",
-    "OSIS"
+    "OSIS",
+    "6981.T"
   ],
   "achats": [],
   "historique": [
@@ -15051,6 +15030,140 @@
         ]
       },
       "ticket": 153,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-22",
+      "cree_le": "2026-12-22T21:55+00:00",
+      "liberation": 178.3348072254871,
+      "reserve_pct": null,
+      "score": 85.02956427577111,
+      "ordres": [
+        {
+          "ticker": "OSIS",
+          "side": "buy",
+          "quantity": 1.0,
+          "price": 177.3348072254871,
+          "reason": "opportunité radar (score 85)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "OSIS",
+        "nom": "OSI Systems, Inc.",
+        "isin": "OSIS",
+        "type": "action",
+        "prix": 189.80499267578125,
+        "score": 85.02956427577111,
+        "baisse": 0.38709313754570784,
+        "perf_5ans": 1.025450800663076,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.3782306028332415,
+        "pos_12m": 0.9720496894409938,
+        "n_12m": 322,
+        "base_moy_12m": 0.16352292177204467,
+        "pire_12m": -0.09481401003011591,
+        "vs_marche_3m": -0.006976454998359527,
+        "devise": "USD",
+        "prix_eur": 177.3348072254871,
+        "fondamental": 73.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +4.9% sur un an",
+          "bénéfices +28.0% sur un an",
+          "bénéfices attendus +38% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+          "objectif moyen des analystes : +45%",
+          "P/E attendu 14.7 (actuel 20.2), retenu 17.5 : la moitié seulement de la croissance attendue est comptée",
+          "marge nette 9%",
+          "dette / capitaux propres 135 %",
+          "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 77.8,
+        "braderie": false,
+        "perf_1an": -0.28248216250838276,
+        "bonus_braderie": 0.0,
+        "n_episodes": 8
+      },
+      "actualites": {
+        "verdict": "vert",
+        "resume": "rien d'alarmant dans l'actualité (1 article(s) mineur(s), courant pour une grande entreprise) (3 mois : -1% vs marché)",
+        "vs_marche_3m": -0.006976454998359527,
+        "alertes": [
+          {
+            "titre": "OSI SYSTEMS, INC. OSIS INVESTORS: Contact Kirby McInerney LLP About the Firm’s Securities Investigation Following 5.21% Share Drop - Business Wire",
+            "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY0ZhQ2xHWmxFdG5SVnJrcFVXamZwV04ya0RZeGhmZFBIcmpKci1mWW1udHF2M3l4c0hRdGxjeERiWS1vSFdRR09nby1haHJRQUhsTDNjSV9FY3BtWkc2bjdmSU5haVpJdGEzOURtRGdhUV83NXQ3aV9hbDZkNVJFUGxHbDBYMFVmVm14Q1ZRZUpsSnM3ZU1CWGtsOXpzaURyd3dPS09aRkMtYll1b2RneDFVM0w1MFZteEVLQ1I2LUtnamY4aU94emRLVXR0N2pqSFM4TmRldDhGUDVFOTNsMy1qcVctV2t2Vkg2NU5zTF9xTzVqV254aFZNR2VpczhRYU1YemJDZzluVzR2c3dSTQ?oc=5",
+            "date": "2026-11-25",
+            "source": "Business Wire",
+            "gravite": 1,
+            "mots": [
+              "investigation"
+            ],
+            "raisons": []
+          }
+        ],
+        "recents": [
+          {
+            "titre": "OSI Systems, Inc. Market Cap – FWB:OS2 - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PLW54OHI1VW5JbTl3cXVJT3RwZ0pNcWdYSGFObU5VQUhyYmh1TFdvRW50djhDTUdIMmhIUGZ5N3hJUzhPcjJRWHRuUHRoQTlTNXFUTWktM3pWNDNCYWxkandXcjZER0RVS1o0Y0tsUXJjTmt3?oc=5",
+            "date": "2026-12-22",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "OSI Systems Receives $17 Million Award for International Airport Screening Systems - www.marketscreener.com",
+            "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQaDlVX08wN2Nta0VsX3RHaWFQNkc0MXpNcHp5ekY5Y0JJUDVsdDhpZVBTT084MXVJcVVNWE9adW14SEJsMjNQdmJ6SlBIa18xZEE4OElZcF9wX19rc3hWaUNDSHpyZjJ5TlUtTFZKRUxQTDdxbF9ldG1NNUdlWXJ0QUl2SXpXRG5YQUNKVmVlVW9YSHJwSTBGOHZzLUdGNUF3RWpnNTFEVUJjb29jR2tYRGFvdFQtZVh5SmVPNTFDc0RsdGFuNVU1MGFGVnVJU3dXNXBRaTdoMXgxdlREVzZ5ZlA0MEFETDJNU0tLaWRGTi1oODVPUXVZN01RY3dPVDhTZk4xSXhJWm1oWUdxT2V6ZWRjWl83WlAwREFhRGYybHMzWnZWckhVLXpEa2JUbUxaU0ktNEE1aUlDWTc4VkxPOQ?oc=5",
+            "date": "2026-12-22",
+            "source": "www.marketscreener.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "OSI Systems wins $17M airport security screening contract - StreetInsider",
+            "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkowZFB6M19OdmpTa1Y1d2thQUpOTWxCdC1Kakh6czUzVFY2SDItNGtzWXd3R1FzcldIVGVVVlhzclZ1RnZ5Vm5DTjk5WThkRk53eFVWU1VWWnRkLU5FdHRLbEo5LXo4WTFQbFFlYWt0QWgyM1E4UkJPNHNULU5Cek0ydGpaeThRVlllckN1TDh3SnAwWDg2T2I1T3BFb25yQk1PTjBPMnktOWlubEl5cGFHQmRJZHA1enc?oc=5",
+            "date": "2026-12-22",
+            "source": "StreetInsider",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "OSI Systems (OSIS) Receives Approximately $17M Airport Order - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDQ2UGdjdmZ6Y0s1VlZZWUEtams0ejNsbHo3eEJTcGNNb3pmanVmQ2VzTDZtMUJXSktKa0RWNmo5VGYtRWFyU292anNYWnN1YjBFLTZJYkI4T1BYZzJjV2NXLVMzY3otYmktMmNuc3Jtb2dVN0t3anpZLXBJdjd5bTBWX1lMS0FrZjdVQzlxS3lNbG9IU0V6MkRpMzdxdWl4ajNGZEJPWDM2S2pGaFNBdlJtOFlONGlDUHgw?oc=5",
+            "date": "2026-12-22",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "OSI Systems wins $17M airport security screening order By Investing.com - Investing.com India",
+            "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV9JRW1hc1RzV0R1VVgxREJOOGtCSmdoaVMzazJRQzFkalFPdWhCV1E3eGFrZkllZVFveTdhdUNSZGJrWVNOekxYak80OHNRaEhGb195Vzc3X1RwVnFWNGJuNXZybUxkdHY1Ni1oei12TGZFNGpnaUVtaWEwb1llM2ppcy1SN1RfN3MzZUVXLThmdXNQMkxKR1dpeFRjZFJjZXVHUWg1eWlZMWxneGIyVTRlUlM?oc=5",
+            "date": "2026-12-22",
+            "source": "Investing.com India",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": [
+          {
+            "titre": "Kirby McInerney probes OSI Systems after fiscal 2026 revenue miss - scanx.trade",
+            "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVlNtWWNUekZoQUFPbTRIYUhGWWpiaVZRWE1WSkpSX3lCNGozekZKM2dsazBFTjItbEp2YmgwWjl6N1ZGTjRNM2lIUHh5b2prUG5uU3pibVB6dV9KbmM5bDFsbERUcV9mQjVfVlZRdXBSazM4aXJtRWxVTHplTUNNdTRxYzIzZTA2TFJvMmVTb1g3TnRQMGFfbkZVcjd4Sk1iaWFMOFlTUXRPTXdLRlJF?oc=5",
+            "date": "2026-12-18",
+            "source": "scanx.trade",
+            "gravite": 0,
+            "mots": [],
+            "raisons": [
+              "résultats sous les attentes"
+            ]
+          }
+        ]
+      },
+      "ticket": 156,
       "decision": "sans réponse"
     }
   ]
