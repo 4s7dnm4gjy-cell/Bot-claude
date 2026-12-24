@@ -43,117 +43,7 @@
     "MCD": "2026-10-05",
     "IGG.L": "2026-10-06"
   },
-  "opportunite": {
-    "type": "opportunite",
-    "date": "2026-12-23",
-    "cree_le": "2026-12-23T21:54+00:00",
-    "liberation": 123.96614402365053,
-    "reserve_pct": null,
-    "score": 86.09010978593648,
-    "ordres": [
-      {
-        "ticker": "6981.T",
-        "side": "buy",
-        "quantity": 4.0,
-        "price": 30.741536005912632,
-        "reason": "opportunité radar (score 86)"
-      }
-    ],
-    "notes": [],
-    "total": 0,
-    "radar": {
-      "ticker": "6981.T",
-      "nom": "Murata Manufacturing Co., Ltd.",
-      "isin": "6981.T",
-      "type": "action",
-      "prix": 5311.0,
-      "score": 86.09010978593648,
-      "baisse": 0.5645448003774798,
-      "perf_5ans": 1.0556866656927117,
-      "tranche": "80-100 (soldé)",
-      "moy_12m": 0.39851676837905387,
-      "pos_12m": 0.7709750566893424,
-      "n_12m": 441,
-      "base_moy_12m": 0.19587293977270917,
-      "pire_12m": -0.5248444580609894,
-      "vs_marche_3m": -0.2728550714433675,
-      "devise": "JPY",
-      "prix_eur": 30.741536005912632,
-      "fondamental": 73.0,
-      "fondamental_notes": [
-        "chiffre d'affaires +20.9% sur un an",
-        "bénéfices +28.3% sur un an",
-        "bénéfices attendus +50% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-        "analystes : « achat fort » (1.4/5, 18 avis)",
-        "objectif des analystes +114% : peu crédible, probablement pas encore révisé",
-        "P/E attendu 20.9 (actuel 31.4), retenu 26.2 : la moitié seulement de la croissance attendue est comptée",
-        "marge nette 14%",
-        "dette / capitaux propres 2 %",
-        "⚠️ chute de -27% vs marché en 3 mois : braderie non retenue (bénéfices attendus +50% : attente trop élevée pour s'y fier) (-6 pts)",
-        "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
-      ],
-      "score_global": 78.2,
-      "braderie": false,
-      "perf_1an": 0.5832549124240409,
-      "bonus_braderie": 0.0,
-      "n_episodes": 6
-    },
-    "actualites": {
-      "verdict": "orange",
-      "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -27% vs marché)",
-      "vs_marche_3m": -0.2728550714433675,
-      "alertes": [],
-      "recents": [
-        {
-          "titre": "Murata Manufacturing Co., Ltd. Market Cap – HAN:MUR1 - TradingView",
-          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NHA1ZkFEdFZXQ0h0aWtDT0l0QWt6NU1tVmp1czJrcmQzRU1Qb2poN3BxMHFYQUcteWxuVlB1cmlBT3FSNkZ2SlBFeUV0MmNiSEFfd0p6RWFvMDFnYVpHNzBrZTZoODBHbUhRTWgxS2FGcVdOMFE?oc=5",
-          "date": "2026-12-23",
-          "source": "TradingView",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Confirmation of Enhanced Work Accuracy Under Changing Conditions Using Physical AI with Force Feedback: Murata and ABEJA Jointly Build an MVP for Verifying Application to In-house Research and Experimental Work - www.marketscreener.com",
-          "lien": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUVh6ZzJBaWUxQlBTMDQ2OW9YMUs5LVVIN0xHMXlURHgwVEZnMHFkZHZDb1FGOGVrQ2U3SGU1VjQtcUJuWlE0S0tqSC1fRDFwZG1YNGx4M3hqTmN6djJaZ2dELUJ5YzVGQ0FYUURRMUgyN2NkWThEd0Mxd0tlSWFZMEJkdlNjZmFUNFF1WWREUmFneklXSE9vaElna2tXbDVHdFdBVzVZWG90eGUtSmFsU0ZYM0g4WENBWEpDODBtMENFTXgzV1h2VUhyaDV3czkzSlRLVGdGNWUzdDFGbjBZSUpJWmVob3M2QzJPQjc1UHhlV25iWjYtdnh4SVdrYmR5NVNCQXJYVnRxcmRPREU4ZVl6SWRpRjJnc1E4cGh2SWZ0d3RPQ2lWY3JVc0F0eGluVk50R2dpRXJjVnZwNmlEWDdhNy14ME9CdXBaekhqblJPTGVlY09CWENWX1ZTNVk2Z1FmcGg4eGxHZw?oc=5",
-          "date": "2026-12-23",
-          "source": "www.marketscreener.com",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Tokai Tokyo Intelligence Laboratory Adjusts Murata Manufacturing's Price Target to 6,100 Yen - www.marketscreener.com",
-          "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY2kyd0x3bjcwYkN1UUVNV3VTNTJZZkVnaXcxTk5pZHMtVjVvUWFFUTdId1ZkS1J6WVpGTkZaUDVoT2lQNGRZWHdUZnV6TThNMkdvVjlYWS1meTFndllqOVhtV0tXTHA3cjNScUp3Mlh0bjJsVTdsY2gxTW1EWWlWY2Q3azZJdUN3eG8yTTB5SFd5YTdoRDdTS3E4OTlVaUV1al96VUR5clRqX3ZSM3F2UHV2bnJRRXcwektvRkVuNklocEZIempnNEJqOHhKeDA0a0hMTjNhR2Z1QUk3d1E?oc=5",
-          "date": "2026-12-23",
-          "source": "www.marketscreener.com",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Le premier fabricant mondial de condensateurs, Murata, se démène pour répondre à la demande des centres de données dédiés à l’IA, selon son PDG - Zonebourse Suisse",
-          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMm05cnptTnhoS0VNYTNyWlc1UzV2eTZWUVBLck8xWWk0ZmRhLUdzTnpnSGVOVnVLbFVWNzBLbS02WjlUM25YSG1Zcm5NdjZ6R3U3NklEV2dFZmw5ZGdoSVhSM0g1bXNxc1M4dHFWUFI3dkVQTkFWOEtRQm82U094UHM1dDNzX2xJSUNab3I4REpHTTNzVlB0aVMzNHVzZXc1SHFhQWV3NjRQc1NiM1NKd1VJTl9Va2ZicE5TY1RoLW11NjFSYlpMcDl1RU44S3ZIZjdObFNkSnRIenFBak02TC1kY0hpa0tHcGpoR1JRbw?oc=5",
-          "date": "2026-12-22",
-          "source": "Zonebourse Suisse",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        },
-        {
-          "titre": "Murata Manufacturing Co., Ltd. (MURATA80.BK) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
-          "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mV0U2a1FPQlR5cGNCTUJfdWg3by1kXzFTenhROC1zWXFSc0Q5Y2hDRFhPNGkwRHN0czRTLTJ2LVVEZmpRMjZaNDNqMHdSQ2RjQXAtQ0pnSUlKZUYzdzlnc1NB?oc=5",
-          "date": "2026-12-22",
-          "source": "Yahoo! Finance Canada",
-          "gravite": 0,
-          "mots": [],
-          "raisons": []
-        }
-      ],
-      "explications": []
-    },
-    "ticket": 157
-  },
+  "opportunite": null,
   "radar_proposes": [
     "MCD",
     "IGG.L",
@@ -15164,6 +15054,118 @@
         ]
       },
       "ticket": 156,
+      "decision": "sans réponse"
+    },
+    {
+      "type": "opportunite",
+      "date": "2026-12-23",
+      "cree_le": "2026-12-23T21:54+00:00",
+      "liberation": 123.96614402365053,
+      "reserve_pct": null,
+      "score": 86.09010978593648,
+      "ordres": [
+        {
+          "ticker": "6981.T",
+          "side": "buy",
+          "quantity": 4.0,
+          "price": 30.741536005912632,
+          "reason": "opportunité radar (score 86)"
+        }
+      ],
+      "notes": [],
+      "total": 0,
+      "radar": {
+        "ticker": "6981.T",
+        "nom": "Murata Manufacturing Co., Ltd.",
+        "isin": "6981.T",
+        "type": "action",
+        "prix": 5311.0,
+        "score": 86.09010978593648,
+        "baisse": 0.5645448003774798,
+        "perf_5ans": 1.0556866656927117,
+        "tranche": "80-100 (soldé)",
+        "moy_12m": 0.39851676837905387,
+        "pos_12m": 0.7709750566893424,
+        "n_12m": 441,
+        "base_moy_12m": 0.19587293977270917,
+        "pire_12m": -0.5248444580609894,
+        "vs_marche_3m": -0.2728550714433675,
+        "devise": "JPY",
+        "prix_eur": 30.741536005912632,
+        "fondamental": 73.0,
+        "fondamental_notes": [
+          "chiffre d'affaires +20.9% sur un an",
+          "bénéfices +28.3% sur un an",
+          "bénéfices attendus +50% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+          "analystes : « achat fort » (1.4/5, 18 avis)",
+          "objectif des analystes +114% : peu crédible, probablement pas encore révisé",
+          "P/E attendu 20.9 (actuel 31.4), retenu 26.2 : la moitié seulement de la croissance attendue est comptée",
+          "marge nette 14%",
+          "dette / capitaux propres 2 %",
+          "⚠️ chute de -27% vs marché en 3 mois : braderie non retenue (bénéfices attendus +50% : attente trop élevée pour s'y fier) (-6 pts)",
+          "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+        ],
+        "score_global": 78.2,
+        "braderie": false,
+        "perf_1an": 0.5832549124240409,
+        "bonus_braderie": 0.0,
+        "n_episodes": 6
+      },
+      "actualites": {
+        "verdict": "orange",
+        "resume": "à vérifier : baisse bien plus forte que le marché, sans article inquiétant trouvé (3 mois : -27% vs marché)",
+        "vs_marche_3m": -0.2728550714433675,
+        "alertes": [],
+        "recents": [
+          {
+            "titre": "Murata Manufacturing Co., Ltd. Market Cap – HAN:MUR1 - TradingView",
+            "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NHA1ZkFEdFZXQ0h0aWtDT0l0QWt6NU1tVmp1czJrcmQzRU1Qb2poN3BxMHFYQUcteWxuVlB1cmlBT3FSNkZ2SlBFeUV0MmNiSEFfd0p6RWFvMDFnYVpHNzBrZTZoODBHbUhRTWgxS2FGcVdOMFE?oc=5",
+            "date": "2026-12-23",
+            "source": "TradingView",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Confirmation of Enhanced Work Accuracy Under Changing Conditions Using Physical AI with Force Feedback: Murata and ABEJA Jointly Build an MVP for Verifying Application to In-house Research and Experimental Work - www.marketscreener.com",
+            "lien": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUVh6ZzJBaWUxQlBTMDQ2OW9YMUs5LVVIN0xHMXlURHgwVEZnMHFkZHZDb1FGOGVrQ2U3SGU1VjQtcUJuWlE0S0tqSC1fRDFwZG1YNGx4M3hqTmN6djJaZ2dELUJ5YzVGQ0FYUURRMUgyN2NkWThEd0Mxd0tlSWFZMEJkdlNjZmFUNFF1WWREUmFneklXSE9vaElna2tXbDVHdFdBVzVZWG90eGUtSmFsU0ZYM0g4WENBWEpDODBtMENFTXgzV1h2VUhyaDV3czkzSlRLVGdGNWUzdDFGbjBZSUpJWmVob3M2QzJPQjc1UHhlV25iWjYtdnh4SVdrYmR5NVNCQXJYVnRxcmRPREU4ZVl6SWRpRjJnc1E4cGh2SWZ0d3RPQ2lWY3JVc0F0eGluVk50R2dpRXJjVnZwNmlEWDdhNy14ME9CdXBaekhqblJPTGVlY09CWENWX1ZTNVk2Z1FmcGg4eGxHZw?oc=5",
+            "date": "2026-12-23",
+            "source": "www.marketscreener.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Tokai Tokyo Intelligence Laboratory Adjusts Murata Manufacturing's Price Target to 6,100 Yen - www.marketscreener.com",
+            "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY2kyd0x3bjcwYkN1UUVNV3VTNTJZZkVnaXcxTk5pZHMtVjVvUWFFUTdId1ZkS1J6WVpGTkZaUDVoT2lQNGRZWHdUZnV6TThNMkdvVjlYWS1meTFndllqOVhtV0tXTHA3cjNScUp3Mlh0bjJsVTdsY2gxTW1EWWlWY2Q3azZJdUN3eG8yTTB5SFd5YTdoRDdTS3E4OTlVaUV1al96VUR5clRqX3ZSM3F2UHV2bnJRRXcwektvRkVuNklocEZIempnNEJqOHhKeDA0a0hMTjNhR2Z1QUk3d1E?oc=5",
+            "date": "2026-12-23",
+            "source": "www.marketscreener.com",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Le premier fabricant mondial de condensateurs, Murata, se démène pour répondre à la demande des centres de données dédiés à l’IA, selon son PDG - Zonebourse Suisse",
+            "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMm05cnptTnhoS0VNYTNyWlc1UzV2eTZWUVBLck8xWWk0ZmRhLUdzTnpnSGVOVnVLbFVWNzBLbS02WjlUM25YSG1Zcm5NdjZ6R3U3NklEV2dFZmw5ZGdoSVhSM0g1bXNxc1M4dHFWUFI3dkVQTkFWOEtRQm82U094UHM1dDNzX2xJSUNab3I4REpHTTNzVlB0aVMzNHVzZXc1SHFhQWV3NjRQc1NiM1NKd1VJTl9Va2ZicE5TY1RoLW11NjFSYlpMcDl1RU44S3ZIZjdObFNkSnRIenFBak02TC1kY0hpa0tHcGpoR1JRbw?oc=5",
+            "date": "2026-12-22",
+            "source": "Zonebourse Suisse",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          },
+          {
+            "titre": "Murata Manufacturing Co., Ltd. (MURATA80.BK) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+            "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mV0U2a1FPQlR5cGNCTUJfdWg3by1kXzFTenhROC1zWXFSc0Q5Y2hDRFhPNGkwRHN0czRTLTJ2LVVEZmpRMjZaNDNqMHdSQ2RjQXAtQ0pnSUlKZUYzdzlnc1NB?oc=5",
+            "date": "2026-12-22",
+            "source": "Yahoo! Finance Canada",
+            "gravite": 0,
+            "mots": [],
+            "raisons": []
+          }
+        ],
+        "explications": []
+      },
+      "ticket": 157,
       "decision": "sans réponse"
     }
   ]
