@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-25T21:41+00:00",
+ "calcule_le": "2026-12-26T20:32+00:00",
  "valeur_coeur": 0,
  "candidats": [
   {
@@ -55,7 +55,7 @@
    "pire_12m": -0.5488462076140177,
    "vs_marche_3m": -0.18870922153817438,
    "devise": "USD",
-   "prix_eur": 202.7936996430557,
+   "prix_eur": 203.57599629684847,
    "fondamental": 87.0,
    "fondamental_notes": [
     "chiffre d'affaires +7.0% sur un an",
@@ -127,7 +127,7 @@
    "pire_12m": -0.6933332218500358,
    "vs_marche_3m": -0.331426323802981,
    "devise": "USD",
-   "prix_eur": 10.909108142125366,
+   "prix_eur": 10.951191100375397,
    "fondamental": 76.5,
    "fondamental_notes": [
     "chiffre d'affaires +24.9% sur un an",
@@ -144,79 +144,6 @@
    "score_global": 80.8,
    "braderie": false,
    "perf_1an": -0.4235624157059258,
-   "bonus_braderie": 0.0,
-   "n_episodes": 7
-  },
-  {
-   "ticker": "KLAC",
-   "nom": "KLA Corporation",
-   "isin": "KLAC",
-   "type": "action",
-   "prix": 138.60000610351562,
-   "score": 86.91223565155087,
-   "baisse": 0.5394037337379163,
-   "perf_5ans": 2.7122973535757358,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.527567817915909,
-   "pos_12m": 0.8557377049180328,
-   "n_12m": 305,
-   "base_moy_12m": 0.26215332929436064,
-   "pire_12m": -0.548917957424907,
-   "vs_marche_3m": -0.22938777369706753,
-   "devise": "USD",
-   "prix_eur": 129.34153202364024,
-   "fondamental": 76.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +28.9% sur un an",
-    "bénéfices +38.8% sur un an",
-    "bénéfices attendus +78% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat » (1.8/5, 26 avis)",
-    "objectif moyen des analystes : +45%",
-    "P/E attendu 21.3 (actuel 37.9), retenu 29.6 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 36%",
-    "dette / capitaux propres 92 %",
-    "⚠️ chute de -23% vs marché en 3 mois : braderie non retenue (bénéfices attendus +78% : attente trop élevée pour s'y fier) (-6 pts)",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 80.4,
-   "braderie": false,
-   "perf_1an": 0.09812536412096629,
-   "bonus_braderie": 0.0,
-   "n_episodes": 10
-  },
-  {
-   "ticker": "ADM",
-   "nom": "Archer Daniels Midland",
-   "isin": "ADM",
-   "type": "action",
-   "prix": 61.88999938964844,
-   "score": 93.6090179771903,
-   "baisse": 0.2921244227382448,
-   "perf_5ans": 0.0943505753503382,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.18857382969500747,
-   "pos_12m": 0.7277777777777777,
-   "n_12m": 900,
-   "base_moy_12m": 0.14028195501085658,
-   "pire_12m": -0.34168437038859867,
-   "vs_marche_3m": -0.19738350847009334,
-   "devise": "USD",
-   "prix_eur": 57.75575025603293,
-   "fondamental": 71.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +9.6% sur un an",
-    "bénéfices +671.0% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
-    "bénéfices attendus +10% sur 12 mois",
-    "analystes : « vendre » (2.8/5, 10 avis)",
-    "objectif moyen des analystes : +12%",
-    "P/E attendu 12.4 (actuel 13.6)",
-    "marge nette 3%",
-    "dette / capitaux propres 42 %",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 80.0,
-   "braderie": false,
-   "perf_1an": 0.10740150093552514,
    "bonus_braderie": 0.0,
    "n_episodes": 7
   },
@@ -274,7 +201,7 @@
    "pire_12m": -0.09481401003011591,
    "vs_marche_3m": -0.015632696876749286,
    "devise": "USD",
-   "prix_eur": 172.88463533189943,
+   "prix_eur": 173.55155482668837,
    "fondamental": 73.0,
    "fondamental_notes": [
     "chiffre d'affaires +4.9% sur un an",
@@ -293,43 +220,6 @@
    "n_episodes": 8
   },
   {
-   "ticker": "6981.T",
-   "nom": "Murata Manufacturing Co., Ltd.",
-   "isin": "6981.T",
-   "type": "action",
-   "prix": 5339.0,
-   "score": 85.32129545788474,
-   "baisse": 0.5622490471126651,
-   "perf_5ans": 1.050383537258662,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.39851676837905387,
-   "pos_12m": 0.7709750566893424,
-   "n_12m": 441,
-   "base_moy_12m": 0.1959442452678744,
-   "pire_12m": -0.5248444580609894,
-   "vs_marche_3m": -0.29967425362203015,
-   "devise": "JPY",
-   "prix_eur": 30.89699019508026,
-   "fondamental": 73.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +20.9% sur un an",
-    "bénéfices +28.3% sur un an",
-    "bénéfices attendus +50% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat fort » (1.4/5, 18 avis)",
-    "objectif des analystes +114% : peu crédible, probablement pas encore révisé",
-    "P/E attendu 20.9 (actuel 31.4), retenu 26.2 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 14%",
-    "dette / capitaux propres 2 %",
-    "⚠️ chute de -30% vs marché en 3 mois : braderie non retenue (bénéfices attendus +50% : attente trop élevée pour s'y fier) (-6 pts)",
-    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 77.9,
-   "braderie": false,
-   "perf_1an": 0.5892653565994403,
-   "bonus_braderie": 0.0,
-   "n_episodes": 6
-  },
-  {
    "ticker": "ANDE",
    "nom": "The Andersons, Inc.",
    "isin": "ANDE",
@@ -346,7 +236,7 @@
    "pire_12m": -0.7431156525011495,
    "vs_marche_3m": -0.34825289558802697,
    "devise": "USD",
-   "prix_eur": 39.07308491482664,
+   "prix_eur": 39.223813185162605,
    "fondamental": 64.0,
    "fondamental_notes": [
     "chiffre d'affaires +5.8% sur un an",
@@ -367,43 +257,6 @@
    "n_episodes": 5
   },
   {
-   "ticker": "AMAT",
-   "nom": "Applied Materials",
-   "isin": "AMAT",
-   "type": "action",
-   "prix": 297.5199890136719,
-   "score": 91.36876949553687,
-   "baisse": 0.5874316990765351,
-   "perf_5ans": 1.1214617406669163,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.5739376691300623,
-   "pos_12m": 0.9237875288683602,
-   "n_12m": 433,
-   "base_moy_12m": 0.25130489406917256,
-   "pire_12m": -0.3411808072755208,
-   "vs_marche_3m": -0.3618356725108921,
-   "devise": "USD",
-   "prix_eur": 277.6456673309543,
-   "fondamental": 66.5,
-   "fondamental_notes": [
-    "chiffre d'affaires +24.8% sur un an",
-    "bénéfices +42.8% sur un an",
-    "bénéfices attendus +60% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat fort » (1.4/5, 37 avis)",
-    "objectif des analystes +69% : peu crédible, probablement pas encore révisé",
-    "P/E attendu 20.0 (actuel 32.0), retenu 26.0 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 30%",
-    "dette / capitaux propres 29 %",
-    "⚠️ chute de -36% vs marché en 3 mois : braderie non retenue (bénéfices attendus +60% : attente trop élevée pour s'y fier) (-12 pts)",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 76.4,
-   "braderie": false,
-   "perf_1an": 0.14909952108354485,
-   "bonus_braderie": 0.0,
-   "n_episodes": 8
-  },
-  {
    "ticker": "GEF",
    "nom": "Greif, Inc.",
    "isin": "GEF",
@@ -420,7 +273,7 @@
    "pire_12m": -0.47889469661694994,
    "vs_marche_3m": -0.2505024257543782,
    "devise": "USD",
-   "prix_eur": 55.45074500410387,
+   "prix_eur": 55.66465170999946,
    "fondamental": 64.0,
    "fondamental_notes": [
     "chiffre d'affaires +63.1% sur un an",
@@ -477,6 +330,43 @@
    "n_episodes": 6
   },
   {
+   "ticker": "6981.T",
+   "nom": "Murata Manufacturing Co., Ltd.",
+   "isin": "6981.T",
+   "type": "action",
+   "prix": 5219.0,
+   "score": 88.21721560192478,
+   "baisse": 0.5720879896761564,
+   "perf_5ans": 0.9869264716270527,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.39851676837905387,
+   "pos_12m": 0.7709750566893424,
+   "n_12m": 441,
+   "base_moy_12m": 0.19601747983271525,
+   "pire_12m": -0.5248444580609894,
+   "vs_marche_3m": -0.3175473837905104,
+   "devise": "JPY",
+   "prix_eur": 30.222660183488962,
+   "fondamental": 66.5,
+   "fondamental_notes": [
+    "chiffre d'affaires +20.9% sur un an",
+    "bénéfices +28.3% sur un an",
+    "bénéfices attendus +50% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+    "analystes : « achat fort » (1.4/5, 18 avis)",
+    "objectif des analystes +114% : peu crédible, probablement pas encore révisé",
+    "P/E attendu 20.9 (actuel 31.4), retenu 26.2 : la moitié seulement de la croissance attendue est comptée",
+    "marge nette 14%",
+    "dette / capitaux propres 2 %",
+    "⚠️ chute de -32% vs marché en 3 mois : braderie non retenue (bénéfices attendus +50% : attente trop élevée pour s'y fier) (-12 pts)",
+    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+   ],
+   "score_global": 75.2,
+   "braderie": false,
+   "perf_1an": 0.6000525740593274,
+   "bonus_braderie": 0.0,
+   "n_episodes": 6
+  },
+  {
    "ticker": "HWC",
    "nom": "Hancock Whitney",
    "isin": "HWC",
@@ -493,7 +383,7 @@
    "pire_12m": -0.6017780240853756,
    "vs_marche_3m": -0.2742662782587896,
    "devise": "USD",
-   "prix_eur": 48.003809066958816,
+   "prix_eur": 48.188988484605844,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -521,7 +411,7 @@
    "pire_12m": -0.507253223978595,
    "vs_marche_3m": -0.14001964750537443,
    "devise": "USD",
-   "prix_eur": 24.869780860728987,
+   "prix_eur": 24.96571848789468,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -529,43 +419,6 @@
    "score_global": 73.7,
    "braderie": false,
    "perf_1an": 0.057977895118230816,
-   "bonus_braderie": 0.0,
-   "n_episodes": 8
-  },
-  {
-   "ticker": "DY",
-   "nom": "Dycom Industries",
-   "isin": "DY",
-   "type": "action",
-   "prix": 179.6300048828125,
-   "score": 89.04548639103473,
-   "baisse": 0.6643684589205011,
-   "perf_5ans": 1.0403226148891567,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.3488011162893957,
-   "pos_12m": 0.570694087403599,
-   "n_12m": 389,
-   "base_moy_12m": 0.2641934504074899,
-   "pire_12m": -0.7246376952657343,
-   "vs_marche_3m": -0.3115352972412909,
-   "devise": "USD",
-   "prix_eur": 167.63072875772133,
-   "fondamental": 63.5,
-   "fondamental_notes": [
-    "chiffre d'affaires +45.6% sur un an",
-    "bénéfices +14.4% sur un an",
-    "bénéfices attendus +89% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat fort » (1.2/5, 11 avis)",
-    "objectif des analystes +133% : peu crédible, probablement pas encore révisé",
-    "P/E attendu 10.6 (actuel 20.1), retenu 15.3 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 5%",
-    "dette / capitaux propres 148 %",
-    "⚠️ chute de -31% vs marché en 3 mois : braderie non retenue (bénéfices attendus +89% : attente trop élevée pour s'y fier) (-12 pts)",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 73.7,
-   "braderie": false,
-   "perf_1an": -0.4852271139161376,
    "bonus_braderie": 0.0,
    "n_episodes": 8
   },
@@ -604,6 +457,34 @@
    "perf_1an": -0.20729985488191183,
    "bonus_braderie": 0.0,
    "n_episodes": 3
+  },
+  {
+   "ticker": "ADM",
+   "nom": "Archer Daniels Midland",
+   "isin": "ADM",
+   "type": "action",
+   "prix": 61.88999938964844,
+   "score": 93.6090179771903,
+   "baisse": 0.2921244227382448,
+   "perf_5ans": 0.0943505753503382,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.18857382969500747,
+   "pos_12m": 0.7277777777777777,
+   "n_12m": 900,
+   "base_moy_12m": 0.14028195501085658,
+   "pire_12m": -0.34168437038859867,
+   "vs_marche_3m": -0.19738350847009334,
+   "devise": "USD",
+   "prix_eur": 57.97854874652899,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 73.4,
+   "braderie": false,
+   "perf_1an": 0.10740150093552514,
+   "bonus_braderie": 0.0,
+   "n_episodes": 7
   },
   {
    "ticker": "NDA.DE",
@@ -687,7 +568,7 @@
    "pire_12m": -0.7121720758162653,
    "vs_marche_3m": -0.10321386691155776,
    "devise": "USD",
-   "prix_eur": 133.33562707988517,
+   "prix_eur": 133.84998238322817,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -715,7 +596,7 @@
    "pire_12m": -0.5767520741893897,
    "vs_marche_3m": -0.10072119302962712,
    "devise": "USD",
-   "prix_eur": 14.147312549740919,
+   "prix_eur": 14.201887200172873,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -743,7 +624,7 @@
    "pire_12m": -0.48920252053860114,
    "vs_marche_3m": -0.045359755384030365,
    "devise": "USD",
-   "prix_eur": 92.00418908368577,
+   "prix_eur": 92.35910429743141,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -771,7 +652,7 @@
    "pire_12m": -0.6179790851550084,
    "vs_marche_3m": -0.12185570389986722,
    "devise": "USD",
-   "prix_eur": 54.79750782004562,
+   "prix_eur": 55.008894599217044,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -781,6 +662,42 @@
    "perf_1an": -0.12966453195603356,
    "bonus_braderie": 0.0,
    "n_episodes": 4
+  },
+  {
+   "ticker": "5332.T",
+   "nom": "Toto Ltd.",
+   "isin": "5332.T",
+   "type": "action",
+   "prix": 5144.0,
+   "score": 90.11935449899106,
+   "baisse": 0.44204691209181035,
+   "perf_5ans": 0.04672610451391601,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.25746161614550883,
+   "pos_12m": 0.6714285714285714,
+   "n_12m": 700,
+   "base_moy_12m": 0.15131532189259309,
+   "pire_12m": -0.5030404979125052,
+   "vs_marche_3m": -0.09119008090189229,
+   "devise": "JPY",
+   "prix_eur": 29.788343357705926,
+   "fondamental": 62.0,
+   "fondamental_notes": [
+    "chiffre d'affaires +6.8% sur un an",
+    "bénéfices +481.6% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
+    "bénéfices attendus -22% sur 12 mois",
+    "analystes : « achat » (2.0/5, 8 avis)",
+    "objectif moyen des analystes : +39%",
+    "P/E attendu 22.3 (actuel 17.4)",
+    "marge nette 7%",
+    "dette / capitaux propres 4 %",
+    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+   ],
+   "score_global": 73.2,
+   "braderie": false,
+   "perf_1an": 0.22962445076413007,
+   "bonus_braderie": 0.0,
+   "n_episodes": 7
   },
   {
    "ticker": "UMBF",
@@ -799,7 +716,7 @@
    "pire_12m": -0.3976719955017183,
    "vs_marche_3m": -0.10805785370654797,
    "devise": "USD",
-   "prix_eur": 108.05523414080955,
+   "prix_eur": 108.4720678404853,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -827,7 +744,7 @@
    "pire_12m": -0.5073123096145591,
    "vs_marche_3m": -0.20400963283480344,
    "devise": "USD",
-   "prix_eur": 51.30733808294911,
+   "prix_eur": 51.50526118888362,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -855,7 +772,7 @@
    "pire_12m": -0.3416155064767722,
    "vs_marche_3m": -0.09986514367146093,
    "devise": "USD",
-   "prix_eur": 135.18335918322214,
+   "prix_eur": 135.70484229499354,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -883,7 +800,7 @@
    "pire_12m": -0.47419165889700754,
    "vs_marche_3m": -0.11561818214119346,
    "devise": "USD",
-   "prix_eur": 31.644813405779768,
+   "prix_eur": 31.766886387735376,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -911,7 +828,7 @@
    "pire_12m": -0.45333777365240147,
    "vs_marche_3m": -0.11210141725009515,
    "devise": "USD",
-   "prix_eur": 11.972956514561337,
+   "prix_eur": 12.019143372603937,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -939,7 +856,7 @@
    "pire_12m": -0.397569998004612,
    "vs_marche_3m": -0.13583784856065662,
    "devise": "USD",
-   "prix_eur": 35.508261025213045,
+   "prix_eur": 35.64523763657186,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -967,7 +884,7 @@
    "pire_12m": -0.21616431845265904,
    "vs_marche_3m": -0.06009572254996021,
    "devise": "USD",
-   "prix_eur": 31.784794836578346,
+   "prix_eur": 31.90740781067917,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -995,7 +912,7 @@
    "pire_12m": -0.5028875222564266,
    "vs_marche_3m": -0.1471595809626467,
    "devise": "USD",
-   "prix_eur": 29.433130294341645,
+   "prix_eur": 29.54667149103778,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1051,7 +968,7 @@
    "pire_12m": -0.8029455979202905,
    "vs_marche_3m": -0.2003490846762851,
    "devise": "USD",
-   "prix_eur": 165.2510657933995,
+   "prix_eur": 165.8885380424556,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1079,7 +996,7 @@
    "pire_12m": -0.2382638529702501,
    "vs_marche_3m": -0.14216763714699088,
    "devise": "USD",
-   "prix_eur": 180.7981819714992,
+   "prix_eur": 181.4956287512417,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1087,6 +1004,71 @@
    "score_global": 72.8,
    "braderie": false,
    "perf_1an": 0.0791670225799912,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
+  },
+  {
+   "ticker": "LRCX",
+   "nom": "Lam Research",
+   "isin": "LRCX",
+   "type": "action",
+   "prix": 179.0500030517578,
+   "score": 91.83277822661314,
+   "baisse": 0.586365555580544,
+   "perf_5ans": 1.8085807779076517,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.634494849459434,
+   "pos_12m": 0.8377659574468085,
+   "n_12m": 376,
+   "base_moy_12m": 0.35464004508681096,
+   "pire_12m": -0.49076034780221833,
+   "vs_marche_3m": -0.41120804800175237,
+   "devise": "USD",
+   "prix_eur": 167.73403510065012,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 72.7,
+   "braderie": false,
+   "perf_1an": 0.02524193515270312,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
+  },
+  {
+   "ticker": "7735.T",
+   "nom": "SCREEN Holdings",
+   "isin": "7735.T",
+   "type": "action",
+   "prix": 7254.0,
+   "score": 91.6270065531783,
+   "baisse": 0.626202559966087,
+   "perf_5ans": 2.115430165911918,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.33798555417917164,
+   "pos_12m": 0.6517615176151762,
+   "n_12m": 738,
+   "base_moy_12m": 0.2671046463767866,
+   "pire_12m": -0.7571800277066592,
+   "vs_marche_3m": -0.4451169273485006,
+   "devise": "JPY",
+   "prix_eur": 42.007123389735376,
+   "fondamental": 60.0,
+   "fondamental_notes": [
+    "chiffre d'affaires +34.8% sur un an",
+    "bénéfices +78.9% sur un an",
+    "bénéfices attendus +69% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
+    "analystes : « achat » (2.2/5, 16 avis)",
+    "objectif des analystes +110% : peu crédible, probablement pas encore révisé",
+    "P/E attendu 9.0 (actuel 15.2), retenu 12.1 : la moitié seulement de la croissance attendue est comptée",
+    "marge nette 15%",
+    "dette / capitaux propres 2 %",
+    "⚠️ chute de -45% vs marché en 3 mois : braderie non retenue (bénéfices attendus +69% : attente trop élevée pour s'y fier) (-25 pts)",
+    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
+   ],
+   "score_global": 72.7,
+   "braderie": false,
+   "perf_1an": 0.11081325643079731,
    "bonus_braderie": 0.0,
    "n_episodes": 8
   },
@@ -1107,7 +1089,7 @@
    "pire_12m": -0.6470182694255338,
    "vs_marche_3m": -0.022767368453242676,
    "devise": "USD",
-   "prix_eur": 118.73104494142781,
+   "prix_eur": 119.18906163189936,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1117,6 +1099,34 @@
    "perf_1an": -0.3747818091825089,
    "bonus_braderie": 0.0,
    "n_episodes": 4
+  },
+  {
+   "ticker": "AMAT",
+   "nom": "Applied Materials",
+   "isin": "AMAT",
+   "type": "action",
+   "prix": 297.5199890136719,
+   "score": 91.36876949553687,
+   "baisse": 0.5874316990765351,
+   "perf_5ans": 1.1214617406669163,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.5739376691300623,
+   "pos_12m": 0.9237875288683602,
+   "n_12m": 433,
+   "base_moy_12m": 0.25130489406917256,
+   "pire_12m": -0.3411808072755208,
+   "vs_marche_3m": -0.3618356725108921,
+   "devise": "USD",
+   "prix_eur": 278.7167128164667,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 72.5,
+   "braderie": false,
+   "perf_1an": 0.14909952108354485,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
   },
   {
    "ticker": "EQB.TO",
@@ -1163,7 +1173,7 @@
    "pire_12m": -0.4672148074033219,
    "vs_marche_3m": -0.23143000256297386,
    "devise": "USD",
-   "prix_eur": 68.34756935027151,
+   "prix_eur": 68.6112268252902,
    "fondamental": 56.5,
    "fondamental_notes": [
     "secteur financier : chiffre d'affaires, marge et dette non comparables (points neutres)",
@@ -1196,7 +1206,7 @@
    "pire_12m": -0.4930898883487198,
    "vs_marche_3m": -0.4828139886559504,
    "devise": "USD",
-   "prix_eur": 24.020568961577595,
+   "prix_eur": 24.11323067026931,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1224,7 +1234,7 @@
    "pire_12m": -0.37881290682473756,
    "vs_marche_3m": -0.07803450428331182,
    "devise": "USD",
-   "prix_eur": 115.84745309808191,
+   "prix_eur": 116.29434604923651,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1252,7 +1262,7 @@
    "pire_12m": -0.4580713384980123,
    "vs_marche_3m": -0.12802541499450215,
    "devise": "USD",
-   "prix_eur": 121.6239636590093,
+   "prix_eur": 122.09314006813308,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1262,43 +1272,6 @@
    "perf_1an": 0.036521475950617166,
    "bonus_braderie": 0.0,
    "n_episodes": 7
-  },
-  {
-   "ticker": "7735.T",
-   "nom": "SCREEN Holdings",
-   "isin": "7735.T",
-   "type": "action",
-   "prix": 7317.0,
-   "score": 90.95503050437124,
-   "baisse": 0.6229561802139314,
-   "perf_5ans": 2.1938549283977244,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.33798555417917164,
-   "pos_12m": 0.6517615176151762,
-   "n_12m": 738,
-   "base_moy_12m": 0.2671329600343855,
-   "pire_12m": -0.7571800277066592,
-   "vs_marche_3m": -0.4209690125110178,
-   "devise": "JPY",
-   "prix_eur": 42.34374925218248,
-   "fondamental": 60.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +34.8% sur un an",
-    "bénéfices +78.9% sur un an",
-    "bénéfices attendus +69% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat » (2.2/5, 16 avis)",
-    "objectif des analystes +110% : peu crédible, probablement pas encore révisé",
-    "P/E attendu 9.0 (actuel 15.2), retenu 12.1 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 15%",
-    "dette / capitaux propres 2 %",
-    "⚠️ chute de -42% vs marché en 3 mois : braderie non retenue (bénéfices attendus +69% : attente trop élevée pour s'y fier) (-25 pts)",
-    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 72.4,
-   "braderie": false,
-   "perf_1an": 0.07419748174750818,
-   "bonus_braderie": 0.0,
-   "n_episodes": 8
   },
   {
    "ticker": "PFS",
@@ -1317,7 +1290,7 @@
    "pire_12m": -0.4546093367208265,
    "vs_marche_3m": -0.10749045642735844,
    "devise": "USD",
-   "prix_eur": 17.992097521013836,
+   "prix_eur": 18.061503807847085,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1345,7 +1318,7 @@
    "pire_12m": -0.4297897333437808,
    "vs_marche_3m": -0.08204147477346457,
    "devise": "USD",
-   "prix_eur": 146.5870648802914,
+   "prix_eur": 147.15253890905558,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1373,7 +1346,7 @@
    "pire_12m": -0.5623357423101882,
    "vs_marche_3m": -0.13418644388929957,
    "devise": "USD",
-   "prix_eur": 31.178213382952066,
+   "prix_eur": 31.298486409400375,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1383,42 +1356,6 @@
    "perf_1an": -0.05765233797303759,
    "bonus_braderie": 0.0,
    "n_episodes": 5
-  },
-  {
-   "ticker": "5332.T",
-   "nom": "Toto Ltd.",
-   "isin": "5332.T",
-   "type": "action",
-   "prix": 5210.0,
-   "score": 87.4859229355731,
-   "baisse": 0.43488810497634756,
-   "perf_5ans": 0.030186755914091812,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.25746161614550883,
-   "pos_12m": 0.6714285714285714,
-   "n_12m": 700,
-   "base_moy_12m": 0.151301771256,
-   "pire_12m": -0.5030404979125052,
-   "vs_marche_3m": -0.06117130575034513,
-   "devise": "JPY",
-   "prix_eur": 30.150462430486638,
-   "fondamental": 62.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +6.8% sur un an",
-    "bénéfices +481.6% sur un an : très forte hausse, souvent un départ très bas (points réduits)",
-    "bénéfices attendus -22% sur 12 mois",
-    "analystes : « achat » (2.0/5, 8 avis)",
-    "objectif moyen des analystes : +39%",
-    "P/E attendu 22.3 (actuel 17.4)",
-    "marge nette 7%",
-    "dette / capitaux propres 4 %",
-    "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 72.2,
-   "braderie": false,
-   "perf_1an": 0.23499869787898953,
-   "bonus_braderie": 0.0,
-   "n_episodes": 7
   },
   {
    "ticker": "ABCB",
@@ -1437,7 +1374,7 @@
    "pire_12m": -0.7231455936932667,
    "vs_marche_3m": -0.11324954354361871,
    "devise": "USD",
-   "prix_eur": 64.93206088544342,
+   "prix_eur": 65.18254270043056,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1465,7 +1402,7 @@
    "pire_12m": -0.31588981784683323,
    "vs_marche_3m": -0.14744884226678878,
    "devise": "USD",
-   "prix_eur": 29.171833640780513,
+   "prix_eur": 29.2843668599207,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1493,7 +1430,7 @@
    "pire_12m": -0.5931645499559344,
    "vs_marche_3m": -0.09119692492172948,
    "devise": "USD",
-   "prix_eur": 179.239739603995,
+   "prix_eur": 179.93117453893475,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1521,7 +1458,7 @@
    "pire_12m": -0.17944942343082138,
    "vs_marche_3m": -0.10657779001593504,
    "devise": "USD",
-   "prix_eur": 37.42132040683149,
+   "prix_eur": 37.565676833023716,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1549,7 +1486,7 @@
    "pire_12m": -0.6901791463526814,
    "vs_marche_3m": -0.15562664394860626,
    "devise": "USD",
-   "prix_eur": 58.99690802549494,
+   "prix_eur": 59.22449440423205,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1577,7 +1514,7 @@
    "pire_12m": -0.5278799727876082,
    "vs_marche_3m": -0.0838807685637809,
    "devise": "USD",
-   "prix_eur": 18.813312778017945,
+   "prix_eur": 18.885886983522873,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1605,7 +1542,7 @@
    "pire_12m": -0.25323260995041164,
    "vs_marche_3m": 0.11860569345536032,
    "devise": "USD",
-   "prix_eur": 128.10037425417823,
+   "prix_eur": 128.59453405453215,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1633,7 +1570,7 @@
    "pire_12m": -0.7037678224049558,
    "vs_marche_3m": -0.08678041049641383,
    "devise": "USD",
-   "prix_eur": 60.08875037017145,
+   "prix_eur": 60.320548638203995,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1661,7 +1598,7 @@
    "pire_12m": -0.32264238379628574,
    "vs_marche_3m": -0.09790069446042438,
    "devise": "USD",
-   "prix_eur": 79.50864104194001,
+   "prix_eur": 79.81535344939743,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1689,7 +1626,7 @@
    "pire_12m": -0.3366555263301164,
    "vs_marche_3m": -0.12272575067860225,
    "devise": "USD",
-   "prix_eur": 19.951816192939923,
+   "prix_eur": 20.02878228741079,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1699,6 +1636,34 @@
    "perf_1an": -0.05534246718493874,
    "bonus_braderie": 0.0,
    "n_episodes": 7
+  },
+  {
+   "ticker": "DY",
+   "nom": "Dycom Industries",
+   "isin": "DY",
+   "type": "action",
+   "prix": 179.6300048828125,
+   "score": 89.04548639103473,
+   "baisse": 0.6643684589205011,
+   "perf_5ans": 1.0403226148891567,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.3488011162893957,
+   "pos_12m": 0.570694087403599,
+   "n_12m": 389,
+   "base_moy_12m": 0.2641934504074899,
+   "pire_12m": -0.7246376952657343,
+   "vs_marche_3m": -0.3115352972412909,
+   "devise": "USD",
+   "prix_eur": 168.27738079085066,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 71.6,
+   "braderie": false,
+   "perf_1an": -0.4852271139161376,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
   },
   {
    "ticker": "FHB",
@@ -1717,7 +1682,7 @@
    "pire_12m": -0.34429881829717757,
    "vs_marche_3m": -0.09955318782393985,
    "devise": "USD",
-   "prix_eur": 20.063800981591214,
+   "prix_eur": 20.141199068405005,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1745,7 +1710,7 @@
    "pire_12m": -0.39298038493844245,
    "vs_marche_3m": -0.09235068853076933,
    "devise": "USD",
-   "prix_eur": 82.40156687927282,
+   "prix_eur": 82.7194390328476,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1801,7 +1766,7 @@
    "pire_12m": -0.40987657811381073,
    "vs_marche_3m": 0.05941350085346686,
    "devise": "USD",
-   "prix_eur": 188.66505152141298,
+   "prix_eur": 189.39284552464198,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1829,7 +1794,7 @@
    "pire_12m": -0.5699033558209343,
    "vs_marche_3m": -0.08384457549987379,
    "devise": "USD",
-   "prix_eur": 65.79993721269301,
+   "prix_eur": 66.05376694602232,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1857,7 +1822,7 @@
    "pire_12m": -0.5769492411678343,
    "vs_marche_3m": -0.151777249707582,
    "devise": "USD",
-   "prix_eur": 81.94429373068073,
+   "prix_eur": 82.26040190808345,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1897,6 +1862,34 @@
    "n_episodes": 9
   },
   {
+   "ticker": "ENS",
+   "nom": "EnerSys",
+   "isin": "ENS",
+   "type": "action",
+   "prix": 132.9600067138672,
+   "score": 88.29783990021313,
+   "baisse": 0.4520738389215365,
+   "perf_5ans": 0.8532712050434554,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.47488518731366713,
+   "pos_12m": 0.8208092485549133,
+   "n_12m": 692,
+   "base_moy_12m": 0.19868276497121967,
+   "pire_12m": -0.42693613821699194,
+   "vs_marche_3m": -0.22450014607185764,
+   "devise": "USD",
+   "prix_eur": 124.55692852839371,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 71.3,
+   "braderie": false,
+   "perf_1an": -0.10858210237805088,
+   "bonus_braderie": 0.0,
+   "n_episodes": 5
+  },
+  {
    "ticker": "WINA",
    "nom": "Winmark",
    "isin": "WINA",
@@ -1913,7 +1906,7 @@
    "pire_12m": -0.5055554840650606,
    "vs_marche_3m": -0.12893508264878417,
    "devise": "USD",
-   "prix_eur": 226.1516956466503,
+   "prix_eur": 227.02409806874394,
    "fondamental": 58.0,
    "fondamental_notes": [
     "chiffre d'affaires +23.2% sur un an",
@@ -1947,7 +1940,7 @@
    "pire_12m": -0.27663879976253847,
    "vs_marche_3m": -0.14242478313538798,
    "devise": "USD",
-   "prix_eur": 173.5192187674865,
+   "prix_eur": 174.1885862303291,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -1975,7 +1968,7 @@
    "pire_12m": -0.2500389509867792,
    "vs_marche_3m": -0.0805094570603323,
    "devise": "USD",
-   "prix_eur": 49.3382854170361,
+   "prix_eur": 49.528612708532606,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2003,7 +1996,7 @@
    "pire_12m": -0.4417596177563696,
    "vs_marche_3m": -0.23968209556690467,
    "devise": "USD",
-   "prix_eur": 177.2053560999248,
+   "prix_eur": 177.88894320028902,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2031,7 +2024,7 @@
    "pire_12m": -0.3671584526739964,
    "vs_marche_3m": -0.06969042513227153,
    "devise": "USD",
-   "prix_eur": 24.020568961577595,
+   "prix_eur": 24.11323067026931,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2059,7 +2052,7 @@
    "pire_12m": -0.3765591403951457,
    "vs_marche_3m": -0.09937250759690519,
    "devise": "USD",
-   "prix_eur": 45.138885211586775,
+   "prix_eur": 45.3130129035176,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2087,7 +2080,7 @@
    "pire_12m": -0.4405958392924103,
    "vs_marche_3m": -0.10600522984361782,
    "devise": "USD",
-   "prix_eur": 30.608960785522164,
+   "prix_eur": 30.72703786405436,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2097,6 +2090,34 @@
    "perf_1an": -0.06216751580692281,
    "bonus_braderie": 0.0,
    "n_episodes": 6
+  },
+  {
+   "ticker": "KLAC",
+   "nom": "KLA Corporation",
+   "isin": "KLAC",
+   "type": "action",
+   "prix": 138.60000610351562,
+   "score": 86.91223565155087,
+   "baisse": 0.5394037337379163,
+   "perf_5ans": 2.7122973535757358,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.527567817915909,
+   "pos_12m": 0.8557377049180328,
+   "n_12m": 305,
+   "base_moy_12m": 0.26215332929436064,
+   "pire_12m": -0.548917957424907,
+   "vs_marche_3m": -0.22938777369706753,
+   "devise": "USD",
+   "prix_eur": 129.8404797122352,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 70.8,
+   "braderie": false,
+   "perf_1an": 0.09812536412096629,
+   "bonus_braderie": 0.0,
+   "n_episodes": 10
   },
   {
    "ticker": "STRL",
@@ -2115,7 +2136,7 @@
    "pire_12m": -0.4786620598441078,
    "vs_marche_3m": -0.40743930674801376,
    "devise": "USD",
-   "prix_eur": 273.2503030900388,
+   "prix_eur": 274.30439302543346,
    "fondamental": 60.0,
    "fondamental_notes": [
     "chiffre d'affaires +127.0% sur un an",
@@ -2152,7 +2173,7 @@
    "pire_12m": -0.6425525416586666,
    "vs_marche_3m": -0.126466457148516,
    "devise": "USD",
-   "prix_eur": 37.23468324560094,
+   "prix_eur": 37.3783197005763,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2180,7 +2201,7 @@
    "pire_12m": -0.6921695878954596,
    "vs_marche_3m": -0.054364332509755475,
    "devise": "USD",
-   "prix_eur": 122.67848426724076,
+   "prix_eur": 123.15172859338871,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2190,6 +2211,34 @@
    "perf_1an": -0.06651618147417704,
    "bonus_braderie": 0.0,
    "n_episodes": 5
+  },
+  {
+   "ticker": "7532.T",
+   "nom": "Pan Pacific International Holdings Corp.",
+   "isin": "7532.T",
+   "type": "action",
+   "prix": 741.5999755859375,
+   "score": 86.62070279616195,
+   "baisse": 0.2938084776874178,
+   "perf_5ans": 0.6221815213311306,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.2270452048220499,
+   "pos_12m": 0.7403846153846154,
+   "n_12m": 520,
+   "base_moy_12m": 0.18242020918642876,
+   "pire_12m": -0.38778247069015903,
+   "vs_marche_3m": 0.0639052204674222,
+   "devise": "JPY",
+   "prix_eur": 4.294524631963498,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 70.6,
+   "braderie": false,
+   "perf_1an": -0.21081748218645802,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
   },
   {
    "ticker": "SR",
@@ -2208,7 +2257,7 @@
    "pire_12m": -0.2711468485270021,
    "vs_marche_3m": 0.08883644261651291,
    "devise": "USD",
-   "prix_eur": 74.73998823906078,
+   "prix_eur": 75.02830509903642,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2218,6 +2267,62 @@
    "perf_1an": -0.00832380079142847,
    "bonus_braderie": 0.0,
    "n_episodes": 3
+  },
+  {
+   "ticker": "4021.T",
+   "nom": "Nissan Chemical Industries, Ltd.",
+   "isin": "4021.T",
+   "type": "action",
+   "prix": 6410.0,
+   "score": 86.43138388355064,
+   "baisse": 0.2948294829482948,
+   "perf_5ans": 0.16900369213989697,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.35198094520197776,
+   "pos_12m": 0.7446043165467626,
+   "n_12m": 556,
+   "base_moy_12m": 0.19552124078103436,
+   "pire_12m": -0.4498873154052335,
+   "vs_marche_3m": -0.20232249754041776,
+   "devise": "JPY",
+   "prix_eur": 37.119611376923594,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 70.6,
+   "braderie": false,
+   "perf_1an": 0.2549969752382526,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
+  },
+  {
+   "ticker": "8035.T",
+   "nom": "Tokyo Electron",
+   "isin": "JP3571400005",
+   "type": "action",
+   "prix": 8022.0,
+   "score": 86.29964939247336,
+   "baisse": 0.48721128851699913,
+   "perf_5ans": 1.562605491278764,
+   "tranche": "80-100 (soldé)",
+   "moy_12m": 0.5911744412246668,
+   "pos_12m": 0.883495145631068,
+   "n_12m": 412,
+   "base_moy_12m": 0.2622667145978326,
+   "pire_12m": -0.6064790160847834,
+   "vs_marche_3m": -0.23479097861490827,
+   "devise": "JPY",
+   "prix_eur": 46.45452768575368,
+   "fondamental": null,
+   "fondamental_notes": [
+    "aucune donnée fondamentale disponible"
+   ],
+   "score_global": 70.5,
+   "braderie": false,
+   "perf_1an": 0.25109217941738393,
+   "bonus_braderie": 0.0,
+   "n_episodes": 8
   },
   {
    "ticker": "OTTR",
@@ -2236,7 +2341,7 @@
    "pire_12m": -0.5009563368286369,
    "vs_marche_3m": -0.13510162681180538,
    "devise": "USD",
-   "prix_eur": 68.43156105665119,
+   "prix_eur": 68.69554253794307,
    "fondamental": 57.5,
    "fondamental_notes": [
     "chiffre d'affaires -1.6% sur un an",
@@ -2271,7 +2376,7 @@
    "pire_12m": -0.5327082289880636,
    "vs_marche_3m": -0.07680757180009912,
    "devise": "USD",
-   "prix_eur": 24.169880826487432,
+   "prix_eur": 24.26311852039218,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2299,7 +2404,7 @@
    "pire_12m": -0.4808102530764893,
    "vs_marche_3m": -0.2395357644727033,
    "devise": "USD",
-   "prix_eur": 21.202304396513192,
+   "prix_eur": 21.284094372292923,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2327,7 +2432,7 @@
    "pire_12m": -0.24058683553845617,
    "vs_marche_3m": -0.0028677134291439366,
    "devise": "USD",
-   "prix_eur": 453.45123760189864,
+   "prix_eur": 455.2004703761837,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2355,7 +2460,7 @@
    "pire_12m": -0.3898756227019521,
    "vs_marche_3m": -0.0009320487320165771,
    "devise": "USD",
-   "prix_eur": 32.23273043130786,
+   "prix_eur": 32.35707136104778,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2383,7 +2488,7 @@
    "pire_12m": -0.5811913103459534,
    "vs_marche_3m": -0.17427611219824402,
    "devise": "USD",
-   "prix_eur": 31.59815411547213,
+   "prix_eur": 31.72004710462352,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2439,7 +2544,7 @@
    "pire_12m": -0.2911367270098918,
    "vs_marche_3m": -0.027896815685664045,
    "devise": "USD",
-   "prix_eur": 55.124126412074745,
+   "prix_eur": 55.33677315460825,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2467,7 +2572,7 @@
    "pire_12m": -0.39303990970186464,
    "vs_marche_3m": 0.07940814668974339,
    "devise": "USD",
-   "prix_eur": 48.57306166438872,
+   "prix_eur": 48.76043702995186,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2495,7 +2600,7 @@
    "pire_12m": -0.4965800142868503,
    "vs_marche_3m": -0.3995705581887703,
    "devise": "USD",
-   "prix_eur": 36.198830625343334,
+   "prix_eur": 36.33847117689528,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2551,7 +2656,7 @@
    "pire_12m": -0.7850373396013585,
    "vs_marche_3m": -0.07538944744302778,
    "devise": "USD",
-   "prix_eur": 24.113889322130703,
+   "prix_eur": 24.206911023297135,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2579,7 +2684,7 @@
    "pire_12m": -0.8777611300330512,
    "vs_marche_3m": -0.2579019552969105,
    "devise": "USD",
-   "prix_eur": 25.504357176564717,
+   "prix_eur": 25.60274274431894,
    "fondamental": null,
    "fondamental_notes": [
     "aucune donnée fondamentale disponible"
@@ -2591,88 +2696,23 @@
    "n_episodes": 8
   },
   {
-   "ticker": "7532.T",
-   "nom": "Pan Pacific International Holdings Corp.",
-   "isin": "7532.T",
-   "type": "action",
-   "prix": 746.7999877929688,
-   "score": 85.07740572900569,
-   "baisse": 0.28885674540934425,
-   "perf_5ans": 0.5960953255569441,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.2270452048220499,
-   "pos_12m": 0.7403846153846154,
-   "n_12m": 520,
-   "base_moy_12m": 0.182491447898634,
-   "pire_12m": -0.38778247069015903,
-   "vs_marche_3m": 0.07041173285720648,
-   "devise": "JPY",
-   "prix_eur": 4.321759112291705,
-   "fondamental": null,
-   "fondamental_notes": [
-    "aucune donnée fondamentale disponible"
-   ],
-   "score_global": 70.0,
-   "braderie": false,
-   "perf_1an": -0.20436272395802713,
-   "bonus_braderie": 0.0,
-   "n_episodes": 8
-  },
-  {
-   "ticker": "LRCX",
-   "nom": "Lam Research",
-   "isin": "LRCX",
-   "type": "action",
-   "prix": 179.0500030517578,
-   "score": 91.83277822661314,
-   "baisse": 0.586365555580544,
-   "perf_5ans": 1.8085807779076517,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.634494849459434,
-   "pos_12m": 0.8377659574468085,
-   "n_12m": 376,
-   "base_moy_12m": 0.35464004508681096,
-   "pire_12m": -0.49076034780221833,
-   "vs_marche_3m": -0.41120804800175237,
-   "devise": "USD",
-   "prix_eur": 167.08947102250087,
-   "fondamental": 54.0,
-   "fondamental_notes": [
-    "chiffre d'affaires +54.4% sur un an",
-    "bénéfices +76.6% sur un an",
-    "bénéfices attendus +82% sur 12 mois : attente élevée, elle repose sur des prévisions qui peuvent être revues à la baisse (points réduits)",
-    "analystes : « achat fort » (1.4/5, 30 avis)",
-    "objectif des analystes +64% : peu crédible, probablement pas encore révisé",
-    "P/E attendu 18.1 (actuel 33.0), retenu 25.5 : la moitié seulement de la croissance attendue est comptée",
-    "marge nette 32%",
-    "dette / capitaux propres 27 %",
-    "⚠️ chute de -41% vs marché en 3 mois : braderie non retenue (bénéfices attendus +82% : attente trop élevée pour s'y fier) (-25 pts)",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 69.1,
-   "braderie": false,
-   "perf_1an": 0.02524193515270312,
-   "bonus_braderie": 0.0,
-   "n_episodes": 8
-  },
-  {
    "ticker": "5801.T",
    "nom": "The Furukawa Electric Co., Ltd.",
    "isin": "5801.T",
    "type": "action",
-   "prix": 2018.0,
-   "score": 86.21792328750468,
-   "baisse": 0.6634715908318274,
-   "perf_5ans": 8.080989122655547,
+   "prix": 1973.0,
+   "score": 88.00193543243974,
+   "baisse": 0.6709759408876093,
+   "perf_5ans": 7.86778000736704,
    "tranche": "80-100 (soldé)",
    "moy_12m": 0.4629654753121941,
    "pos_12m": 0.527027027027027,
    "n_12m": 296,
-   "base_moy_12m": 0.3049286277195894,
+   "base_moy_12m": 0.30506254817167233,
    "pire_12m": -0.3816415342939494,
-   "vs_marche_3m": -0.4781190478146261,
+   "vs_marche_3m": -0.47432542501347197,
    "devise": "JPY",
-   "prix_eur": 11.678240534495592,
+   "prix_eur": 11.425427963599104,
    "fondamental": 56.0,
    "fondamental_notes": [
     "chiffre d'affaires +17.5% sur un an",
@@ -2683,12 +2723,12 @@
     "P/E attendu 6.5 (actuel 11.4), retenu 8.9 : la moitié seulement de la croissance attendue est comptée",
     "marge nette 8%",
     "dette / capitaux propres 70 %",
-    "⚠️ chute de -48% vs marché en 3 mois : braderie non retenue (bénéfices attendus +76% : attente trop élevée pour s'y fier ; bénéfices passés +369% : départ très bas probable ; le titre a fait +105% sur un an : c'est un repli après une envolée) (-25 pts)",
+    "⚠️ chute de -47% vs marché en 3 mois : braderie non retenue (bénéfices attendus +76% : attente trop élevée pour s'y fier ; bénéfices passés +369% : départ très bas probable ; le titre a fait +108% sur un an : c'est un repli après une envolée) (-25 pts)",
     "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
    ],
-   "score_global": 68.1,
+   "score_global": 68.8,
    "braderie": false,
-   "perf_1an": 1.0465350743731756,
+   "perf_1an": 1.0789888407591928,
    "bonus_braderie": 0.0,
    "n_episodes": 6
   },
@@ -2709,7 +2749,7 @@
    "pire_12m": -0.76814507958302,
    "vs_marche_3m": -0.35959223501936144,
    "devise": "USD",
-   "prix_eur": 52.455173711920175,
+   "prix_eur": 52.657524706754735,
    "fondamental": 55.0,
    "fondamental_notes": [
     "chiffre d'affaires +122.6% sur un an",
@@ -2729,36 +2769,6 @@
    "n_episodes": 8
   },
   {
-   "ticker": "ENS",
-   "nom": "EnerSys",
-   "isin": "ENS",
-   "type": "action",
-   "prix": 132.9600067138672,
-   "score": 88.29783990021313,
-   "baisse": 0.4520738389215365,
-   "perf_5ans": 0.8532712050434554,
-   "tranche": "80-100 (soldé)",
-   "moy_12m": 0.47488518731366713,
-   "pos_12m": 0.8208092485549133,
-   "n_12m": 692,
-   "base_moy_12m": 0.19868276497121967,
-   "pire_12m": -0.42693613821699194,
-   "vs_marche_3m": -0.22450014607185764,
-   "devise": "USD",
-   "prix_eur": 124.07828433572386,
-   "fondamental": 51.5,
-   "fondamental_notes": [
-    "P/E attendu 10.5 (actuel 16.2)",
-    "⚠️ chute de -22% vs marché en 3 mois sans explication claire dans les chiffres (-6 pts)",
-    "données du 2026-11-10 (Yahoo indisponible aujourd'hui)"
-   ],
-   "score_global": 66.2,
-   "braderie": false,
-   "perf_1an": -0.10858210237805088,
-   "bonus_braderie": 0.0,
-   "n_episodes": 5
-  },
-  {
    "ticker": "SNEX",
    "nom": "StoneX Group Inc.",
    "isin": "SNEX",
@@ -2775,7 +2785,7 @@
    "pire_12m": -0.19738862869540696,
    "vs_marche_3m": -0.426046706761791,
    "devise": "USD",
-   "prix_eur": 34.54706611734819,
+   "prix_eur": 34.68033482475639,
    "fondamental": 48.5,
    "fondamental_notes": [
     "secteur financier : chiffre d'affaires, marge et dette non comparables (points neutres)",
@@ -2809,7 +2819,7 @@
    "pire_12m": -0.6752113323665688,
    "vs_marche_3m": -0.4134127892159124,
    "devise": "USD",
-   "prix_eur": 68.49688477505703,
+   "prix_eur": 68.76111824902131,
    "fondamental": 46.0,
    "fondamental_notes": [
     "chiffre d'affaires +38.4% sur un an",
@@ -2846,7 +2856,7 @@
    "pire_12m": -0.7138729486927451,
    "vs_marche_3m": -0.42673104545226526,
    "devise": "USD",
-   "prix_eur": 205.63063575596962,
+   "prix_eur": 206.4238761700077,
    "fondamental": 46.0,
    "fondamental_notes": [
     "chiffre d'affaires +69.8% sur un an",
@@ -2883,7 +2893,7 @@
    "pire_12m": -0.9632422244755263,
    "vs_marche_3m": -0.34980480029341743,
    "devise": "USD",
-   "prix_eur": 17.74946529555089,
+   "prix_eur": 17.81793560469639,
    "fondamental": 38.0,
    "fondamental_notes": [
     "chiffre d'affaires +2.7% sur un an",
@@ -2919,7 +2929,7 @@
    "pire_12m": -0.7543023643316038,
    "vs_marche_3m": -0.5737627811377446,
    "devise": "USD",
-   "prix_eur": 61.49788443264148,
+   "prix_eur": 61.7351185739963,
    "fondamental": 39.0,
    "fondamental_notes": [
     "chiffre d'affaires -2.5% sur un an",
@@ -2955,7 +2965,7 @@
    "pire_12m": -0.7115679352263946,
    "vs_marche_3m": -0.25625896397612913,
    "devise": "USD",
-   "prix_eur": 9.061372478912743,
+   "prix_eur": 9.096327615001783,
    "fondamental": 28.0,
    "fondamental_notes": [
     "chiffre d'affaires -3.9% sur un an",
@@ -2981,18 +2991,18 @@
    "isin": "5713.T",
    "type": "action",
    "prix": 6149.0,
-   "score": 88.88841946560765,
+   "score": 88.8442835179487,
    "baisse": 0.5153014032187939,
-   "perf_5ans": 0.6407814679533566,
+   "perf_5ans": 0.6422650517030779,
    "tranche": "80-100 (soldé)",
    "moy_12m": 0.3734628866985245,
    "pos_12m": 0.759871931696905,
    "n_12m": 937,
-   "base_moy_12m": 0.21382982646397133,
+   "base_moy_12m": 0.2138204713623209,
    "pire_12m": -0.7239755367256473,
-   "vs_marche_3m": -0.34521781878264834,
+   "vs_marche_3m": -0.33663662330894195,
    "devise": "JPY",
-   "prix_eur": 35.58449011229603,
+   "prix_eur": 35.608188823198624,
    "fondamental": 23.0,
    "fondamental_notes": [
     "chiffre d'affaires +27.8% sur un an",
@@ -3003,12 +3013,12 @@
     "P/E attendu 16.5 (actuel 9.0)",
     "marge nette 11%",
     "dette / capitaux propres 29 %",
-    "⚠️ sanction du marché méritée : -35% vs marché en 3 mois, et les perspectives se dégradent (-25 pts)",
+    "⚠️ sanction du marché méritée : -34% vs marché en 3 mois, et les perspectives se dégradent (-25 pts)",
     "données du 2026-11-17 (Yahoo indisponible aujourd'hui)"
    ],
-   "score_global": 49.4,
+   "score_global": 49.3,
    "braderie": false,
-   "perf_1an": 0.1739636956598547,
+   "perf_1an": 0.15975733892456168,
    "bonus_braderie": 0.0,
    "n_episodes": 7
   },
@@ -3029,7 +3039,7 @@
    "pire_12m": -0.47249137443789146,
    "vs_marche_3m": -0.5220826673639933,
    "devise": "USD",
-   "prix_eur": 53.25772632076393,
+   "prix_eur": 53.46317324126825,
    "fondamental": 18.0,
    "fondamental_notes": [
     "chiffre d'affaires +20.9% sur un an",
